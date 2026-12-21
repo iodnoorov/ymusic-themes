@@ -1,0 +1,13 @@
+{
+  "name": "Светлая",
+  "background": "#f8f7f2",
+  "text": "#212027",
+  "accent": "#7a4d00",
+  "heart": "#a41744",
+  "error": "#ad1f2a",
+  "sub": "#514c56",
+  "muted": "#655e6a",
+  "border": "#99919f",
+  "selection": "#e6e0d2",
+  "on_accent": "#fffbef"
+}

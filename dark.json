@@ -1,0 +1,13 @@
+{
+  "name": "Тёмная",
+  "background": "#141418",
+  "text": "#ebebf2",
+  "accent": "#ffdb4d",
+  "heart": "#ff4d6a",
+  "error": "#ff6363",
+  "sub": "#a0a0b0",
+  "muted": "#9292a2",
+  "border": "#505060",
+  "selection": "#2a2a38",
+  "on_accent": "#141418"
+}
