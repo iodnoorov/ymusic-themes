@@ -1,6 +1,6 @@
 # ymusic-themes
 
-Внешние темы для [ymusic](../ymusic).
+Внешние темы для [ymusic](https://github.com/iodnoorov/ymusic).
 
 Скопируйте JSON-файлы в `~/.config/ymusic/themes/`. При следующем запуске ymusic
 проверит их формат и добавит корректные темы в меню `o` → `Тема`.
