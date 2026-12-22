@@ -1,0 +1,13 @@
+{
+  "name": "Paradiso Dark",
+  "background": "#302138",
+  "text": "#b8d0db",
+  "accent": "#4660a0",
+  "heart": "#8eb8db",
+  "error": "#c2e1fc",
+  "sub": "#b8d0db",
+  "muted": "#6f4c82",
+  "border": "#c2c5fc",
+  "selection": "#d7bee5",
+  "on_accent": "#b8d0db"
+}

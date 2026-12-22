@@ -1,0 +1,13 @@
+{
+  "name": "Riley — Red with Red 1",
+  "background": "#f97d9e",
+  "text": "#001437",
+  "accent": "#003fb7",
+  "heart": "#951600",
+  "error": "#7f3300",
+  "sub": "#fee3e9",
+  "muted": "#174a92",
+  "border": "#174a92",
+  "selection": "#ffb1c3",
+  "on_accent": "#fee3e9"
+}

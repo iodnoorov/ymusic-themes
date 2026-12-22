@@ -1,0 +1,13 @@
+{
+  "name": "zenbones_light",
+  "background": "#f0edec",
+  "text": "#2c363c",
+  "accent": "#286486",
+  "heart": "#a8334c",
+  "error": "#94253e",
+  "sub": "#2c363c",
+  "muted": "#cfc1ba",
+  "border": "#cfc1ba",
+  "selection": "#cbd9e3",
+  "on_accent": "#f0edec"
+}

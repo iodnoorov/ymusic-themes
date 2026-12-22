@@ -1,0 +1,13 @@
+{
+  "name": "Rosé Pine Dawn",
+  "background": "#faf4ed",
+  "text": "#575279",
+  "accent": "#56949f",
+  "heart": "#b4637a",
+  "error": "#b4637a",
+  "sub": "#575279",
+  "muted": "#9893a5",
+  "border": "#9893a5",
+  "selection": "#dfdad9",
+  "on_accent": "#faf4ed"
+}

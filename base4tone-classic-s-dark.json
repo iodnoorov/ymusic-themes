@@ -1,0 +1,13 @@
+{
+  "name": "Base4Tone_Classic_S Dark",
+  "background": "#1f1d20",
+  "text": "#ebe8ed",
+  "accent": "#c27eed",
+  "heart": "#d64f3d",
+  "error": "#eb8275",
+  "sub": "#ebe8ed",
+  "muted": "#0b070d",
+  "border": "#d1cbfb",
+  "selection": "#151217",
+  "on_accent": "#1f1d20"
+}

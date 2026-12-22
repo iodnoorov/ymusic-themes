@@ -1,0 +1,13 @@
+{
+  "name": "PaperColor Dark",
+  "background": "#1c1c1c",
+  "text": "#d0d0d0",
+  "accent": "#5fafd7",
+  "heart": "#af005f",
+  "error": "#5faf5f",
+  "sub": "#d0d0d0",
+  "muted": "#585858",
+  "border": "#585858",
+  "selection": "#585858",
+  "on_accent": "#1c1c1c"
+}

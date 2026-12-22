@@ -1,0 +1,13 @@
+{
+  "name": "Afterglow",
+  "background": "#202020",
+  "text": "#d0d0d0",
+  "accent": "#6c99ba",
+  "heart": "#ac4142",
+  "error": "#ac4142",
+  "sub": "#d0d0d0",
+  "muted": "#505050",
+  "border": "#505050",
+  "selection": "#eecb8b",
+  "on_accent": "#151515"
+}

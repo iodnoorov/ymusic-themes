@@ -1,0 +1,13 @@
+{
+  "name": "Japanesque",
+  "background": "#1d1d1d",
+  "text": "#f7f6ec",
+  "accent": "#4c99d3",
+  "heart": "#ce3e60",
+  "error": "#d18ea6",
+  "sub": "#f9faf6",
+  "muted": "#585a58",
+  "border": "#585a58",
+  "selection": "#165776",
+  "on_accent": "#1d1d1d"
+}

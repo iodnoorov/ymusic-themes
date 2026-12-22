@@ -1,0 +1,13 @@
+{
+  "name": "duckbones",
+  "background": "#0e101a",
+  "text": "#ebefc0",
+  "accent": "#00a3cb",
+  "heart": "#e03600",
+  "error": "#ff4821",
+  "sub": "#ebefc0",
+  "muted": "#2b2f46",
+  "border": "#2b2f46",
+  "selection": "#37382d",
+  "on_accent": "#0e101a"
+}

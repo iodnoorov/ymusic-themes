@@ -1,0 +1,13 @@
+{
+  "name": "Mini Hues Autumn",
+  "background": "#262029",
+  "text": "#d7d5cd",
+  "accent": "#a7e1e8",
+  "heart": "#f1c6e2",
+  "error": "#f1c6e2",
+  "sub": "#97958e",
+  "muted": "#5e5762",
+  "border": "#e4caf1",
+  "selection": "#5e5762",
+  "on_accent": "#0b060e"
+}

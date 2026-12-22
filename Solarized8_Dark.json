@@ -1,0 +1,13 @@
+{
+  "name": "Solarized8 Dark",
+  "background": "#002b36",
+  "text": "#93a1a1",
+  "accent": "#268bd2",
+  "heart": "#dc322f",
+  "error": "#cb4b16",
+  "sub": "#eee8d5",
+  "muted": "#002b36",
+  "border": "#002b36",
+  "selection": "#93a1a1",
+  "on_accent": "#002b36"
+}

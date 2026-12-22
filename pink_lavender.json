@@ -1,0 +1,13 @@
+{
+  "name": "pink lavender",
+  "background": "#0c0611",
+  "text": "#eed8e5",
+  "accent": "#a697a0",
+  "heart": "#b292ac",
+  "error": "#c29eb6",
+  "sub": "#dab2cc",
+  "muted": "#90758d",
+  "border": "#c29eb6",
+  "selection": "#c8a3bc",
+  "on_accent": "#0c0611"
+}

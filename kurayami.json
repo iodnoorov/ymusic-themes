@@ -1,0 +1,13 @@
+{
+  "name": "Kurayami",
+  "background": "#1c1c1c",
+  "text": "#cccccc",
+  "accent": "#158c8a",
+  "heart": "#bf616a",
+  "error": "#b2201f",
+  "sub": "#dcdcdc",
+  "muted": "#626262",
+  "border": "#626262",
+  "selection": "#264f78",
+  "on_accent": "#1c1c1c"
+}

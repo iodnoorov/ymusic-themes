@@ -1,0 +1,13 @@
+{
+  "name": "Yotei",
+  "background": "#222230",
+  "text": "#f2f2f2",
+  "accent": "#62d6e8",
+  "heart": "#ea51b2",
+  "error": "#f48acd",
+  "sub": "#e9e9f4",
+  "muted": "#626483",
+  "border": "#fd4200",
+  "selection": "#44475a",
+  "on_accent": "#222230"
+}

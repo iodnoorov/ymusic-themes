@@ -1,0 +1,13 @@
+{
+  "name": "IC Orange PPL",
+  "background": "#262626",
+  "text": "#ffcb83",
+  "accent": "#bd6c00",
+  "heart": "#c03900",
+  "error": "#ff8b67",
+  "sub": "#ffc88a",
+  "muted": "#6a4e29",
+  "border": "#6a4e29",
+  "selection": "#c03f1f",
+  "on_accent": "#000000"
+}

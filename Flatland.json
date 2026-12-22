@@ -1,0 +1,13 @@
+{
+  "name": "Flatland",
+  "background": "#1c1e20",
+  "text": "#b8daee",
+  "accent": "#4f96be",
+  "heart": "#f18238",
+  "error": "#d12a24",
+  "sub": "#fefffe",
+  "muted": "#1c1d19",
+  "border": "#1c1d19",
+  "selection": "#2a2a24",
+  "on_accent": "#1c1d19"
+}

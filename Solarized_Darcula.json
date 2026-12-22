@@ -1,0 +1,13 @@
+{
+  "name": "Solarized Darcula",
+  "background": "#3d3f41",
+  "text": "#d2d8d9",
+  "accent": "#2074c7",
+  "heart": "#f24840",
+  "error": "#f24840",
+  "sub": "#d2d8d9",
+  "muted": "#25292a",
+  "border": "#25292a",
+  "selection": "#214283",
+  "on_accent": "#d2d8d9"
+}

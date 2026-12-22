@@ -1,0 +1,13 @@
+{
+  "name": "Vague",
+  "background": "#141415",
+  "text": "#cdcdcd",
+  "accent": "#6e94b2",
+  "heart": "#d8647e",
+  "error": "#e08398",
+  "sub": "#cdcdcd",
+  "muted": "#606079",
+  "border": "#606079",
+  "selection": "#252530",
+  "on_accent": "#141415"
+}

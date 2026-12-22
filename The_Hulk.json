@@ -1,0 +1,13 @@
+{
+  "name": "The Hulk",
+  "background": "#1b1d1e",
+  "text": "#b4b4b4",
+  "accent": "#2424f4",
+  "heart": "#259d1a",
+  "error": "#8dff2a",
+  "sub": "#d8d8d0",
+  "muted": "#505354",
+  "border": "#505354",
+  "selection": "#4d4f4c",
+  "on_accent": "#d8d8d0"
+}

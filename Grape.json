@@ -1,0 +1,13 @@
+{
+  "name": "Grape",
+  "background": "#161423",
+  "text": "#9e9ea0",
+  "accent": "#487cf4",
+  "heart": "#ec2160",
+  "error": "#f0719a",
+  "sub": "#9e9ea0",
+  "muted": "#58506a",
+  "border": "#58506a",
+  "selection": "#483d70",
+  "on_accent": "#161423"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "purpurite",
+  "background": "#1f2533",
+  "text": "#ccddff",
+  "accent": "#99bbff",
+  "heart": "#ff6666",
+  "error": "#ff9999",
+  "sub": "#ccddff",
+  "muted": "#3d4b66",
+  "border": "#9999ff",
+  "selection": "#9999ff",
+  "on_accent": "#1f2533"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "GitHub Dark High Contrast",
+  "background": "#0a0c10",
+  "text": "#f0f3f6",
+  "accent": "#71b7ff",
+  "heart": "#ff9492",
+  "error": "#ffb1af",
+  "sub": "#d9dee3",
+  "muted": "#9ea7b3",
+  "border": "#9ea7b3",
+  "selection": "#71b7ff",
+  "on_accent": "#0a0c10"
+}

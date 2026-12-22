@@ -1,0 +1,13 @@
+{
+  "name": "Serendipity Sunset",
+  "background": "#202231",
+  "text": "#dee0ef",
+  "accent": "#a0b6e8",
+  "heart": "#d1918f",
+  "error": "#d1918f",
+  "sub": "#dee0ef",
+  "muted": "#6b6d7c",
+  "border": "#6b6d7c",
+  "selection": "#2b2d3c",
+  "on_accent": "#202231"
+}

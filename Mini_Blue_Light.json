@@ -1,0 +1,13 @@
+{
+  "name": "Mini Blue Light",
+  "background": "#e2e5ca",
+  "text": "#002a83",
+  "accent": "#004b76",
+  "heart": "#5e2200",
+  "error": "#5e2200",
+  "sub": "#002a83",
+  "muted": "#73765a",
+  "border": "#004b76",
+  "selection": "#979a7e",
+  "on_accent": "#e2e5ca"
+}

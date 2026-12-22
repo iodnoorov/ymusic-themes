@@ -1,0 +1,13 @@
+{
+  "name": "Red Alert",
+  "background": "#762423",
+  "text": "#ffffff",
+  "accent": "#479bed",
+  "heart": "#d52e4d",
+  "error": "#e02453",
+  "sub": "#d6d6d6",
+  "muted": "#262626",
+  "border": "#262626",
+  "selection": "#073642",
+  "on_accent": "#000000"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "MaterialDark",
+  "background": "#222221",
+  "text": "#e4e4e4",
+  "accent": "#134eb2",
+  "heart": "#b7141e",
+  "error": "#e83a3f",
+  "sub": "#eeeeee",
+  "muted": "#424242",
+  "border": "#424242",
+  "selection": "#dedede",
+  "on_accent": "#eeeeee"
+}

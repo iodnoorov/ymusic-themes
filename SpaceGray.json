@@ -1,0 +1,13 @@
+{
+  "name": "SpaceGray",
+  "background": "#20232c",
+  "text": "#b2b8c2",
+  "accent": "#7c8fa3",
+  "heart": "#af4b57",
+  "error": "#af4b57",
+  "sub": "#b2b8c2",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#15171e",
+  "on_accent": "#000000"
+}

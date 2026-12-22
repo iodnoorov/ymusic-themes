@@ -1,0 +1,13 @@
+{
+  "name": "Everforest Light Hard",
+  "background": "#fffbef",
+  "text": "#5c6a72",
+  "accent": "#3a94c5",
+  "heart": "#f85552",
+  "error": "#e66868",
+  "sub": "#939f91",
+  "muted": "#829181",
+  "border": "#8da101",
+  "selection": "#f0f2d4",
+  "on_accent": "#fffbef"
+}

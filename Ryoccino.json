@@ -1,0 +1,13 @@
+{
+  "name": "Ryoccino",
+  "background": "#11131b",
+  "text": "#b4c2ed",
+  "accent": "#89b4fa",
+  "heart": "#f5a3c9",
+  "error": "#f5a3c9",
+  "sub": "#bcd2f5",
+  "muted": "#45475a",
+  "border": "#89b4fa",
+  "selection": "#89b4fa",
+  "on_accent": "#11131b"
+}

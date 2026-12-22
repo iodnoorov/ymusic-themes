@@ -1,0 +1,13 @@
+{
+  "name": "Catppuccin-Frappe",
+  "background": "#303446",
+  "text": "#c6d0f5",
+  "accent": "#8caaee",
+  "heart": "#e78284",
+  "error": "#e78284",
+  "sub": "#b5bfe2",
+  "muted": "#626880",
+  "border": "#babbf1",
+  "selection": "#f2d5cf",
+  "on_accent": "#303446"
+}

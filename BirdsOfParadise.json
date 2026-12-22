@@ -1,0 +1,13 @@
+{
+  "name": "BirdsOfParadise",
+  "background": "#2a1e1d",
+  "text": "#dfdab7",
+  "accent": "#5a86ac",
+  "heart": "#be2d26",
+  "error": "#e84526",
+  "sub": "#dfdab7",
+  "muted": "#9a6b49",
+  "border": "#9a6b49",
+  "selection": "#563c27",
+  "on_accent": "#2a1e1d"
+}

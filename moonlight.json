@@ -1,0 +1,13 @@
+{
+  "name": "moonlight",
+  "background": "#212337",
+  "text": "#e4f3fa",
+  "accent": "#04d1f9",
+  "heart": "#ff757f",
+  "error": "#f78b92",
+  "sub": "#eeffff",
+  "muted": "#767676",
+  "border": "#767676",
+  "selection": "#403c64",
+  "on_accent": "#000000"
+}

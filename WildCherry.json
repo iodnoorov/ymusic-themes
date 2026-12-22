@@ -1,0 +1,13 @@
+{
+  "name": "WildCherry",
+  "background": "#1f1626",
+  "text": "#d9faff",
+  "accent": "#873bdb",
+  "heart": "#d94085",
+  "error": "#da6bab",
+  "sub": "#fff8dd",
+  "muted": "#009cc9",
+  "border": "#009cc9",
+  "selection": "#002731",
+  "on_accent": "#fff8dd"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Mini Hues Autumn Light",
+  "background": "#e5e1e7",
+  "text": "#2f2e29",
+  "accent": "#006a74",
+  "heart": "#52073f",
+  "error": "#52073f",
+  "sub": "#a4a0a6",
+  "muted": "#686661",
+  "border": "#431256",
+  "selection": "#a4a0a6",
+  "on_accent": "#e5e1e7"
+}

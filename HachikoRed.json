@@ -1,0 +1,13 @@
+{
+  "name": "Hachiko",
+  "background": "#181818",
+  "text": "#ffdaf1",
+  "accent": "#ff2044",
+  "heart": "#960042",
+  "error": "#870300",
+  "sub": "#ffdaf1",
+  "muted": "#333333",
+  "border": "#fffafa",
+  "selection": "#870300",
+  "on_accent": "#181818"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "xcodedark",
+  "background": "#292a30",
+  "text": "#dfdfe0",
+  "accent": "#4eb0cc",
+  "heart": "#ff8170",
+  "error": "#ff7ab2",
+  "sub": "#a3b1bf",
+  "muted": "#53606e",
+  "border": "#53606e",
+  "selection": "#393b44",
+  "on_accent": "#292a30"
+}

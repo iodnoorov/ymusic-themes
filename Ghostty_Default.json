@@ -1,0 +1,13 @@
+{
+  "name": "Ghostty Default",
+  "background": "#292c33",
+  "text": "#ffffff",
+  "accent": "#88a1bb",
+  "heart": "#bf6b69",
+  "error": "#c55757",
+  "sub": "#c5c8c6",
+  "muted": "#666666",
+  "border": "#88a1bb",
+  "selection": "#ffffff",
+  "on_accent": "#1d1f21"
+}

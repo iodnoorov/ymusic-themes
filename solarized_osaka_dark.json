@@ -1,0 +1,13 @@
+{
+  "name": "Solarized Osaka",
+  "background": "#001419",
+  "text": "#839395",
+  "accent": "#268bd3",
+  "heart": "#db302d",
+  "error": "#db302d",
+  "sub": "#839395",
+  "muted": "#576d74",
+  "border": "#268bd3",
+  "selection": "#002c38",
+  "on_accent": "#001014"
+}

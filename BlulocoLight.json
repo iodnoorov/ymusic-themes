@@ -1,0 +1,13 @@
+{
+  "name": "Bluloco Light",
+  "background": "#f9f9f9",
+  "text": "#373a41",
+  "accent": "#275fe4",
+  "heart": "#d52753",
+  "error": "#ff6480",
+  "sub": "#babbc2",
+  "muted": "#676a77",
+  "border": "#676a77",
+  "selection": "#daf1ff",
+  "on_accent": "#f9f9f9"
+}

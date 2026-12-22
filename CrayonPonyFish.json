@@ -1,0 +1,13 @@
+{
+  "name": "CrayonPonyFish",
+  "background": "#140607",
+  "text": "#685259",
+  "accent": "#8b87af",
+  "heart": "#90002a",
+  "error": "#c5245c",
+  "sub": "#685259",
+  "muted": "#3c2a2e",
+  "border": "#3c2a2e",
+  "selection": "#2a1a1c",
+  "on_accent": "#140607"
+}

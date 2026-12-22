@@ -1,0 +1,13 @@
+{
+  "name": "Phanes",
+  "background": "#222021",
+  "text": "#9f999b",
+  "accent": "#8b78a3",
+  "heart": "#6e5b86",
+  "error": "#ddaf3c",
+  "sub": "#9f999b",
+  "muted": "#635f60",
+  "border": "#9067cf",
+  "selection": "#2f2d2e",
+  "on_accent": "#222021"
+}

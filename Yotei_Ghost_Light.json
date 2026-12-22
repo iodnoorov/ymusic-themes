@@ -1,0 +1,13 @@
+{
+  "name": "Yotei Ghost Light",
+  "background": "#f9f9f3",
+  "text": "#1f1c16",
+  "accent": "#3a6b8f",
+  "heart": "#a3293a",
+  "error": "#c23b4e",
+  "sub": "#e6ddd1",
+  "muted": "#747782",
+  "border": "#b87a1a",
+  "selection": "#ebd7a8",
+  "on_accent": "#f9f9f3"
+}

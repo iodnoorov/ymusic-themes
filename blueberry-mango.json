@@ -1,0 +1,13 @@
+{
+  "name": "Blueberry Mango",
+  "background": "#181321",
+  "text": "#feffe0",
+  "accent": "#6ee4de",
+  "heart": "#ed7481",
+  "error": "#f0a2a3",
+  "sub": "#f1f1f1",
+  "muted": "#4a5060",
+  "border": "#54b99d",
+  "selection": "#1e0623",
+  "on_accent": "#16141e"
+}

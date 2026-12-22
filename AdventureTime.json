@@ -1,0 +1,13 @@
+{
+  "name": "AdventureTime",
+  "background": "#1e1c44",
+  "text": "#f8dbc0",
+  "accent": "#0f49c6",
+  "heart": "#bc0013",
+  "error": "#fc5e59",
+  "sub": "#f8dbc0",
+  "muted": "#4e7bbf",
+  "border": "#4e7bbf",
+  "selection": "#6f6a4e",
+  "on_accent": "#f8dbc0"
+}

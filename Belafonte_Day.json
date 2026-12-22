@@ -1,0 +1,13 @@
+{
+  "name": "Belafonte Day",
+  "background": "#d4ccb9",
+  "text": "#45363b",
+  "accent": "#416978",
+  "heart": "#bd100d",
+  "error": "#bd100d",
+  "sub": "#958b83",
+  "muted": "#5e5252",
+  "border": "#5e5252",
+  "selection": "#958b83",
+  "on_accent": "#d4ccb9"
+}

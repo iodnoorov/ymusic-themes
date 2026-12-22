@@ -1,0 +1,13 @@
+{
+  "name": "E-Ink",
+  "background": "#cccccc",
+  "text": "#474747",
+  "accent": "#727272",
+  "heart": "#333333",
+  "error": "#333333",
+  "sub": "#5e5e5e",
+  "muted": "#5e5e5e",
+  "border": "#5e5e5e",
+  "selection": "#aeaeae",
+  "on_accent": "#cccccc"
+}

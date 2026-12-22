@@ -1,0 +1,13 @@
+{
+  "name": "Aquarium Light",
+  "background": "#e6e6f1",
+  "text": "#708190",
+  "accent": "#6a8cbc",
+  "heart": "#c34864",
+  "error": "#b7435e",
+  "sub": "#313449",
+  "muted": "#cccbd9",
+  "border": "#cccbd9",
+  "selection": "#3d4059",
+  "on_accent": "#313449"
+}

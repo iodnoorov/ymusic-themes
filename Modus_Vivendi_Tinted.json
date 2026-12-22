@@ -1,0 +1,13 @@
+{
+  "name": "Modus Vivendi Tinted",
+  "background": "#0d0e1c",
+  "text": "#ffffff",
+  "accent": "#2fafff",
+  "heart": "#ff5f59",
+  "error": "#ff6b55",
+  "sub": "#a6a6a6",
+  "muted": "#595959",
+  "border": "#c6daff",
+  "selection": "#555a66",
+  "on_accent": "#0d0e1c"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Urple",
+  "background": "#1b1b23",
+  "text": "#86799a",
+  "accent": "#554d9a",
+  "heart": "#af425b",
+  "error": "#ff6387",
+  "sub": "#87799c",
+  "muted": "#5c3125",
+  "border": "#5c3125",
+  "selection": "#a062ea",
+  "on_accent": "#000000"
+}

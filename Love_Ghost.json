@@ -1,0 +1,13 @@
+{
+  "name": "Love Ghost",
+  "background": "#ebe5e6",
+  "text": "#3a2830",
+  "accent": "#484058",
+  "heart": "#806068",
+  "error": "#987078",
+  "sub": "#b0a8a4",
+  "muted": "#3a2830",
+  "border": "#705860",
+  "selection": "#b8a8b0",
+  "on_accent": "#ebe5e6"
+}

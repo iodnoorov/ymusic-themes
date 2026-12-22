@@ -1,0 +1,13 @@
+{
+  "name": "Source Code X",
+  "background": "#1f1f24",
+  "text": "#000000",
+  "accent": "#9586f4",
+  "heart": "#fb695d",
+  "error": "#fb695d",
+  "sub": "#bfbfbf",
+  "muted": "#91a0b1",
+  "border": "#91a0b1",
+  "selection": "#000000",
+  "on_accent": "#000000"
+}

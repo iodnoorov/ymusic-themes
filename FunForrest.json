@@ -1,0 +1,13 @@
+{
+  "name": "FunForrest",
+  "background": "#241200",
+  "text": "#ddc165",
+  "accent": "#4698a2",
+  "heart": "#d5252b",
+  "error": "#e4591b",
+  "sub": "#ddc165",
+  "muted": "#7e6954",
+  "border": "#7e6954",
+  "selection": "#e5591c",
+  "on_accent": "#000000"
+}

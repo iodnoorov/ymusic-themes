@@ -1,0 +1,13 @@
+{
+  "name": "Sonokai Sushia",
+  "background": "#2d2a2e",
+  "text": "#e3e1e4",
+  "accent": "#7accd7",
+  "heart": "#f85e84",
+  "error": "#f85e84",
+  "sub": "#e3e1e4",
+  "muted": "#848089",
+  "border": "#848089",
+  "selection": "#423f46",
+  "on_accent": "#1a181a"
+}

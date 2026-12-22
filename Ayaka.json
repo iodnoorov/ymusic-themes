@@ -1,0 +1,13 @@
+{
+  "name": "Ayaka",
+  "background": "#36283d",
+  "text": "#cedaeb",
+  "accent": "#9ea0d3",
+  "heart": "#71ade9",
+  "error": "#71ade9",
+  "sub": "#cedaeb",
+  "muted": "#9098a4",
+  "border": "#71ade9",
+  "selection": "#cedaeb",
+  "on_accent": "#36283d"
+}

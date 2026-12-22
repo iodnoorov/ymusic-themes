@@ -1,0 +1,13 @@
+{
+  "name": "YsDark",
+  "background": "#1b1e35",
+  "text": "#bbc5ff",
+  "accent": "#82aaff",
+  "heart": "#f07178",
+  "error": "#ff8b92",
+  "sub": "#d0d0d0",
+  "muted": "#434758",
+  "border": "#434758",
+  "selection": "#44475a",
+  "on_accent": "#101010"
+}

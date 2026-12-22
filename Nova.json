@@ -1,0 +1,13 @@
+{
+  "name": "Nova",
+  "background": "#3c4c54",
+  "text": "#8798a3",
+  "accent": "#83afe4",
+  "heart": "#efc08d",
+  "error": "#ef8358",
+  "sub": "#c4d3dc",
+  "muted": "#c4d3dc",
+  "border": "#c4d3dc",
+  "selection": "#7fc1ca",
+  "on_accent": "#3c4c54"
+}

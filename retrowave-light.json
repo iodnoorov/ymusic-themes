@@ -1,0 +1,13 @@
+{
+  "name": "Retrowave Light",
+  "background": "#f2ebbf",
+  "text": "#5c4b51",
+  "accent": "#1c6470",
+  "heart": "#9c4e27",
+  "error": "#68341a",
+  "sub": "#5c4b51",
+  "muted": "#9b977f",
+  "border": "#1c6470",
+  "selection": "#5c4b51",
+  "on_accent": "#f2ebbf"
+}

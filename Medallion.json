@@ -1,0 +1,13 @@
+{
+  "name": "Medallion",
+  "background": "#1d1808",
+  "text": "#cac296",
+  "accent": "#606baf",
+  "heart": "#b54c00",
+  "error": "#ff9148",
+  "sub": "#c9c199",
+  "muted": "#5e5118",
+  "border": "#5e5118",
+  "selection": "#616cab",
+  "on_accent": "#000000"
+}

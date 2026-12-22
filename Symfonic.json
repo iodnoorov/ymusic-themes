@@ -1,0 +1,13 @@
+{
+  "name": "Symfonic",
+  "background": "#000000",
+  "text": "#ffffff",
+  "accent": "#0084d4",
+  "heart": "#dc322f",
+  "error": "#dc322f",
+  "sub": "#ffffff",
+  "muted": "#1b1d21",
+  "border": "#1b1d21",
+  "selection": "#073642",
+  "on_accent": "#000000"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "zenburned",
+  "background": "#404040",
+  "text": "#f0e4cf",
+  "accent": "#6099c0",
+  "heart": "#e3716e",
+  "error": "#ec8685",
+  "sub": "#f0e4cf",
+  "muted": "#625a5b",
+  "border": "#625a5b",
+  "selection": "#746956",
+  "on_accent": "#404040"
+}

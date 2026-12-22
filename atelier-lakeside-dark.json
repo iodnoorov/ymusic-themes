@@ -1,0 +1,13 @@
+{
+  "name": "Atelier Lakeside Dark",
+  "background": "#161b1d",
+  "text": "#7ea2b4",
+  "accent": "#257fad",
+  "heart": "#d22d72",
+  "error": "#935c25",
+  "sub": "#7ea2b4",
+  "muted": "#5a7b8c",
+  "border": "#5a7b8c",
+  "selection": "#1f292e",
+  "on_accent": "#161b1d"
+}

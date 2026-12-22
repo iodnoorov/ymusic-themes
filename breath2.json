@@ -1,0 +1,13 @@
+{
+  "name": "Breath2",
+  "background": "#1e2229",
+  "text": "#17a88b",
+  "accent": "#3daee9",
+  "heart": "#c0392b",
+  "error": "#783228",
+  "sub": "#ffffff",
+  "muted": "#2e3439",
+  "border": "#2e3439",
+  "selection": "#00bc96",
+  "on_accent": "#0d0f11"
+}

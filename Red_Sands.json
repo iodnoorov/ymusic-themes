@@ -1,0 +1,13 @@
+{
+  "name": "Red Sands",
+  "background": "#79241d",
+  "text": "#d6c8a7",
+  "accent": "#0071ff",
+  "heart": "#ff3e00",
+  "error": "#ba0000",
+  "sub": "#bababa",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#a4a390",
+  "on_accent": "#000000"
+}

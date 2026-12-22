@@ -1,0 +1,13 @@
+{
+  "name": "Atelier Heath Dark",
+  "background": "#1b181b",
+  "text": "#ab9bab",
+  "accent": "#516aec",
+  "heart": "#ca402b",
+  "error": "#a65926",
+  "sub": "#ab9bab",
+  "muted": "#776977",
+  "border": "#776977",
+  "selection": "#292329",
+  "on_accent": "#1b181b"
+}

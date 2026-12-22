@@ -1,0 +1,13 @@
+{
+  "name": "minimal-kiwi",
+  "background": "#212121",
+  "text": "#828989",
+  "accent": "#6796e6",
+  "heart": "#f44747",
+  "error": "#3d1212",
+  "sub": "#b2ccd6",
+  "muted": "#191919",
+  "border": "#c3e88d",
+  "selection": "#808080",
+  "on_accent": "#191919"
+}

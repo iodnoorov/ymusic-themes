@@ -1,0 +1,13 @@
+{
+  "name": "Pastel Cyberpunk",
+  "background": "#333b4b",
+  "text": "#3fcbd2",
+  "accent": "#4b6c9b",
+  "heart": "#ff3838",
+  "error": "#ff3333",
+  "sub": "#3fcbd2",
+  "muted": "#4d83cf",
+  "border": "#4d83cf",
+  "selection": "#4e6e9c",
+  "on_accent": "#3fcbd2"
+}

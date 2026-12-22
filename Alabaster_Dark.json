@@ -1,0 +1,13 @@
+{
+  "name": "Alabaster Dark",
+  "background": "#0e1415",
+  "text": "#cecece",
+  "accent": "#4a88e4",
+  "heart": "#e25d56",
+  "error": "#f36868",
+  "sub": "#cecece",
+  "muted": "#777777",
+  "border": "#777777",
+  "selection": "#293334",
+  "on_accent": "#000000"
+}

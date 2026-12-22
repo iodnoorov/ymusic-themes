@@ -1,0 +1,13 @@
+{
+  "name": "neobones_dark",
+  "background": "#0f191f",
+  "text": "#c6d5cf",
+  "accent": "#8190d4",
+  "heart": "#de6e7c",
+  "error": "#e8838f",
+  "sub": "#c6d5cf",
+  "muted": "#263945",
+  "border": "#263945",
+  "selection": "#3a3e3d",
+  "on_accent": "#0f191f"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Modus Operandi",
+  "background": "#ffffff",
+  "text": "#000000",
+  "accent": "#0031a9",
+  "heart": "#a60000",
+  "error": "#972500",
+  "sub": "#a6a6a6",
+  "muted": "#595959",
+  "border": "#193668",
+  "selection": "#bdbdbd",
+  "on_accent": "#ffffff"
+}

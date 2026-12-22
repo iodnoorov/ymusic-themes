@@ -1,0 +1,13 @@
+{
+  "name": "Lavandula",
+  "background": "#050014",
+  "text": "#736d7c",
+  "accent": "#4f4a7f",
+  "heart": "#7c1525",
+  "error": "#df5066",
+  "sub": "#736d7c",
+  "muted": "#362c45",
+  "border": "#362c45",
+  "selection": "#36323b",
+  "on_accent": "#050014"
+}

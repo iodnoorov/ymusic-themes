@@ -1,0 +1,13 @@
+{
+  "name": "Neopolitan",
+  "background": "#271f19",
+  "text": "#ffffff",
+  "accent": "#253b76",
+  "heart": "#800000",
+  "error": "#800000",
+  "sub": "#f8f8f8",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#253b76",
+  "on_accent": "#ffffff"
+}

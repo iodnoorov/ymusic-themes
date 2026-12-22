@@ -1,0 +1,13 @@
+{
+  "name": "Borland",
+  "background": "#0000a3",
+  "text": "#ffff4d",
+  "accent": "#96cafd",
+  "heart": "#ff6b60",
+  "error": "#ffb6b0",
+  "sub": "#eeeeee",
+  "muted": "#7c7c7c",
+  "border": "#7c7c7c",
+  "selection": "#a3a3a3",
+  "on_accent": "#0000a3"
+}

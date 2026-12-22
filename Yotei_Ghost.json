@@ -1,0 +1,13 @@
+{
+  "name": "Yotei Ghost",
+  "background": "#141414",
+  "text": "#f4f0e8",
+  "accent": "#518dad",
+  "heart": "#d4505f",
+  "error": "#ee8791",
+  "sub": "#d8cec0",
+  "muted": "#747782",
+  "border": "#d4505f",
+  "selection": "#45351a",
+  "on_accent": "#141414"
+}

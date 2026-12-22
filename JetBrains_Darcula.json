@@ -1,0 +1,13 @@
+{
+  "name": "JetBrains Darcula",
+  "background": "#202020",
+  "text": "#adadad",
+  "accent": "#4581eb",
+  "heart": "#fa5355",
+  "error": "#fb7172",
+  "sub": "#adadad",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#1a3272",
+  "on_accent": "#000000"
+}

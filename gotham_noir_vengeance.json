@@ -1,0 +1,13 @@
+{
+  "name": "Gotham Noir - Vengeance",
+  "background": "#151417",
+  "text": "#ddd8d5",
+  "accent": "#7baee6",
+  "heart": "#ef6c74",
+  "error": "#f68e94",
+  "sub": "#ddd8d5",
+  "muted": "#918994",
+  "border": "#918994",
+  "selection": "#3a2c33",
+  "on_accent": "#151417"
+}

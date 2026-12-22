@@ -1,0 +1,13 @@
+{
+  "name": "E-Ink Dark",
+  "background": "#333333",
+  "text": "#c2c2c2",
+  "accent": "#868686",
+  "heart": "#cccccc",
+  "error": "#cccccc",
+  "sub": "#a4a4a4",
+  "muted": "#a4a4a4",
+  "border": "#a4a4a4",
+  "selection": "#545454",
+  "on_accent": "#333333"
+}

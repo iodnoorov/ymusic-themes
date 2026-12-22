@@ -1,0 +1,13 @@
+{
+  "name": "Selenized Light",
+  "background": "#fbf3db",
+  "text": "#53676d",
+  "accent": "#0072d4",
+  "heart": "#d2212d",
+  "error": "#cc1729",
+  "sub": "#909995",
+  "muted": "#cfcebe",
+  "border": "#cfcebe",
+  "selection": "#cfcebe",
+  "on_accent": "#fbf3db"
+}

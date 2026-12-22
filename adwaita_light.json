@@ -1,0 +1,13 @@
+{
+  "name": "Adwaita light",
+  "background": "#fcfcfc",
+  "text": "#504e55",
+  "accent": "#62a0ea",
+  "heart": "#ed333b",
+  "error": "#f66151",
+  "sub": "#deddda",
+  "muted": "#9a9996",
+  "border": "#c0bfbc",
+  "selection": "#deddda",
+  "on_accent": "#504e55"
+}

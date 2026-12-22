@@ -1,0 +1,13 @@
+{
+  "name": "Monokai Soda",
+  "background": "#191919",
+  "text": "#c4c4b5",
+  "accent": "#9c64fe",
+  "heart": "#f3005f",
+  "error": "#f3005f",
+  "sub": "#c4c4b5",
+  "muted": "#615e4b",
+  "border": "#615e4b",
+  "selection": "#343434",
+  "on_accent": "#191919"
+}

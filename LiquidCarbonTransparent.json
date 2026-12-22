@@ -1,0 +1,13 @@
+{
+  "name": "LiquidCarbonTransparent",
+  "background": "#000000",
+  "text": "#afc2c2",
+  "accent": "#0099cc",
+  "heart": "#ff2f2f",
+  "error": "#ff2f2f",
+  "sub": "#bccccc",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#7cbeff",
+  "on_accent": "#000000"
+}

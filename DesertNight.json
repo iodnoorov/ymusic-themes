@@ -1,0 +1,13 @@
+{
+  "name": "DesertNight",
+  "background": "#24221c",
+  "text": "#d4b07b",
+  "accent": "#949fb4",
+  "heart": "#e56b55",
+  "error": "#e56b55",
+  "sub": "#87765d",
+  "muted": "#473f31",
+  "border": "#473f31",
+  "selection": "#473f31",
+  "on_accent": "#24221c"
+}

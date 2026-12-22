@@ -1,0 +1,13 @@
+{
+  "name": "Penumbra Light",
+  "background": "#efe8dd",
+  "text": "#8b8b8b",
+  "accent": "#0080bb",
+  "heart": "#bb5c78",
+  "error": "#bb5c78",
+  "sub": "#2c2e31",
+  "muted": "#b4b1ad",
+  "border": "#0080bb",
+  "selection": "#dfd9d0",
+  "on_accent": "#efe8dd"
+}

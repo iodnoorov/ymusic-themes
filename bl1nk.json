@@ -1,0 +1,13 @@
+{
+  "name": "bl1nk",
+  "background": "#111111",
+  "text": "#a0a0a0",
+  "accent": "#4e81aa",
+  "heart": "#ff5894",
+  "error": "#f92571",
+  "sub": "#cbcbc5",
+  "muted": "#505354",
+  "border": "#505354",
+  "selection": "#505354",
+  "on_accent": "#111111"
+}

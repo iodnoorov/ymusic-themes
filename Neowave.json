@@ -1,0 +1,13 @@
+{
+  "name": "Neowave",
+  "background": "#161021",
+  "text": "#00ffff",
+  "accent": "#00ff00",
+  "heart": "#ff0000",
+  "error": "#ff0000",
+  "sub": "#d7d7d5",
+  "muted": "#1c61c2",
+  "border": "#00ffff",
+  "selection": "#50ff50",
+  "on_accent": "#161021"
+}

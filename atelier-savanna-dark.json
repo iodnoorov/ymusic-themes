@@ -1,0 +1,13 @@
+{
+  "name": "Atelier Savanna Dark",
+  "background": "#171c19",
+  "text": "#87928a",
+  "accent": "#478c90",
+  "heart": "#b16139",
+  "error": "#9f713c",
+  "sub": "#87928a",
+  "muted": "#5f6d64",
+  "border": "#5f6d64",
+  "selection": "#232a25",
+  "on_accent": "#171c19"
+}

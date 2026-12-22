@@ -1,0 +1,13 @@
+{
+  "name": "Cyberpunk",
+  "background": "#120b10",
+  "text": "#ff0055",
+  "accent": "#6766b3",
+  "heart": "#ff0055",
+  "error": "#ff4081",
+  "sub": "#eeffff",
+  "muted": "#777777",
+  "border": "#ff0055",
+  "selection": "#563466",
+  "on_accent": "#eeffff"
+}

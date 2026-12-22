@@ -1,0 +1,13 @@
+{
+  "name": "Karawang Sanggabuana",
+  "background": "#090e0c",
+  "text": "#e4ece7",
+  "accent": "#56ccf2",
+  "heart": "#e87a64",
+  "error": "#f59885",
+  "sub": "#c8d6ce",
+  "muted": "#556c60",
+  "border": "#34d399",
+  "selection": "#1f2e27",
+  "on_accent": "#090e0c"
+}

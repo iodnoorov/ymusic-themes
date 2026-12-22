@@ -1,0 +1,13 @@
+{
+  "name": "Seafoam Pastel",
+  "background": "#243335",
+  "text": "#d3e6d3",
+  "accent": "#4c7b82",
+  "heart": "#825d4c",
+  "error": "#cf9279",
+  "sub": "#dfdfdf",
+  "muted": "#8a8a8a",
+  "border": "#8a8a8a",
+  "selection": "#ffffff",
+  "on_accent": "#d3e6d3"
+}

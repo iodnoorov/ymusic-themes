@@ -1,0 +1,13 @@
+{
+  "name": "Mini Hues Summer Light",
+  "background": "#e9e1dd",
+  "text": "#2c2e33",
+  "accent": "#007e87",
+  "heart": "#61004f",
+  "error": "#61004f",
+  "sub": "#a8a19d",
+  "muted": "#64666c",
+  "border": "#804e00",
+  "selection": "#a8a19d",
+  "on_accent": "#0b0d11"
+}

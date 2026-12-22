@@ -1,0 +1,13 @@
+{
+  "name": "Kaolin Light",
+  "background": "#edeeeb",
+  "text": "#353b3c",
+  "accent": "#3b84cc",
+  "heart": "#e84c58",
+  "error": "#e84c58",
+  "sub": "#c8ccc3",
+  "muted": "#4b5254",
+  "border": "#6facb3",
+  "selection": "#353b3c",
+  "on_accent": "#edeeeb"
+}

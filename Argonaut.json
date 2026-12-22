@@ -1,0 +1,13 @@
+{
+  "name": "Argonaut",
+  "background": "#0d0f18",
+  "text": "#fffaf3",
+  "accent": "#008df8",
+  "heart": "#ff000f",
+  "error": "#ff273f",
+  "sub": "#ffffff",
+  "muted": "#444444",
+  "border": "#444444",
+  "selection": "#002a3a",
+  "on_accent": "#0d0f18"
+}

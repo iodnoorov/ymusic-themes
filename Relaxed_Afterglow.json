@@ -1,0 +1,13 @@
+{
+  "name": "Relaxed Afterglow",
+  "background": "#353a44",
+  "text": "#d9d9d9",
+  "accent": "#6a8799",
+  "heart": "#bc5653",
+  "error": "#bc5653",
+  "sub": "#d9d9d9",
+  "muted": "#636363",
+  "border": "#636363",
+  "selection": "#6a7984",
+  "on_accent": "#151515"
+}

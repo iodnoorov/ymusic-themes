@@ -1,0 +1,13 @@
+{
+  "name": "Atelier Plateau Dark",
+  "background": "#1b1818",
+  "text": "#8a8585",
+  "accent": "#7272ca",
+  "heart": "#ca4949",
+  "error": "#b45a3c",
+  "sub": "#8a8585",
+  "muted": "#655d5d",
+  "border": "#655d5d",
+  "selection": "#292424",
+  "on_accent": "#1b1818"
+}

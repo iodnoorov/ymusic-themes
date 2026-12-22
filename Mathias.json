@@ -1,0 +1,13 @@
+{
+  "name": "Mathias",
+  "background": "#000000",
+  "text": "#bbbbbb",
+  "accent": "#c48dff",
+  "heart": "#e52222",
+  "error": "#ff5555",
+  "sub": "#f2f2f2",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#545454",
+  "on_accent": "#000000"
+}

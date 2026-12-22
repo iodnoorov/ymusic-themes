@@ -1,0 +1,13 @@
+{
+  "name": "Tanaka — Electric Dress",
+  "background": "#0e0f14",
+  "text": "#eeebdf",
+  "accent": "#4475f6",
+  "heart": "#ff2e30",
+  "error": "#fe7802",
+  "sub": "#cdcac3",
+  "muted": "#73747c",
+  "border": "#73747c",
+  "selection": "#522217",
+  "on_accent": "#050608"
+}

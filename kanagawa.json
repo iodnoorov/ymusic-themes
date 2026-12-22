@@ -1,0 +1,13 @@
+{
+  "name": "Kanagawa",
+  "background": "#1f1f28",
+  "text": "#dcd7ba",
+  "accent": "#7e9cd8",
+  "heart": "#c34043",
+  "error": "#e82424",
+  "sub": "#c8c093",
+  "muted": "#727169",
+  "border": "#727169",
+  "selection": "#2d4f67",
+  "on_accent": "#16161d"
+}

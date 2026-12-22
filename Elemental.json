@@ -1,0 +1,13 @@
+{
+  "name": "Elemental",
+  "background": "#21211c",
+  "text": "#807973",
+  "accent": "#497f7d",
+  "heart": "#97280f",
+  "error": "#df502a",
+  "sub": "#807974",
+  "muted": "#545444",
+  "border": "#545444",
+  "selection": "#403729",
+  "on_accent": "#21211c"
+}

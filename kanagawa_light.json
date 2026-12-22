@@ -1,0 +1,13 @@
+{
+  "name": "Kanagawa_light",
+  "background": "#f2ecbc",
+  "text": "#545464",
+  "accent": "#4d699b",
+  "heart": "#c84053",
+  "error": "#d7474b",
+  "sub": "#545464",
+  "muted": "#8a8980",
+  "border": "#8a8980",
+  "selection": "#c9cbd1",
+  "on_accent": "#f2ecbc"
+}

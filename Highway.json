@@ -1,0 +1,13 @@
+{
+  "name": "Highway",
+  "background": "#212224",
+  "text": "#ededed",
+  "accent": "#006ab3",
+  "heart": "#cf0d17",
+  "error": "#ef7d17",
+  "sub": "#ededed",
+  "muted": "#5c4f49",
+  "border": "#5c4f49",
+  "selection": "#384563",
+  "on_accent": "#ededed"
+}

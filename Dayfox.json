@@ -1,0 +1,13 @@
+{
+  "name": "Dayfox",
+  "background": "#f6f2ee",
+  "text": "#3d2b5a",
+  "accent": "#286983",
+  "heart": "#a5222f",
+  "error": "#b3434e",
+  "sub": "#f2e9e1",
+  "muted": "#534c45",
+  "border": "#2848a9",
+  "selection": "#e7d2be",
+  "on_accent": "#f6f2ee"
+}

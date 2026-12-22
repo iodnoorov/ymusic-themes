@@ -1,0 +1,13 @@
+{
+  "name": "ANSI 1987",
+  "background": "#000000",
+  "text": "#aaaaaa",
+  "accent": "#0000aa",
+  "heart": "#aa0000",
+  "error": "#ff5555",
+  "sub": "#aaaaaa",
+  "muted": "#555555",
+  "border": "#555555",
+  "selection": "#aaaaaa",
+  "on_accent": "#aaaaaa"
+}

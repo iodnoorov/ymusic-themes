@@ -1,0 +1,13 @@
+{
+  "name": "Kaolin Dark",
+  "background": "#18181b",
+  "text": "#e4e4e8",
+  "accent": "#91b9c7",
+  "heart": "#cd5c60",
+  "error": "#e36d5b",
+  "sub": "#e4e4e8",
+  "muted": "#879193",
+  "border": "#4d9391",
+  "selection": "#e4e4e8",
+  "on_accent": "#18181b"
+}

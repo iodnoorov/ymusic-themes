@@ -1,0 +1,13 @@
+{
+  "name": "Everforest Dark Soft",
+  "background": "#333c43",
+  "text": "#d3c6aa",
+  "accent": "#7fbbb3",
+  "heart": "#e67e80",
+  "error": "#e67e80",
+  "sub": "#859289",
+  "muted": "#868d80",
+  "border": "#a7c080",
+  "selection": "#505a60",
+  "on_accent": "#333c43"
+}

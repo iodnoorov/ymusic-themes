@@ -1,0 +1,13 @@
+{
+  "name": "Min Dark",
+  "background": "#1f1f1f",
+  "text": "#f8f8f8",
+  "accent": "#79b8ff",
+  "heart": "#f97583",
+  "error": "#ff7a84",
+  "sub": "#bbbbbb",
+  "muted": "#5c5c5c",
+  "border": "#79b8ff",
+  "selection": "#79b8ff",
+  "on_accent": "#1a1a1a"
+}

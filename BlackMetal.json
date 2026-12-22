@@ -1,0 +1,13 @@
+{
+  "name": "BlackMetal",
+  "background": "#000000",
+  "text": "#ffffff",
+  "accent": "#888888",
+  "heart": "#5f8787",
+  "error": "#5f8787",
+  "sub": "#c1c1c1",
+  "muted": "#333333",
+  "border": "#ffffff",
+  "selection": "#ffffff",
+  "on_accent": "#000000"
+}

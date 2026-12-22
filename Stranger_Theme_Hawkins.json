@@ -1,0 +1,13 @@
+{
+  "name": "Stranger Theme Hawkins",
+  "background": "#2c2218",
+  "text": "#e8dcc8",
+  "accent": "#81a1c1",
+  "heart": "#bf616a",
+  "error": "#dd7f88",
+  "sub": "#e8dcc8",
+  "muted": "#9e8766",
+  "border": "#9e8766",
+  "selection": "#4d4339",
+  "on_accent": "#2c2218"
+}

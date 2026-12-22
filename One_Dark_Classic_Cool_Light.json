@@ -1,0 +1,13 @@
+{
+  "name": "One Dark Classic - Cool Light",
+  "background": "#f6faff",
+  "text": "#323b4a",
+  "accent": "#3775ff",
+  "heart": "#ed4b3f",
+  "error": "#ed4b3f",
+  "sub": "#7d838e",
+  "muted": "#9ca2ad",
+  "border": "#3775ff",
+  "selection": "#d8dce4",
+  "on_accent": "#f6faff"
+}

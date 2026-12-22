@@ -1,0 +1,13 @@
+{
+  "name": "Bliss",
+  "background": "#16181f",
+  "text": "#eaeaea",
+  "accent": "#a198ff",
+  "heart": "#ff6f8d",
+  "error": "#ff7894",
+  "sub": "#c7c7c7",
+  "muted": "#676767",
+  "border": "#c7c7c7",
+  "selection": "#55596d",
+  "on_accent": "#000000"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Pro",
+  "background": "#000000",
+  "text": "#f2f2f2",
+  "accent": "#1f08db",
+  "heart": "#990000",
+  "error": "#e50000",
+  "sub": "#bfbfbf",
+  "muted": "#666666",
+  "border": "#666666",
+  "selection": "#414141",
+  "on_accent": "#f2f2f2"
+}

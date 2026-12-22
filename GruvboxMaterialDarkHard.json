@@ -1,0 +1,13 @@
+{
+  "name": "Gruvbox Material Dark Hard",
+  "background": "#1d2021",
+  "text": "#d4be98",
+  "accent": "#7daea3",
+  "heart": "#ea6962",
+  "error": "#ea6962",
+  "sub": "#d4be98",
+  "muted": "#928374",
+  "border": "#928374",
+  "selection": "#d4be98",
+  "on_accent": "#1d2021"
+}

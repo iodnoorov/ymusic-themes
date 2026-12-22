@@ -1,0 +1,13 @@
+{
+  "name": "OneDark-Pro",
+  "background": "#282c34",
+  "text": "#abb2bf",
+  "accent": "#4aa5f0",
+  "heart": "#e06c75",
+  "error": "#ff616e",
+  "sub": "#d7dae0",
+  "muted": "#4f5666",
+  "border": "#4f5666",
+  "selection": "#abb2bf",
+  "on_accent": "#282c34"
+}

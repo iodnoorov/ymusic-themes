@@ -1,0 +1,13 @@
+{
+  "name": "DimmedMonokai",
+  "background": "#1e1e1e",
+  "text": "#b8bcb9",
+  "accent": "#4e76a1",
+  "heart": "#be3e48",
+  "error": "#fb001e",
+  "sub": "#b8bcb9",
+  "muted": "#888987",
+  "border": "#888987",
+  "selection": "#efcc00",
+  "on_accent": "#1e1e1e"
+}

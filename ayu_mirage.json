@@ -1,0 +1,13 @@
+{
+  "name": "ayu mirage",
+  "background": "#212733",
+  "text": "#d9d7ce",
+  "accent": "#6dcbfa",
+  "heart": "#ed8274",
+  "error": "#f28779",
+  "sub": "#c7c7c7",
+  "muted": "#686868",
+  "border": "#686868",
+  "selection": "#343f4c",
+  "on_accent": "#191e2a"
+}

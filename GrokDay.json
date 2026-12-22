@@ -1,0 +1,13 @@
+{
+  "name": "GrokDay",
+  "background": "#f5f5f5",
+  "text": "#262626",
+  "accent": "#2f64d2",
+  "heart": "#cd3048",
+  "error": "#cd3048",
+  "sub": "#444444",
+  "muted": "#767676",
+  "border": "#767676",
+  "selection": "#d4d4d8",
+  "on_accent": "#f5f5f5"
+}

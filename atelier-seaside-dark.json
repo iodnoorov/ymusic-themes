@@ -1,0 +1,13 @@
+{
+  "name": "Atelier Seaside Dark",
+  "background": "#131513",
+  "text": "#8ca68c",
+  "accent": "#3d62f5",
+  "heart": "#e6193c",
+  "error": "#87711d",
+  "sub": "#8ca68c",
+  "muted": "#687d68",
+  "border": "#687d68",
+  "selection": "#242924",
+  "on_accent": "#131513"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Dainty Dark",
+  "background": "#011423",
+  "text": "#cbe0f0",
+  "accent": "#0fc5ed",
+  "heart": "#e52e2e",
+  "error": "#e52e2e",
+  "sub": "#24eaf7",
+  "muted": "#214969",
+  "border": "#47ff9c",
+  "selection": "#47ff9c",
+  "on_accent": "#011423"
+}

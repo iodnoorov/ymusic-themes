@@ -1,0 +1,13 @@
+{
+  "name": "Material",
+  "background": "#eaeaea",
+  "text": "#222221",
+  "accent": "#134eb2",
+  "heart": "#b7141e",
+  "error": "#e83a3f",
+  "sub": "#eeeeee",
+  "muted": "#424242",
+  "border": "#424242",
+  "selection": "#c1c1c1",
+  "on_accent": "#eeeeee"
+}

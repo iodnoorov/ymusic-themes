@@ -1,0 +1,13 @@
+{
+  "name": "Vaughn",
+  "background": "#25234e",
+  "text": "#dcdccc",
+  "accent": "#5454ff",
+  "heart": "#705050",
+  "error": "#dca3a3",
+  "sub": "#709080",
+  "muted": "#709080",
+  "border": "#709080",
+  "selection": "#b5d5ff",
+  "on_accent": "#dcdccc"
+}

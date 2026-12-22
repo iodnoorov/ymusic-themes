@@ -1,0 +1,13 @@
+{
+  "name": "Gnome Light",
+  "background": "#ffffff",
+  "text": "#171421",
+  "accent": "#12488b",
+  "heart": "#c01c28",
+  "error": "#f66151",
+  "sub": "#d0cfcc",
+  "muted": "#5e5c64",
+  "border": "#5e5c64",
+  "selection": "#000000",
+  "on_accent": "#ffffff"
+}

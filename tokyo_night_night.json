@@ -1,0 +1,13 @@
+{
+  "name": "Tokyo Night",
+  "background": "#1a1b26",
+  "text": "#c0caf5",
+  "accent": "#7aa2f7",
+  "heart": "#f7768e",
+  "error": "#ff899d",
+  "sub": "#a9b1d6",
+  "muted": "#414868",
+  "border": "#7aa2f7",
+  "selection": "#283457",
+  "on_accent": "#15161e"
+}

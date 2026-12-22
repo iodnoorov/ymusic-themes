@@ -1,0 +1,13 @@
+{
+  "name": "fairyfloss",
+  "background": "#5a5475",
+  "text": "#f8f8f0",
+  "accent": "#6c71c4",
+  "heart": "#ff857f",
+  "error": "#f44747",
+  "sub": "#cccccc",
+  "muted": "#c19fd8",
+  "border": "#c19fd8",
+  "selection": "#ffb8d1",
+  "on_accent": "#f8f8f0"
+}

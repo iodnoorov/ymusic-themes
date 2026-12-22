@@ -1,0 +1,13 @@
+{
+  "name": "Desert",
+  "background": "#333333",
+  "text": "#ffffff",
+  "accent": "#cd853f",
+  "heart": "#ff2b2b",
+  "error": "#ff5555",
+  "sub": "#f5deb3",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#b5d5ff",
+  "on_accent": "#333333"
+}

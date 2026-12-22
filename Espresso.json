@@ -1,0 +1,13 @@
+{
+  "name": "Espresso",
+  "background": "#323232",
+  "text": "#ffffff",
+  "accent": "#6c99ba",
+  "heart": "#d25252",
+  "error": "#f00c0c",
+  "sub": "#ededec",
+  "muted": "#535353",
+  "border": "#535353",
+  "selection": "#5b5b5b",
+  "on_accent": "#323232"
+}

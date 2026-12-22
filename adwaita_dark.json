@@ -1,0 +1,13 @@
+{
+  "name": "Adwaita dark",
+  "background": "#1d1d20",
+  "text": "#deddda",
+  "accent": "#62a0ea",
+  "heart": "#ed333b",
+  "error": "#f66151",
+  "sub": "#deddda",
+  "muted": "#9a9996",
+  "border": "#4f4f4f",
+  "selection": "#303030",
+  "on_accent": "#1d1d20"
+}

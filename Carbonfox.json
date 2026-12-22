@@ -1,0 +1,13 @@
+{
+  "name": "Carbonfox",
+  "background": "#161616",
+  "text": "#f2f4f8",
+  "accent": "#78a9ff",
+  "heart": "#ee5396",
+  "error": "#f16da6",
+  "sub": "#dfdfe0",
+  "muted": "#484848",
+  "border": "#78a9ff",
+  "selection": "#2a2a2a",
+  "on_accent": "#161616"
+}

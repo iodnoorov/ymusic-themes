@@ -1,0 +1,13 @@
+{
+  "name": "Atelier Forest Dark",
+  "background": "#1b1918",
+  "text": "#a8a19f",
+  "accent": "#407ee7",
+  "heart": "#f22c40",
+  "error": "#df5320",
+  "sub": "#a8a19f",
+  "muted": "#766e6b",
+  "border": "#766e6b",
+  "selection": "#2c2421",
+  "on_accent": "#1b1918"
+}

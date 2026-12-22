@@ -1,0 +1,13 @@
+{
+  "name": "Piatto Light",
+  "background": "#ffffff",
+  "text": "#414141",
+  "accent": "#3b5ea7",
+  "heart": "#b23670",
+  "error": "#da3365",
+  "sub": "#ffffff",
+  "muted": "#3e3e3e",
+  "border": "#3e3e3e",
+  "selection": "#6f6a4e",
+  "on_accent": "#ffffff"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "1984 dark",
+  "background": "#0d0f31",
+  "text": "#ffffff",
+  "accent": "#46bdff",
+  "heart": "#ff16b0",
+  "error": "#ff16b0",
+  "sub": "#feffff",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#00d5eb",
+  "on_accent": "#000000"
+}

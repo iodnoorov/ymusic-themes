@@ -1,0 +1,13 @@
+{
+  "name": "Bluloco Dark",
+  "background": "#282c34",
+  "text": "#b9c0cb",
+  "accent": "#3476ff",
+  "heart": "#fc2f52",
+  "error": "#ff6480",
+  "sub": "#cdd4e0",
+  "muted": "#8f9aae",
+  "border": "#8f9aae",
+  "selection": "#b9c0cb",
+  "on_accent": "#282c34"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Dawnfox",
+  "background": "#faf4ed",
+  "text": "#575279",
+  "accent": "#286983",
+  "heart": "#b4637a",
+  "error": "#c26d85",
+  "sub": "#e5e9f0",
+  "muted": "#5f5695",
+  "border": "#286983",
+  "selection": "#d0d8d8",
+  "on_accent": "#faf4ed"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Catppuccin-Mocha",
+  "background": "#1e1e2e",
+  "text": "#cdd6f4",
+  "accent": "#89b4fa",
+  "heart": "#f38ba8",
+  "error": "#f38ba8",
+  "sub": "#bac2de",
+  "muted": "#585b70",
+  "border": "#b4befe",
+  "selection": "#f5e0dc",
+  "on_accent": "#1e1e2e"
+}

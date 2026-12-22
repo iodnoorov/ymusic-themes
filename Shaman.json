@@ -1,0 +1,13 @@
+{
+  "name": "Shaman",
+  "background": "#001014",
+  "text": "#405555",
+  "accent": "#449985",
+  "heart": "#b12f2c",
+  "error": "#ff4242",
+  "sub": "#405554",
+  "muted": "#374350",
+  "border": "#374350",
+  "selection": "#415554",
+  "on_accent": "#001014"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Motel Dark",
+  "background": "#242323",
+  "text": "#a5979a",
+  "accent": "#a7868b",
+  "heart": "#956f76",
+  "error": "#ffa28f",
+  "sub": "#a5979a",
+  "muted": "#766b6c",
+  "border": "#5a5354",
+  "selection": "#373434",
+  "on_accent": "#242323"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "DarkOneNuanced",
+  "background": "#282c34",
+  "text": "#abb2bf",
+  "accent": "#61afef",
+  "heart": "#e06c75",
+  "error": "#ff7b86",
+  "sub": "#e6e6e6",
+  "muted": "#4f5666",
+  "border": "#4f5666",
+  "selection": "#4f5666",
+  "on_accent": "#282c34"
+}

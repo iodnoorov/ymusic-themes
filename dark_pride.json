@@ -1,0 +1,13 @@
+{
+  "name": "Dark Pride",
+  "background": "#0d0d1b",
+  "text": "#ccccce",
+  "accent": "#94469b",
+  "heart": "#ca1444",
+  "error": "#cb515d",
+  "sub": "#cf98c1",
+  "muted": "#98218e",
+  "border": "#98218e",
+  "selection": "#002a3a",
+  "on_accent": "#ccccce"
+}

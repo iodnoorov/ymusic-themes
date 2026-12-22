@@ -1,0 +1,13 @@
+{
+  "name": "Midsummer Night",
+  "background": "#1c1e26",
+  "text": "#c6b8b1",
+  "accent": "#35a5bb",
+  "heart": "#d85069",
+  "error": "#d85069",
+  "sub": "#b1c7c9",
+  "muted": "#666666",
+  "border": "#666666",
+  "selection": "#2e303e",
+  "on_accent": "#000000"
+}

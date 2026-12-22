@@ -1,0 +1,13 @@
+{
+  "name": "Floraverse",
+  "background": "#0e0c15",
+  "text": "#dbd0b9",
+  "accent": "#1d6da1",
+  "heart": "#64002c",
+  "error": "#cf2062",
+  "sub": "#f3e0b8",
+  "muted": "#331d4c",
+  "border": "#331d4c",
+  "selection": "#f3e0b8",
+  "on_accent": "#f3e0b8"
+}

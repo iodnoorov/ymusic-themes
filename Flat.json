@@ -1,0 +1,13 @@
+{
+  "name": "Flat",
+  "background": "#002240",
+  "text": "#2bc45d",
+  "accent": "#3066ab",
+  "heart": "#a72320",
+  "error": "#d3302e",
+  "sub": "#afb6b9",
+  "muted": "#202b3b",
+  "border": "#202b3b",
+  "selection": "#782b9c",
+  "on_accent": "#afb6b9"
+}

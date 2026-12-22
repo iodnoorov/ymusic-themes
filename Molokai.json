@@ -1,0 +1,13 @@
+{
+  "name": "Molokai",
+  "background": "#121212",
+  "text": "#bbbbbb",
+  "accent": "#0f7fcf",
+  "heart": "#fa2573",
+  "error": "#f5669c",
+  "sub": "#bbbbbb",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#b4d5ff",
+  "on_accent": "#121212"
+}

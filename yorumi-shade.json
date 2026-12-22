@@ -1,0 +1,13 @@
+{
+  "name": "Yorumi Shade",
+  "background": "#0f101b",
+  "text": "#bdbfcb",
+  "accent": "#42608a",
+  "heart": "#913b3b",
+  "error": "#c65e53",
+  "sub": "#878996",
+  "muted": "#343742",
+  "border": "#1c4642",
+  "selection": "#343742",
+  "on_accent": "#bdbfcb"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "SpaceGray Eighties Dull",
+  "background": "#212121",
+  "text": "#c8c5bc",
+  "accent": "#7b8fa4",
+  "heart": "#b14956",
+  "error": "#ec5f67",
+  "sub": "#b2b8c2",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#262e36",
+  "on_accent": "#15171c"
+}

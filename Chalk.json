@@ -1,0 +1,13 @@
+{
+  "name": "Chalk",
+  "background": "#2b2c2e",
+  "text": "#d2d8d9",
+  "accent": "#2a7fac",
+  "heart": "#b23a51",
+  "error": "#f24840",
+  "sub": "#d2d8d9",
+  "muted": "#888888",
+  "border": "#888888",
+  "selection": "#e3e8ed",
+  "on_accent": "#2b2c2e"
+}

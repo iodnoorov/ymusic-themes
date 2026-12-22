@@ -1,0 +1,13 @@
+{
+  "name": "Sequoia Monochrome Dark",
+  "background": "#0f1014",
+  "text": "#868690",
+  "accent": "#7c829d",
+  "heart": "#999eb2",
+  "error": "#999eb2",
+  "sub": "#868690",
+  "muted": "#575861",
+  "border": "#575861",
+  "selection": "#202028",
+  "on_accent": "#0f1014"
+}

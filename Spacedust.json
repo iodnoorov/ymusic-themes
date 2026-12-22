@@ -1,0 +1,13 @@
+{
+  "name": "Spacedust",
+  "background": "#0a1e24",
+  "text": "#ecefc1",
+  "accent": "#0e548b",
+  "heart": "#e35a00",
+  "error": "#ff8a39",
+  "sub": "#f0f1ce",
+  "muted": "#674c31",
+  "border": "#674c31",
+  "selection": "#0a385c",
+  "on_accent": "#f0f1ce"
+}

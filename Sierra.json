@@ -1,0 +1,13 @@
+{
+  "name": "Sierra",
+  "background": "#1c1a14",
+  "text": "#cacbb9",
+  "accent": "#989876",
+  "heart": "#515a45",
+  "error": "#475a2e",
+  "sub": "#bb7774",
+  "muted": "#a85e5d",
+  "border": "#a85e5d",
+  "selection": "#cacbb9",
+  "on_accent": "#0e0e04"
+}

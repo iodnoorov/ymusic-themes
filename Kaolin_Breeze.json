@@ -1,0 +1,13 @@
+{
+  "name": "Kaolin Breeze",
+  "background": "#ebe8e4",
+  "text": "#383e3f",
+  "accent": "#2683b5",
+  "heart": "#cd5c60",
+  "error": "#ef6787",
+  "sub": "#c9c2bd",
+  "muted": "#7d8468",
+  "border": "#48a9a9",
+  "selection": "#383e3f",
+  "on_accent": "#ebe8e4"
+}

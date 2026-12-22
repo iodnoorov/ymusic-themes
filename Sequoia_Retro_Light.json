@@ -1,0 +1,13 @@
+{
+  "name": "Sequoia Retro Light",
+  "background": "#edeef2",
+  "text": "#282930",
+  "accent": "#456a82",
+  "heart": "#5f7982",
+  "error": "#c99730",
+  "sub": "#282930",
+  "muted": "#42434e",
+  "border": "#42434e",
+  "selection": "#d5d5df",
+  "on_accent": "#edeef2"
+}

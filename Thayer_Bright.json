@@ -1,0 +1,13 @@
+{
+  "name": "Thayer Bright",
+  "background": "#1b1d1e",
+  "text": "#f8f8f8",
+  "accent": "#2656d6",
+  "heart": "#f92672",
+  "error": "#ff5995",
+  "sub": "#ccccc6",
+  "muted": "#505354",
+  "border": "#505354",
+  "selection": "#4d4d4d",
+  "on_accent": "#f8f8f8"
+}

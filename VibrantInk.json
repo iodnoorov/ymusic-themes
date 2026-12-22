@@ -1,0 +1,13 @@
+{
+  "name": "VibrantInk",
+  "background": "#000000",
+  "text": "#ffffff",
+  "accent": "#44b3cc",
+  "heart": "#ff6600",
+  "error": "#ff0000",
+  "sub": "#f4f4f4",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#b4d5ff",
+  "on_accent": "#000000"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Stranger Theme Dimension X",
+  "background": "#1e1a1a",
+  "text": "#e8d5d5",
+  "accent": "#c678dd",
+  "heart": "#ff6b6b",
+  "error": "#ff8989",
+  "sub": "#e8d5d5",
+  "muted": "#9a7c7c",
+  "border": "#9a7c7c",
+  "selection": "#523535",
+  "on_accent": "#1e1a1a"
+}

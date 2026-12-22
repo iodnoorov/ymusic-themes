@@ -1,0 +1,13 @@
+{
+  "name": "Tomorrow Night Eighties",
+  "background": "#2c2c2c",
+  "text": "#cccccc",
+  "accent": "#6699cc",
+  "heart": "#f17779",
+  "error": "#f17779",
+  "sub": "#fffefe",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#505050",
+  "on_accent": "#000000"
+}

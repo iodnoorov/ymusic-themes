@@ -1,0 +1,13 @@
+{
+  "name": "Monoindustrial",
+  "background": "#222c28",
+  "text": "#ffffff",
+  "accent": "#648bd2",
+  "heart": "#a39e64",
+  "error": "#a39e64",
+  "sub": "#ffffff",
+  "muted": "#151c19",
+  "border": "#151c19",
+  "selection": "#909993",
+  "on_accent": "#151c19"
+}

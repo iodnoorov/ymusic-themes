@@ -1,0 +1,13 @@
+{
+  "name": "ChallengerDeep",
+  "background": "#1e1c31",
+  "text": "#cbe3e7",
+  "accent": "#91ddff",
+  "heart": "#ff8080",
+  "error": "#ff5458",
+  "sub": "#cbe3e7",
+  "muted": "#100e23",
+  "border": "#fbfcfc",
+  "selection": "#aaffe4",
+  "on_accent": "#1e1c31"
+}

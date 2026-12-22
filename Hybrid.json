@@ -1,0 +1,13 @@
+{
+  "name": "Hybrid",
+  "background": "#161718",
+  "text": "#b7bcb9",
+  "accent": "#6d90b0",
+  "heart": "#b74d50",
+  "error": "#8c2d32",
+  "sub": "#b5b8b6",
+  "muted": "#1d1e21",
+  "border": "#1d1e21",
+  "selection": "#1e1f22",
+  "on_accent": "#161718"
+}

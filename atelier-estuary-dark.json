@@ -1,0 +1,13 @@
+{
+  "name": "Atelier Estuary Dark",
+  "background": "#22221b",
+  "text": "#929181",
+  "accent": "#36a166",
+  "heart": "#ba6236",
+  "error": "#ae7313",
+  "sub": "#929181",
+  "muted": "#6c6b5a",
+  "border": "#6c6b5a",
+  "selection": "#302f27",
+  "on_accent": "#22221b"
+}

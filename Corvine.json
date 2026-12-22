@@ -1,0 +1,13 @@
+{
+  "name": "Corvine",
+  "background": "#262626",
+  "text": "#c6c6c6",
+  "accent": "#87afd7",
+  "heart": "#d78787",
+  "error": "#ffafaf",
+  "sub": "#c6c6c6",
+  "muted": "#626262",
+  "border": "#626262",
+  "selection": "#626262",
+  "on_accent": "#262626"
+}

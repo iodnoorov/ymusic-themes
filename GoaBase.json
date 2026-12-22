@@ -1,0 +1,13 @@
+{
+  "name": "GoaBase",
+  "background": "#2f0033",
+  "text": "#f6ed00",
+  "accent": "#000482",
+  "heart": "#f78000",
+  "error": "#f800e1",
+  "sub": "#000000",
+  "muted": "#411a6d",
+  "border": "#411a6d",
+  "selection": "#100a24",
+  "on_accent": "#f6ed00"
+}

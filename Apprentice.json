@@ -1,0 +1,13 @@
+{
+  "name": "Apprentice",
+  "background": "#323232",
+  "text": "#c8c8c8",
+  "accent": "#7199bc",
+  "heart": "#be7472",
+  "error": "#ff9900",
+  "sub": "#7f7f7f",
+  "muted": "#555555",
+  "border": "#555555",
+  "selection": "#c1ddff",
+  "on_accent": "#252525"
+}

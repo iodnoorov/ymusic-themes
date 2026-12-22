@@ -1,0 +1,13 @@
+{
+  "name": "Atelier Cave Dark",
+  "background": "#19171c",
+  "text": "#8b8792",
+  "accent": "#576ddb",
+  "heart": "#be4678",
+  "error": "#aa573c",
+  "sub": "#8b8792",
+  "muted": "#655f6d",
+  "border": "#655f6d",
+  "selection": "#26232a",
+  "on_accent": "#19171c"
+}

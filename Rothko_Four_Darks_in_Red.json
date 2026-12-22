@@ -1,0 +1,13 @@
+{
+  "name": "Rothko — Four Darks in Red",
+  "background": "#34120f",
+  "text": "#e1d0cb",
+  "accent": "#a77971",
+  "heart": "#e15a50",
+  "error": "#ff685d",
+  "sub": "#cdb9b1",
+  "muted": "#836560",
+  "border": "#836560",
+  "selection": "#622c26",
+  "on_accent": "#240b08"
+}

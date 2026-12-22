@@ -1,0 +1,13 @@
+{
+  "name": "Alabaster",
+  "background": "#f7f7f7",
+  "text": "#000000",
+  "accent": "#325cc0",
+  "heart": "#aa3731",
+  "error": "#f05050",
+  "sub": "#f7f7f7",
+  "muted": "#777777",
+  "border": "#777777",
+  "selection": "#bfdbfe",
+  "on_accent": "#f7f7f7"
+}

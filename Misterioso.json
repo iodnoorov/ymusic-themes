@@ -1,0 +1,13 @@
+{
+  "name": "Misterioso",
+  "background": "#2d3743",
+  "text": "#e1e1e0",
+  "accent": "#338e86",
+  "heart": "#ff4141",
+  "error": "#ff3241",
+  "sub": "#e1e1df",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#2d37ff",
+  "on_accent": "#000000"
+}

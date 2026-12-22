@@ -1,0 +1,13 @@
+{
+  "name": "One Dark Classic - Deep",
+  "background": "#1a212e",
+  "text": "#93a4c3",
+  "accent": "#41a7fc",
+  "heart": "#f65866",
+  "error": "#f65866",
+  "sub": "#93a4c3",
+  "muted": "#455574",
+  "border": "#41a7fc",
+  "selection": "#2a324a",
+  "on_accent": "#0c0e15"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "One Dark Classic - Deep Light",
+  "background": "#e7edf9",
+  "text": "#29354d",
+  "accent": "#2467ff",
+  "heart": "#ea2f28",
+  "error": "#ea2f28",
+  "sub": "#757d8e",
+  "muted": "#939cad",
+  "border": "#2467ff",
+  "selection": "#c9cfdb",
+  "on_accent": "#e7edf9"
+}

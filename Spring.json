@@ -1,0 +1,13 @@
+{
+  "name": "Spring",
+  "background": "#ffffff",
+  "text": "#4d4d4c",
+  "accent": "#1cd2ee",
+  "heart": "#ff4c83",
+  "error": "#ff0021",
+  "sub": "#fffefe",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#d6d6d6",
+  "on_accent": "#000000"
+}

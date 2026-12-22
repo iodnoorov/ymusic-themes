@@ -1,0 +1,13 @@
+{
+  "name": "Mini Hues Spring Light",
+  "background": "#e0e4de",
+  "text": "#2c2e33",
+  "accent": "#005085",
+  "heart": "#700015",
+  "error": "#700015",
+  "sub": "#a0a39e",
+  "muted": "#64666c",
+  "border": "#2e5e00",
+  "selection": "#a0a39e",
+  "on_accent": "#e0e4de"
+}

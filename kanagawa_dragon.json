@@ -1,0 +1,13 @@
+{
+  "name": "Kanagawa_dragon",
+  "background": "#181616",
+  "text": "#c5c9c5",
+  "accent": "#8ba4b0",
+  "heart": "#c4746e",
+  "error": "#e46876",
+  "sub": "#c8c093",
+  "muted": "#a6a69c",
+  "border": "#a6a69c",
+  "selection": "#2d4f67",
+  "on_accent": "#0d0c0c"
+}

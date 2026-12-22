@@ -1,0 +1,13 @@
+{
+  "name": "Parasio Dark",
+  "background": "#2f1d2e",
+  "text": "#a39d9b",
+  "accent": "#05b6ef",
+  "heart": "#ef6154",
+  "error": "#ef6154",
+  "sub": "#a39d9b",
+  "muted": "#776d70",
+  "border": "#776d70",
+  "selection": "#4f414c",
+  "on_accent": "#2f1d2e"
+}

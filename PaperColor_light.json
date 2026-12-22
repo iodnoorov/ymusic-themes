@@ -1,0 +1,13 @@
+{
+  "name": "PaperColor Light",
+  "background": "#eeeeee",
+  "text": "#444444",
+  "accent": "#0087af",
+  "heart": "#af0000",
+  "error": "#d70000",
+  "sub": "#444444",
+  "muted": "#bcbcbc",
+  "border": "#bcbcbc",
+  "selection": "#bcbcbc",
+  "on_accent": "#eeeeee"
+}

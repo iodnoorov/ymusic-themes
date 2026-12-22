@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Garden Dark",
+  "background": "#1e1f1e",
+  "text": "#969c96",
+  "accent": "#4cb946",
+  "heart": "#3fac39",
+  "error": "#dba070",
+  "sub": "#969c96",
+  "muted": "#5d605c",
+  "border": "#505350",
+  "selection": "#2b2c2a",
+  "on_accent": "#1e1f1e"
+}

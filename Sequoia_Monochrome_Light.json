@@ -1,0 +1,13 @@
+{
+  "name": "Sequoia Monochrome Light",
+  "background": "#edeef2",
+  "text": "#282930",
+  "accent": "#5f6370",
+  "heart": "#525666",
+  "error": "#525666",
+  "sub": "#282930",
+  "muted": "#42434e",
+  "border": "#42434e",
+  "selection": "#d5d5df",
+  "on_accent": "#edeef2"
+}

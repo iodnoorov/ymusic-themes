@@ -1,0 +1,13 @@
+{
+  "name": "Wood",
+  "background": "#331401",
+  "text": "#fffbca",
+  "accent": "#6644cc",
+  "heart": "#d00016",
+  "error": "#ff6481",
+  "sub": "#c8cccd",
+  "muted": "#7a7a7a",
+  "border": "#488800",
+  "selection": "#7a7a7a",
+  "on_accent": "#fffbca"
+}

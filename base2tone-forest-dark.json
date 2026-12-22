@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Forest Dark",
+  "background": "#2a2d2a",
+  "text": "#a1b5a1",
+  "accent": "#687d68",
+  "heart": "#5c705c",
+  "error": "#cbe25a",
+  "sub": "#a1b5a1",
+  "muted": "#535f53",
+  "border": "#485148",
+  "selection": "#353b35",
+  "on_accent": "#2a2d2a"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Wizzy Bright",
+  "background": "#100814",
+  "text": "#b2b8c4",
+  "accent": "#6c88a6",
+  "heart": "#bf7998",
+  "error": "#cf7fb3",
+  "sub": "#abbec5",
+  "muted": "#6f6f6f",
+  "border": "#6f6f6f",
+  "selection": "#4d4d4d",
+  "on_accent": "#100814"
+}

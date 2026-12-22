@@ -1,0 +1,13 @@
+{
+  "name": "Pelton — Ahmi in Egypt",
+  "background": "#12163b",
+  "text": "#eec865",
+  "accent": "#578ef8",
+  "heart": "#f44f5d",
+  "error": "#fa8d87",
+  "sub": "#e2d6c2",
+  "muted": "#434784",
+  "border": "#434784",
+  "selection": "#303166",
+  "on_accent": "#12163b"
+}

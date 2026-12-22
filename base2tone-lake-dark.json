@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Lake Dark",
+  "background": "#192d34",
+  "text": "#7ba8b7",
+  "accent": "#499fbc",
+  "heart": "#3e91ac",
+  "error": "#d6c65c",
+  "sub": "#7ba8b7",
+  "muted": "#3d6876",
+  "border": "#335966",
+  "selection": "#223c44",
+  "on_accent": "#192d34"
+}

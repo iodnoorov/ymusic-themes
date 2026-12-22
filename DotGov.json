@@ -1,0 +1,13 @@
+{
+  "name": "DotGov",
+  "background": "#252b35",
+  "text": "#eaeaea",
+  "accent": "#16b1df",
+  "heart": "#bf081d",
+  "error": "#bf081d",
+  "sub": "#ffffff",
+  "muted": "#181818",
+  "border": "#181818",
+  "selection": "#194080",
+  "on_accent": "#181818"
+}

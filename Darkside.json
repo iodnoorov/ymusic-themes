@@ -1,0 +1,13 @@
+{
+  "name": "Darkside",
+  "background": "#212324",
+  "text": "#b9b9b9",
+  "accent": "#1c98e8",
+  "heart": "#e8331c",
+  "error": "#df5a4f",
+  "sub": "#b9b9b9",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#2f3333",
+  "on_accent": "#000000"
+}

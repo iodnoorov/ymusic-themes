@@ -1,0 +1,13 @@
+{
+  "name": "Osaka Jade",
+  "background": "#111c18",
+  "text": "#c1c497",
+  "accent": "#509475",
+  "heart": "#ff5345",
+  "error": "#db9f9c",
+  "sub": "#f6f5dd",
+  "muted": "#53685b",
+  "border": "#509475",
+  "selection": "#23372b",
+  "on_accent": "#111c18"
+}

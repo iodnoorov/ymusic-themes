@@ -1,0 +1,13 @@
+{
+  "name": "Nightfox",
+  "background": "#192330",
+  "text": "#cdcecf",
+  "accent": "#719cd6",
+  "heart": "#c94f6d",
+  "error": "#d16983",
+  "sub": "#dfdfe0",
+  "muted": "#575860",
+  "border": "#719cd6",
+  "selection": "#2b3b51",
+  "on_accent": "#192330"
+}

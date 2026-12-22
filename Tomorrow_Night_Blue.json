@@ -1,0 +1,13 @@
+{
+  "name": "Tomorrow Night Blue",
+  "background": "#002450",
+  "text": "#fffefe",
+  "accent": "#badaff",
+  "heart": "#ff9ca3",
+  "error": "#ff9ca3",
+  "sub": "#fffefe",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#003e8e",
+  "on_accent": "#000000"
+}

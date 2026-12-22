@@ -1,0 +1,13 @@
+{
+  "name": "Github",
+  "background": "#f4f4f4",
+  "text": "#3e3e3e",
+  "accent": "#003e8a",
+  "heart": "#970b16",
+  "error": "#de0000",
+  "sub": "#ffffff",
+  "muted": "#666666",
+  "border": "#666666",
+  "selection": "#a9c1e2",
+  "on_accent": "#ffffff"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Zacess Cream",
+  "background": "#fdf6e3",
+  "text": "#000000",
+  "accent": "#015ac2",
+  "heart": "#c1000a",
+  "error": "#df0010",
+  "sub": "#434343",
+  "muted": "#484848",
+  "border": "#004498",
+  "selection": "#7401ca",
+  "on_accent": "#fdf6e3"
+}

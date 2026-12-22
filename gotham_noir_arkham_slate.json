@@ -1,0 +1,13 @@
+{
+  "name": "Gotham Noir - Arkham Slate",
+  "background": "#1d1f21",
+  "text": "#dad5c7",
+  "accent": "#80b0dc",
+  "heart": "#e37370",
+  "error": "#ec918f",
+  "sub": "#dad5c7",
+  "muted": "#929690",
+  "border": "#929690",
+  "selection": "#373e47",
+  "on_accent": "#1d1f21"
+}

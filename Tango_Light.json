@@ -1,0 +1,13 @@
+{
+  "name": "Tango Light",
+  "background": "#ffffff",
+  "text": "#000000",
+  "accent": "#3465a4",
+  "heart": "#cc0000",
+  "error": "#ef2929",
+  "sub": "#d3d7cf",
+  "muted": "#555753",
+  "border": "#555753",
+  "selection": "#b4d5ff",
+  "on_accent": "#ffffff"
+}

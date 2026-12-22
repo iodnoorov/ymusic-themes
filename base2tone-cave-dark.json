@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Cave Dark",
+  "background": "#222021",
+  "text": "#9f999b",
+  "accent": "#9c818b",
+  "heart": "#936c7a",
+  "error": "#ddaf3c",
+  "sub": "#9f999b",
+  "muted": "#635f60",
+  "border": "#565254",
+  "selection": "#2f2d2e",
+  "on_accent": "#222021"
+}

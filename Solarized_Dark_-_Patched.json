@@ -1,0 +1,13 @@
+{
+  "name": "Solarized Dark - Patched",
+  "background": "#001e26",
+  "text": "#708183",
+  "accent": "#2075c7",
+  "heart": "#d01b24",
+  "error": "#bd3612",
+  "sub": "#e9e2cb",
+  "muted": "#465a61",
+  "border": "#465a61",
+  "selection": "#002731",
+  "on_accent": "#e9e2cb"
+}

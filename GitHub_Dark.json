@@ -1,0 +1,13 @@
+{
+  "name": "GitHub Dark",
+  "background": "#0d1117",
+  "text": "#c9d1d9",
+  "accent": "#58a6ff",
+  "heart": "#ff7b72",
+  "error": "#ffa198",
+  "sub": "#b1bac4",
+  "muted": "#6e7681",
+  "border": "#6e7681",
+  "selection": "#58a6ff",
+  "on_accent": "#0d1117"
+}

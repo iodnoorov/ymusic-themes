@@ -1,0 +1,13 @@
+{
+  "name": "Gotham Noir - Batcomputer",
+  "background": "#101215",
+  "text": "#dce0e5",
+  "accent": "#72b4f5",
+  "heart": "#ee6b78",
+  "error": "#f68e99",
+  "sub": "#dce0e5",
+  "muted": "#828a96",
+  "border": "#828a96",
+  "selection": "#2b3440",
+  "on_accent": "#101215"
+}

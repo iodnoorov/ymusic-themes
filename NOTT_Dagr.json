@@ -1,0 +1,13 @@
+{
+  "name": "NOTT Dagr",
+  "background": "#ffffff",
+  "text": "#17171b",
+  "accent": "#3764cd",
+  "heart": "#d33e0d",
+  "error": "#b73509",
+  "sub": "#17171b",
+  "muted": "#5b697b",
+  "border": "#5b697b",
+  "selection": "#e0dbfc",
+  "on_accent": "#ffffff"
+}

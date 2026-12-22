@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Space Dark",
+  "background": "#24242e",
+  "text": "#a1a1b5",
+  "accent": "#767693",
+  "heart": "#7676f4",
+  "error": "#f37b3f",
+  "sub": "#a1a1b5",
+  "muted": "#5b5b76",
+  "border": "#515167",
+  "selection": "#333342",
+  "on_accent": "#24242e"
+}

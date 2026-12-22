@@ -1,0 +1,13 @@
+{
+  "name": "Hardcore",
+  "background": "#121212",
+  "text": "#a0a0a0",
+  "accent": "#66d9ef",
+  "heart": "#f92672",
+  "error": "#ff669d",
+  "sub": "#ccccc6",
+  "muted": "#505354",
+  "border": "#505354",
+  "selection": "#453a39",
+  "on_accent": "#121212"
+}

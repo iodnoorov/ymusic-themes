@@ -1,0 +1,13 @@
+{
+  "name": "Belafonte Night",
+  "background": "#20111a",
+  "text": "#958b83",
+  "accent": "#416978",
+  "heart": "#bd100d",
+  "error": "#bd100d",
+  "sub": "#958b83",
+  "muted": "#5e5252",
+  "border": "#5e5252",
+  "selection": "#45363b",
+  "on_accent": "#20111a"
+}

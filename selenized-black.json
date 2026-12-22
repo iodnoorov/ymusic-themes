@@ -1,0 +1,13 @@
+{
+  "name": "Selenized Black",
+  "background": "#181818",
+  "text": "#b9b9b9",
+  "accent": "#368aeb",
+  "heart": "#ed4a46",
+  "error": "#ff5e56",
+  "sub": "#777777",
+  "muted": "#3b3b3b",
+  "border": "#3b3b3b",
+  "selection": "#3b3b3b",
+  "on_accent": "#181818"
+}

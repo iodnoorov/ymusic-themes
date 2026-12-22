@@ -1,0 +1,13 @@
+{
+  "name": "OneDark",
+  "background": "#282c34",
+  "text": "#979eab",
+  "accent": "#61afef",
+  "heart": "#e06c75",
+  "error": "#d19a66",
+  "sub": "#979eab",
+  "muted": "#393e48",
+  "border": "#393e48",
+  "selection": "#393e48",
+  "on_accent": "#282c34"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Mini Cyan",
+  "background": "#0a2a2a",
+  "text": "#d0d0d0",
+  "accent": "#a9d4ff",
+  "heart": "#ebcd91",
+  "error": "#ebcd91",
+  "sub": "#d0d0d0",
+  "muted": "#788a8a",
+  "border": "#a9d4ff",
+  "selection": "#556868",
+  "on_accent": "#0a2a2a"
+}

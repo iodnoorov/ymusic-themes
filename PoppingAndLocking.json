@@ -1,0 +1,13 @@
+{
+  "name": "Popping and Locking",
+  "background": "#181921",
+  "text": "#ebdbb2",
+  "accent": "#458588",
+  "heart": "#cc241d",
+  "error": "#f42c3e",
+  "sub": "#a89984",
+  "muted": "#928374",
+  "border": "#00ff00",
+  "selection": "#ebdbb2",
+  "on_accent": "#181921"
+}

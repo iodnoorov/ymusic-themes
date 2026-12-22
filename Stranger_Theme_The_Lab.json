@@ -1,0 +1,13 @@
+{
+  "name": "Stranger Theme The Lab",
+  "background": "#1a1d26",
+  "text": "#e0e5ec",
+  "accent": "#7fdbff",
+  "heart": "#ff4136",
+  "error": "#ff5f54",
+  "sub": "#e0e5ec",
+  "muted": "#73879c",
+  "border": "#73879c",
+  "selection": "#3c3f48",
+  "on_accent": "#1a1d26"
+}

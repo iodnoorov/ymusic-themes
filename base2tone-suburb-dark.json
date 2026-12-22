@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Suburb Dark",
+  "background": "#1e202f",
+  "text": "#878ba6",
+  "accent": "#8696fd",
+  "heart": "#7586f5",
+  "error": "#fe81b5",
+  "sub": "#878ba6",
+  "muted": "#4f5472",
+  "border": "#444864",
+  "selection": "#292c3d",
+  "on_accent": "#1e202f"
+}

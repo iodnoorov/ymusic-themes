@@ -1,0 +1,13 @@
+{
+  "name": "1984 orwellian",
+  "background": "#2e2923",
+  "text": "#f1f1f1",
+  "accent": "#356fe4",
+  "heart": "#e74946",
+  "error": "#e74946",
+  "sub": "#f1f1f1",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#3fc4ce",
+  "on_accent": "#000000"
+}

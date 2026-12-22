@@ -1,0 +1,13 @@
+{
+  "name": "vimbones",
+  "background": "#f0f0ca",
+  "text": "#353535",
+  "accent": "#286486",
+  "heart": "#a8334c",
+  "error": "#94253e",
+  "sub": "#353535",
+  "muted": "#c6c6a3",
+  "border": "#c6c6a3",
+  "selection": "#d7d7d7",
+  "on_accent": "#f0f0ca"
+}

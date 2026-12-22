@@ -1,0 +1,13 @@
+{
+  "name": "Brogrammer",
+  "background": "#131313",
+  "text": "#d6dae4",
+  "accent": "#2a84d2",
+  "heart": "#f71118",
+  "error": "#de342e",
+  "sub": "#d6dae4",
+  "muted": "#d6dae4",
+  "border": "#d6dae4",
+  "selection": "#1f1f1f",
+  "on_accent": "#131313"
+}

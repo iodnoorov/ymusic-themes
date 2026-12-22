@@ -1,0 +1,13 @@
+{
+  "name": "Monokai",
+  "background": "#272822",
+  "text": "#f8f8f2",
+  "accent": "#66d9ef",
+  "heart": "#f92672",
+  "error": "#f92672",
+  "sub": "#f8f8f2",
+  "muted": "#75715e",
+  "border": "#75715e",
+  "selection": "#f8f8f2",
+  "on_accent": "#272822"
+}

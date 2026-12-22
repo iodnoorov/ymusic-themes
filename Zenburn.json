@@ -1,0 +1,13 @@
+{
+  "name": "Zenburn",
+  "background": "#3f3f3f",
+  "text": "#dcdccc",
+  "accent": "#506070",
+  "heart": "#705050",
+  "error": "#dca3a3",
+  "sub": "#dcdccc",
+  "muted": "#709080",
+  "border": "#709080",
+  "selection": "#21322f",
+  "on_accent": "#dcdccc"
+}

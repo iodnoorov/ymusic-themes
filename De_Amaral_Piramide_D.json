@@ -1,0 +1,13 @@
+{
+  "name": "De Amaral — Pirámide D",
+  "background": "#95621c",
+  "text": "#fffbf5",
+  "accent": "#ecd3b4",
+  "heart": "#ffcca1",
+  "error": "#ffd9b9",
+  "sub": "#ebdcc2",
+  "muted": "#dcc7af",
+  "border": "#dcc7af",
+  "selection": "#5d411f",
+  "on_accent": "#3d3021"
+}

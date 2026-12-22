@@ -1,0 +1,13 @@
+{
+  "name": "Espresso Libre",
+  "background": "#2a211c",
+  "text": "#b8a898",
+  "accent": "#0066ff",
+  "heart": "#cc0000",
+  "error": "#ef2828",
+  "sub": "#d3d7cf",
+  "muted": "#545753",
+  "border": "#545753",
+  "selection": "#c3dcff",
+  "on_accent": "#000000"
+}

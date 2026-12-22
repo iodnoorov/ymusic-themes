@@ -1,0 +1,13 @@
+{
+  "name": "School Boy Mono Dark",
+  "background": "#0b230a",
+  "text": "#bfbfbf",
+  "accent": "#bfbfbf",
+  "heart": "#bfbfbf",
+  "error": "#dddddd",
+  "sub": "#bfbfbf",
+  "muted": "#21631e",
+  "border": "#dddddd",
+  "selection": "#bfbfbf",
+  "on_accent": "#0b230a"
+}

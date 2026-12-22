@@ -1,0 +1,13 @@
+{
+  "name": "Condo — The Fallen Butler",
+  "background": "#221227",
+  "text": "#e3e1db",
+  "accent": "#7ba4d9",
+  "heart": "#eb7e63",
+  "error": "#ffad8d",
+  "sub": "#e3e1db",
+  "muted": "#75657c",
+  "border": "#75657c",
+  "selection": "#452e4c",
+  "on_accent": "#221227"
+}

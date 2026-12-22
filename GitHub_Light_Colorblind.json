@@ -1,0 +1,13 @@
+{
+  "name": "GitHub Light Colorblind",
+  "background": "#ffffff",
+  "text": "#24292f",
+  "accent": "#0969da",
+  "heart": "#b35900",
+  "error": "#8a4600",
+  "sub": "#6e7781",
+  "muted": "#57606a",
+  "border": "#57606a",
+  "selection": "#0969da",
+  "on_accent": "#ffffff"
+}

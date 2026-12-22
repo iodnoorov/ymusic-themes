@@ -1,0 +1,13 @@
+{
+  "name": "Kaolin Ocean",
+  "background": "#14141e",
+  "text": "#e6e6e8",
+  "accent": "#4ca6e8",
+  "heart": "#e84c58",
+  "error": "#e84c58",
+  "sub": "#e6e6e8",
+  "muted": "#545c5e",
+  "border": "#6bd9db",
+  "selection": "#e6e6e8",
+  "on_accent": "#14141e"
+}

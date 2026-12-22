@@ -1,0 +1,13 @@
+{
+  "name": "FishTank",
+  "background": "#222436",
+  "text": "#eceffd",
+  "accent": "#525fb8",
+  "heart": "#c60049",
+  "error": "#d94a8a",
+  "sub": "#eceffc",
+  "muted": "#6c5a30",
+  "border": "#6c5a30",
+  "selection": "#fcf6e8",
+  "on_accent": "#eceffd"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Earthsong",
+  "background": "#282420",
+  "text": "#e5c6a8",
+  "accent": "#1397b9",
+  "heart": "#c84134",
+  "error": "#ff6459",
+  "sub": "#e5c5a9",
+  "muted": "#665e54",
+  "border": "#665e54",
+  "selection": "#111417",
+  "on_accent": "#111417"
+}

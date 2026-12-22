@@ -1,0 +1,13 @@
+{
+  "name": "Serendipity Morning",
+  "background": "#f6f7fb",
+  "text": "#3f4363",
+  "accent": "#6288d8",
+  "heart": "#c25a4d",
+  "error": "#c25a4d",
+  "sub": "#3f4363",
+  "muted": "#505575",
+  "border": "#505575",
+  "selection": "#e7e8ee",
+  "on_accent": "#f6f7fb"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Meadow Dark",
+  "background": "#192834",
+  "text": "#7b9eb7",
+  "accent": "#4299d7",
+  "heart": "#277fbe",
+  "error": "#8cdd3c",
+  "sub": "#7b9eb7",
+  "muted": "#3d5e76",
+  "border": "#335166",
+  "selection": "#223644",
+  "on_accent": "#192834"
+}

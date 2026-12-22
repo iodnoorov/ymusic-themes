@@ -1,0 +1,13 @@
+{
+  "name": "Hipster Green",
+  "background": "#0f0a05",
+  "text": "#84c137",
+  "accent": "#246db2",
+  "heart": "#b6204a",
+  "error": "#e50000",
+  "sub": "#bfbfbf",
+  "muted": "#666666",
+  "border": "#666666",
+  "selection": "#083905",
+  "on_accent": "#000000"
+}

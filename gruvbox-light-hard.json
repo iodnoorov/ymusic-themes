@@ -1,0 +1,13 @@
+{
+  "name": "Gruvbox Light Hard",
+  "background": "#f9f5d7",
+  "text": "#3c3836",
+  "accent": "#458588",
+  "heart": "#cc241d",
+  "error": "#9d0006",
+  "sub": "#7c6f64",
+  "muted": "#928374",
+  "border": "#928374",
+  "selection": "#d65d0e",
+  "on_accent": "#f9f5d7"
+}

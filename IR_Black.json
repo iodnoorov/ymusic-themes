@@ -1,0 +1,13 @@
+{
+  "name": "IR Black",
+  "background": "#000000",
+  "text": "#f1f1f1",
+  "accent": "#96cafd",
+  "heart": "#fa6c5f",
+  "error": "#fcb6af",
+  "sub": "#eeedee",
+  "muted": "#7b7b7b",
+  "border": "#7b7b7b",
+  "selection": "#b4d5ff",
+  "on_accent": "#000000"
+}

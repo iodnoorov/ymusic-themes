@@ -1,0 +1,13 @@
+{
+  "name": "Pnevma",
+  "background": "#1c1c1c",
+  "text": "#d0d0d0",
+  "accent": "#7fa5bd",
+  "heart": "#a36666",
+  "error": "#d78787",
+  "sub": "#d0d0d0",
+  "muted": "#4a4845",
+  "border": "#4a4845",
+  "selection": "#4d4d4d",
+  "on_accent": "#1c1c1c"
+}

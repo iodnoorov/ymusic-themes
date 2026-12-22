@@ -1,0 +1,13 @@
+{
+  "name": "Copland OS",
+  "background": "#001b33",
+  "text": "#6ebeff",
+  "accent": "#605bc6",
+  "heart": "#cb0102",
+  "error": "#ed3a2c",
+  "sub": "#dddddd",
+  "muted": "#767676",
+  "border": "#767676",
+  "selection": "#6ebebd",
+  "on_accent": "#dddddd"
+}

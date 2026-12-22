@@ -1,0 +1,13 @@
+{
+  "name": "Twice",
+  "background": "#1a1512",
+  "text": "#ede6df",
+  "accent": "#2253a3",
+  "heart": "#e62722",
+  "error": "#ff8a85",
+  "sub": "#bdb5ad",
+  "muted": "#6b5f55",
+  "border": "#ff1f8e",
+  "selection": "#ff1f8e",
+  "on_accent": "#ede6df"
+}

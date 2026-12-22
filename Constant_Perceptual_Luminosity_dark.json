@@ -1,0 +1,13 @@
+{
+  "name": "Constant Perceptual Luminosity (dark)",
+  "background": "#000000",
+  "text": "#777777",
+  "accent": "#3123ff",
+  "heart": "#b10b00",
+  "error": "#ff3d2b",
+  "sub": "#777777",
+  "muted": "#464646",
+  "border": "#464646",
+  "selection": "#464646",
+  "on_accent": "#000000"
+}

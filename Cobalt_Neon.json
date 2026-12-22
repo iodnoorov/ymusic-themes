@@ -1,0 +1,13 @@
+{
+  "name": "Cobalt Neon",
+  "background": "#142838",
+  "text": "#8ff586",
+  "accent": "#8ff586",
+  "heart": "#ff2320",
+  "error": "#d4312e",
+  "sub": "#ba45b1",
+  "muted": "#fff688",
+  "border": "#fff688",
+  "selection": "#084fb0",
+  "on_accent": "#142630"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Cherry Midnight",
+  "background": "#101017",
+  "text": "#bdc3df",
+  "accent": "#73a9ff",
+  "heart": "#ff568e",
+  "error": "#ff69a2",
+  "sub": "#dedeff",
+  "muted": "#43435a",
+  "border": "#43435a",
+  "selection": "#bdc3df",
+  "on_accent": "#101017"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ayu",
+  "background": "#0e1419",
+  "text": "#e5e1cf",
+  "accent": "#36a3d9",
+  "heart": "#ff3333",
+  "error": "#ff6565",
+  "sub": "#ffffff",
+  "muted": "#323232",
+  "border": "#323232",
+  "selection": "#243340",
+  "on_accent": "#000000"
+}

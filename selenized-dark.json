@@ -1,0 +1,13 @@
+{
+  "name": "Selenized Dark",
+  "background": "#103c48",
+  "text": "#adbcbc",
+  "accent": "#4695f7",
+  "heart": "#fa5750",
+  "error": "#ff665c",
+  "sub": "#72898f",
+  "muted": "#325b66",
+  "border": "#325b66",
+  "selection": "#325b66",
+  "on_accent": "#103c48"
+}

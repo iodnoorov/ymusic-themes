@@ -1,0 +1,13 @@
+{
+  "name": "Modus Vivendi",
+  "background": "#000000",
+  "text": "#ffffff",
+  "accent": "#2fafff",
+  "heart": "#ff5f59",
+  "error": "#ff7f9f",
+  "sub": "#a6a6a6",
+  "muted": "#595959",
+  "border": "#c6daff",
+  "selection": "#5a5a5a",
+  "on_accent": "#000000"
+}

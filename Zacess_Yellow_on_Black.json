@@ -1,0 +1,13 @@
+{
+  "name": "Zacess Yellow on Black",
+  "background": "#000000",
+  "text": "#ffeb3b",
+  "accent": "#90c1ff",
+  "heart": "#ffa79b",
+  "error": "#ffd5ce",
+  "sub": "#d9d9d9",
+  "muted": "#c8c8c8",
+  "border": "#ffeb3b",
+  "selection": "#09bcc4",
+  "on_accent": "#000000"
+}

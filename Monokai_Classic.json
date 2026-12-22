@@ -1,0 +1,13 @@
+{
+  "name": "Monokai Classic",
+  "background": "#3b3c35",
+  "text": "#fdfff1",
+  "accent": "#fc961f",
+  "heart": "#f82570",
+  "error": "#f82570",
+  "sub": "#fdfff1",
+  "muted": "#6e7066",
+  "border": "#6e7066",
+  "selection": "#fdfff1",
+  "on_accent": "#3b3c35"
+}

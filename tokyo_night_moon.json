@@ -1,0 +1,13 @@
+{
+  "name": "Tokyo Night Moon",
+  "background": "#222436",
+  "text": "#c8d3f5",
+  "accent": "#82aaff",
+  "heart": "#ff757f",
+  "error": "#ff8d94",
+  "sub": "#828bb8",
+  "muted": "#444a73",
+  "border": "#82aaff",
+  "selection": "#2d3f76",
+  "on_accent": "#1b1d2b"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Wombat",
+  "background": "#171717",
+  "text": "#ded9ce",
+  "accent": "#5da9f6",
+  "heart": "#ff605a",
+  "error": "#f58b7f",
+  "sub": "#ded9ce",
+  "muted": "#313131",
+  "border": "#313131",
+  "selection": "#453a39",
+  "on_accent": "#000000"
+}

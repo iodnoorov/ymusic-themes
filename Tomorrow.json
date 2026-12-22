@@ -1,0 +1,13 @@
+{
+  "name": "Tomorrow",
+  "background": "#ffffff",
+  "text": "#4c4c4c",
+  "accent": "#4170ae",
+  "heart": "#c82828",
+  "error": "#c82828",
+  "sub": "#fffefe",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#d6d6d6",
+  "on_accent": "#ffffff"
+}

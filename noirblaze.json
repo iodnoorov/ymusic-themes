@@ -1,0 +1,13 @@
+{
+  "name": "noirblaze",
+  "background": "#121212",
+  "text": "#d5d5d5",
+  "accent": "#b0b0b0",
+  "heart": "#ff0088",
+  "error": "#fd319e",
+  "sub": "#d5d5d5",
+  "muted": "#737373",
+  "border": "#ff0088",
+  "selection": "#b0b0b0",
+  "on_accent": "#121212"
+}

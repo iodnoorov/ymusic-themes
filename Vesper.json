@@ -1,0 +1,13 @@
+{
+  "name": "Vesper",
+  "background": "#000000",
+  "text": "#ffffff",
+  "accent": "#ebb58c",
+  "heart": "#ff6600",
+  "error": "#ebb58c",
+  "sub": "#ffffff",
+  "muted": "#333333",
+  "border": "#ebb58c",
+  "selection": "#ebb58c",
+  "on_accent": "#000000"
+}

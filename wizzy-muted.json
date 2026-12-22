@@ -1,0 +1,13 @@
+{
+  "name": "Wizzy Muted",
+  "background": "#100814",
+  "text": "#b2b8c4",
+  "accent": "#4a6684",
+  "heart": "#9d5776",
+  "error": "#cf5e91",
+  "sub": "#9aadb2",
+  "muted": "#4e4e4e",
+  "border": "#4e4e4e",
+  "selection": "#4d4d4d",
+  "on_accent": "#100814"
+}

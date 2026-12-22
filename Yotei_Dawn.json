@@ -1,0 +1,13 @@
+{
+  "name": "Yotei Dawn",
+  "background": "#fff7fb",
+  "text": "#35263d",
+  "accent": "#256d85",
+  "heart": "#b13a85",
+  "error": "#b13a85",
+  "sub": "#f2ddeb",
+  "muted": "#8a748f",
+  "border": "#fd4200",
+  "selection": "#e8c4f4",
+  "on_accent": "#fff7fb"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Lavender Dark",
+  "background": "#201d2a",
+  "text": "#9992b0",
+  "accent": "#a286fd",
+  "heart": "#9375f5",
+  "error": "#dba8ff",
+  "sub": "#9992b0",
+  "muted": "#625a7c",
+  "border": "#4b455f",
+  "selection": "#2c2839",
+  "on_accent": "#201d2a"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Renault Style",
+  "background": "#3a3a3a",
+  "text": "#e9cb7b",
+  "accent": "#0000b2",
+  "heart": "#990000",
+  "error": "#e50000",
+  "sub": "#bfbfbf",
+  "muted": "#666666",
+  "border": "#666666",
+  "selection": "#958553",
+  "on_accent": "#e9cb7b"
+}

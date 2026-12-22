@@ -1,0 +1,13 @@
+{
+  "name": "ToyChest",
+  "background": "#23364a",
+  "text": "#30cf7b",
+  "accent": "#325d96",
+  "heart": "#be2d26",
+  "error": "#dd5943",
+  "sub": "#23d082",
+  "muted": "#326889",
+  "border": "#326889",
+  "selection": "#5f207a",
+  "on_accent": "#23d082"
+}

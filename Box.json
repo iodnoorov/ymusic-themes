@@ -1,0 +1,13 @@
+{
+  "name": "Box",
+  "background": "#141d2b",
+  "text": "#9fef00",
+  "accent": "#0d73cc",
+  "heart": "#cc0403",
+  "error": "#f2201f",
+  "sub": "#dddddd",
+  "muted": "#767676",
+  "border": "#00ff00",
+  "selection": "#a4b1cd",
+  "on_accent": "#000000"
+}

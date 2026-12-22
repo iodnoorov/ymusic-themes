@@ -1,0 +1,13 @@
+{
+  "name": "Treehouse",
+  "background": "#191919",
+  "text": "#776b53",
+  "accent": "#578499",
+  "heart": "#b1270e",
+  "error": "#ed5c20",
+  "sub": "#776b53",
+  "muted": "#423625",
+  "border": "#423625",
+  "selection": "#776b53",
+  "on_accent": "#191919"
+}

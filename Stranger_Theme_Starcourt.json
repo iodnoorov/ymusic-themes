@@ -1,0 +1,13 @@
+{
+  "name": "Stranger Theme Starcourt",
+  "background": "#1a1a2e",
+  "text": "#eaeaea",
+  "accent": "#ba55d3",
+  "heart": "#ff6b6b",
+  "error": "#ff8989",
+  "sub": "#eaeaea",
+  "muted": "#8c77c3",
+  "border": "#8c77c3",
+  "selection": "#3d3d66",
+  "on_accent": "#1a1a2e"
+}

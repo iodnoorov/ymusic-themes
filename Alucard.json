@@ -1,0 +1,13 @@
+{
+  "name": "Alucard",
+  "background": "#222330",
+  "text": "#cef3ff",
+  "accent": "#3282ff",
+  "heart": "#ff5555",
+  "error": "#ff5454",
+  "sub": "#bbbbbb",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#44475a",
+  "on_accent": "#000000"
+}

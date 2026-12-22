@@ -1,0 +1,13 @@
+{
+  "name": "VSCode_Dark",
+  "background": "#1e1e1e",
+  "text": "#cccccc",
+  "accent": "#3b8eea",
+  "heart": "#f14c4c",
+  "error": "#cd3131",
+  "sub": "#e5e5e5",
+  "muted": "#666666",
+  "border": "#e7e7e7",
+  "selection": "#264f78",
+  "on_accent": "#000000"
+}

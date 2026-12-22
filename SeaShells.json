@@ -1,0 +1,13 @@
+{
+  "name": "SeaShells",
+  "background": "#08131a",
+  "text": "#deb88d",
+  "accent": "#1d4850",
+  "heart": "#d05023",
+  "error": "#d38677",
+  "sub": "#deb88d",
+  "muted": "#424b52",
+  "border": "#424b52",
+  "selection": "#1e4862",
+  "on_accent": "#deb88d"
+}

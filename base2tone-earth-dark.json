@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Earth Dark",
+  "background": "#322d29",
+  "text": "#b5a9a1",
+  "accent": "#88786d",
+  "heart": "#816d5f",
+  "error": "#e6b84d",
+  "sub": "#b5a9a1",
+  "muted": "#6a5f58",
+  "border": "#5b534d",
+  "selection": "#3f3a37",
+  "on_accent": "#322d29"
+}

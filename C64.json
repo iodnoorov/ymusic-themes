@@ -1,0 +1,13 @@
+{
+  "name": "C64",
+  "background": "#40318d",
+  "text": "#7869c4",
+  "accent": "#40318d",
+  "heart": "#883932",
+  "error": "#883932",
+  "sub": "#ffffff",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#7869c4",
+  "on_accent": "#ffffff"
+}

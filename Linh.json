@@ -1,0 +1,13 @@
+{
+  "name": "Linh",
+  "background": "#232323",
+  "text": "#6ebefe",
+  "accent": "#b26cb7",
+  "heart": "#c56360",
+  "error": "#e95752",
+  "sub": "#d6d6d6",
+  "muted": "#717171",
+  "border": "#717171",
+  "selection": "#555555",
+  "on_accent": "#232323"
+}

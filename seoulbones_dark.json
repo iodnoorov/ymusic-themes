@@ -1,0 +1,13 @@
+{
+  "name": "seoulbones_dark",
+  "background": "#4b4b4b",
+  "text": "#dddddd",
+  "accent": "#97bdde",
+  "heart": "#e388a3",
+  "error": "#eb99b1",
+  "sub": "#dddddd",
+  "muted": "#6c6465",
+  "border": "#6c6465",
+  "selection": "#777777",
+  "on_accent": "#4b4b4b"
+}

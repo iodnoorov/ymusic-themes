@@ -1,0 +1,13 @@
+{
+  "name": "GrokNight",
+  "background": "#0a0a0a",
+  "text": "#e1e1e1",
+  "accent": "#7aa2f7",
+  "heart": "#f7768e",
+  "error": "#f7768e",
+  "sub": "#c8c8c8",
+  "muted": "#6c6c6c",
+  "border": "#6c6c6c",
+  "selection": "#323237",
+  "on_accent": "#0a0a0a"
+}

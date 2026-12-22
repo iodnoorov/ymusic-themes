@@ -1,0 +1,13 @@
+{
+  "name": "snazzy",
+  "background": "#282a36",
+  "text": "#eff0eb",
+  "accent": "#57c7ff",
+  "heart": "#ff5c57",
+  "error": "#ff5c57",
+  "sub": "#f1f1f0",
+  "muted": "#686868",
+  "border": "#686868",
+  "selection": "#fffacd",
+  "on_accent": "#282a36"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Clear Paper",
+  "background": "#faf7f0",
+  "text": "#1a1713",
+  "accent": "#0a3c8c",
+  "heart": "#891919",
+  "error": "#8b171c",
+  "sub": "#3d372f",
+  "muted": "#4a4239",
+  "border": "#0a3c8c",
+  "selection": "#f5e08c",
+  "on_accent": "#faf7f0"
+}

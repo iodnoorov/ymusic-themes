@@ -1,0 +1,13 @@
+{
+  "name": "NOTT Rökkr",
+  "background": "#242424",
+  "text": "#eeeeee",
+  "accent": "#99c1fd",
+  "heart": "#fd7d55",
+  "error": "#fd9c7e",
+  "sub": "#eeeeee",
+  "muted": "#8f9cae",
+  "border": "#8f9cae",
+  "selection": "#423c5d",
+  "on_accent": "#242424"
+}

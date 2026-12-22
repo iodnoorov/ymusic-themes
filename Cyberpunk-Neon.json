@@ -1,0 +1,13 @@
+{
+  "name": "Cyberpunk Neon",
+  "background": "#000b1e",
+  "text": "#0abdc6",
+  "accent": "#133e7c",
+  "heart": "#ff0000",
+  "error": "#ff0000",
+  "sub": "#0abdc6",
+  "muted": "#1c61c2",
+  "border": "#1c61c2",
+  "selection": "#1c61c2",
+  "on_accent": "#0abdc6"
+}

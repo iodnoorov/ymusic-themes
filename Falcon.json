@@ -1,0 +1,13 @@
+{
+  "name": "Falcon",
+  "background": "#020221",
+  "text": "#b4b4b9",
+  "accent": "#635196",
+  "heart": "#ff3600",
+  "error": "#ff8e78",
+  "sub": "#b4b4b9",
+  "muted": "#020221",
+  "border": "#020221",
+  "selection": "#ddcfbf",
+  "on_accent": "#b4b4b9"
+}

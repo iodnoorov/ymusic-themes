@@ -1,0 +1,13 @@
+{
+  "name": "Gruvbox Material Light Soft",
+  "background": "#f2e5bc",
+  "text": "#654735",
+  "accent": "#45707a",
+  "heart": "#c14a4a",
+  "error": "#c14a4a",
+  "sub": "#654735",
+  "muted": "#928374",
+  "border": "#928374",
+  "selection": "#654735",
+  "on_accent": "#f2e5bc"
+}

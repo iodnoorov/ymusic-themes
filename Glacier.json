@@ -1,0 +1,13 @@
+{
+  "name": "Glacier",
+  "background": "#0c1115",
+  "text": "#ffffff",
+  "accent": "#1f5872",
+  "heart": "#bd0f2f",
+  "error": "#bd0f2f",
+  "sub": "#ffffff",
+  "muted": "#404a55",
+  "border": "#404a55",
+  "selection": "#bd2523",
+  "on_accent": "#ffffff"
+}

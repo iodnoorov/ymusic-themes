@@ -1,0 +1,13 @@
+{
+  "name": "Mini Hues Light",
+  "background": "#f3f1e9",
+  "text": "#34394a",
+  "accent": "#006699",
+  "heart": "#870600",
+  "error": "#870600",
+  "sub": "#b2b0a8",
+  "muted": "#6c7285",
+  "border": "#006699",
+  "selection": "#b2b0a8",
+  "on_accent": "#f3f1e9"
+}

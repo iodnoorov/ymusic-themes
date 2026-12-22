@@ -1,0 +1,13 @@
+{
+  "name": "shadotheme",
+  "background": "#191724",
+  "text": "#e3c7fc",
+  "accent": "#bd93f9",
+  "heart": "#b52a5b",
+  "error": "#b52a5b",
+  "sub": "#f1c4e0",
+  "muted": "#a8899c",
+  "border": "#a8899c",
+  "selection": "#140a1d",
+  "on_accent": "#140a1d"
+}

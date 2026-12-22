@@ -1,0 +1,13 @@
+{
+  "name": "Modus Operandi Tinted",
+  "background": "#fbf7f0",
+  "text": "#000000",
+  "accent": "#0031a9",
+  "heart": "#a60000",
+  "error": "#972500",
+  "sub": "#a6a6a6",
+  "muted": "#595959",
+  "border": "#193668",
+  "selection": "#c2bcb5",
+  "on_accent": "#fbf7f0"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "noirbuddy-oxide",
+  "background": "#070e11",
+  "text": "#d5d5d5",
+  "accent": "#b0b0b0",
+  "heart": "#fa5e86",
+  "error": "#ff0088",
+  "sub": "#d5d5d5",
+  "muted": "#737373",
+  "border": "#00d992",
+  "selection": "#b0b0b0",
+  "on_accent": "#070e11"
+}

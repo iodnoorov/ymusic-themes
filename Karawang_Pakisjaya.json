@@ -1,0 +1,13 @@
+{
+  "name": "Karawang Pakisjaya",
+  "background": "#f7f5ee",
+  "text": "#161b18",
+  "accent": "#0369a1",
+  "heart": "#b93829",
+  "error": "#d14635",
+  "sub": "#dce0dc",
+  "muted": "#56665e",
+  "border": "#047857",
+  "selection": "#dcece3",
+  "on_accent": "#f7f5ee"
+}

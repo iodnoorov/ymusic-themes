@@ -1,0 +1,13 @@
+{
+  "name": "Mini Hues Winter Light",
+  "background": "#dce4e8",
+  "text": "#312e29",
+  "accent": "#014772",
+  "heart": "#5c0113",
+  "error": "#5c0113",
+  "sub": "#9ca4a7",
+  "muted": "#6a6661",
+  "border": "#014772",
+  "selection": "#9ca4a7",
+  "on_accent": "#dce4e8"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Sequoia Moonlight Dark",
+  "background": "#0f1014",
+  "text": "#868690",
+  "accent": "#c58fff",
+  "heart": "#f58ee0",
+  "error": "#f58ee0",
+  "sub": "#868690",
+  "muted": "#575861",
+  "border": "#575861",
+  "selection": "#202028",
+  "on_accent": "#0f1014"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "SynthWave 84 python",
+  "background": "#100a24",
+  "text": "#ffade8",
+  "accent": "#03edf9",
+  "heart": "#ff2331",
+  "error": "#fe4450",
+  "sub": "#dddddd",
+  "muted": "#444251",
+  "border": "#ff6c11",
+  "selection": "#34294f",
+  "on_accent": "#100a24"
+}

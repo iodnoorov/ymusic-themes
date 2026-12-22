@@ -1,0 +1,13 @@
+{
+  "name": "Wez",
+  "background": "#000000",
+  "text": "#b3b3b3",
+  "accent": "#5455cb",
+  "heart": "#cc5555",
+  "error": "#ff5555",
+  "sub": "#cccccc",
+  "muted": "#555555",
+  "border": "#555555",
+  "selection": "#4c52f8",
+  "on_accent": "#cccccc"
+}

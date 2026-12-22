@@ -1,0 +1,13 @@
+{
+  "name": "Zacess Warm Light",
+  "background": "#f4ead5",
+  "text": "#342410",
+  "accent": "#014b79",
+  "heart": "#8c1a16",
+  "error": "#a4332b",
+  "sub": "#574e44",
+  "muted": "#60574c",
+  "border": "#6d3b02",
+  "selection": "#215779",
+  "on_accent": "#f4ead5"
+}

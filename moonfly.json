@@ -1,0 +1,13 @@
+{
+  "name": "Moonfly",
+  "background": "#080808",
+  "text": "#bdbdbd",
+  "accent": "#80a0ff",
+  "heart": "#ff5d5d",
+  "error": "#ff5189",
+  "sub": "#c6c6c6",
+  "muted": "#949494",
+  "border": "#80a0ff",
+  "selection": "#b2ceee",
+  "on_accent": "#080808"
+}

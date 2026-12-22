@@ -1,0 +1,13 @@
+{
+  "name": "Mini Blue",
+  "background": "#112641",
+  "text": "#e2e98f",
+  "accent": "#42f7ff",
+  "heart": "#ffcfa0",
+  "error": "#ffcfa0",
+  "sub": "#e2e98f",
+  "muted": "#8691a7",
+  "border": "#42f7ff",
+  "selection": "#606b81",
+  "on_accent": "#112641"
+}

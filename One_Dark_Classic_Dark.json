@@ -1,0 +1,13 @@
+{
+  "name": "One Dark Classic - Dark",
+  "background": "#282c34",
+  "text": "#abb2bf",
+  "accent": "#61afef",
+  "heart": "#e86671",
+  "error": "#e86671",
+  "sub": "#abb2bf",
+  "muted": "#5c6370",
+  "border": "#61afef",
+  "selection": "#3b3f4c",
+  "on_accent": "#181a1f"
+}

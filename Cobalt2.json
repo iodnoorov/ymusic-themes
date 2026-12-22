@@ -1,0 +1,13 @@
+{
+  "name": "Cobalt2",
+  "background": "#193549",
+  "text": "#ffffff",
+  "accent": "#00aaff",
+  "heart": "#ff0000",
+  "error": "#700009",
+  "sub": "#ffffff",
+  "muted": "#9e9e9e",
+  "border": "#00aaff",
+  "selection": "#185294",
+  "on_accent": "#1c1c1c"
+}

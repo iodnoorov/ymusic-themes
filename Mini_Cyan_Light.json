@@ -1,0 +1,13 @@
+{
+  "name": "Mini Cyan Light",
+  "background": "#c0d2d2",
+  "text": "#262626",
+  "accent": "#003fb6",
+  "heart": "#402100",
+  "error": "#402100",
+  "sub": "#262626",
+  "muted": "#546767",
+  "border": "#003fb6",
+  "selection": "#778989",
+  "on_accent": "#c0d2d2"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Bogster (Dark)",
+  "background": "#161c23",
+  "text": "#c6bfba",
+  "accent": "#248baa",
+  "heart": "#bd2853",
+  "error": "#db567c",
+  "sub": "#c6bfba",
+  "muted": "#45576d",
+  "border": "#59dcb7",
+  "selection": "#252f3b",
+  "on_accent": "#161c23"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Harper",
+  "background": "#000000",
+  "text": "#a7a39c",
+  "accent": "#489d48",
+  "heart": "#f7b63e",
+  "error": "#f7b63e",
+  "sub": "#a7a39c",
+  "muted": "#716d69",
+  "border": "#716d69",
+  "selection": "#5a5753",
+  "on_accent": "#000000"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Tender",
+  "background": "#282828",
+  "text": "#eeeeee",
+  "accent": "#b3deef",
+  "heart": "#f43753",
+  "error": "#f43753",
+  "sub": "#eeeeee",
+  "muted": "#4c4c4c",
+  "border": "#4c4c4c",
+  "selection": "#4c4c4c",
+  "on_accent": "#282828"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Stranger Theme Tigers",
+  "background": "#181e18",
+  "text": "#f5f5f5",
+  "accent": "#81a2be",
+  "heart": "#cc6666",
+  "error": "#ea8484",
+  "sub": "#f5f5f5",
+  "muted": "#758975",
+  "border": "#758975",
+  "selection": "#38463a",
+  "on_accent": "#181e18"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "3024 Night",
+  "background": "#090200",
+  "text": "#a4a1a1",
+  "accent": "#00a0e4",
+  "heart": "#da2c20",
+  "error": "#e8bacf",
+  "sub": "#a4a1a1",
+  "muted": "#5b5754",
+  "border": "#5b5754",
+  "selection": "#494542",
+  "on_accent": "#090200"
+}

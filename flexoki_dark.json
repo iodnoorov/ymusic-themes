@@ -1,0 +1,13 @@
+{
+  "name": "Flexoki (Dark)",
+  "background": "#100f0f",
+  "text": "#fffcf0",
+  "accent": "#205ea6",
+  "heart": "#af3029",
+  "error": "#d14d41",
+  "sub": "#f2f0e5",
+  "muted": "#6f6e69",
+  "border": "#af3029",
+  "selection": "#403e3c",
+  "on_accent": "#fffcf0"
+}

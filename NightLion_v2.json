@@ -1,0 +1,13 @@
+{
+  "name": "NightLion v2",
+  "background": "#171717",
+  "text": "#bbbbbb",
+  "accent": "#63d0f0",
+  "heart": "#bb0000",
+  "error": "#ff5555",
+  "sub": "#bbbbbb",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#b4d5ff",
+  "on_accent": "#171717"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Mishran",
+  "background": "#000000",
+  "text": "#bebebe",
+  "accent": "#96cbfe",
+  "heart": "#ff6c60",
+  "error": "#ffb6b0",
+  "sub": "#eeeeee",
+  "muted": "#7c7c7c",
+  "border": "#7c7c7c",
+  "selection": "#7c7c7c",
+  "on_accent": "#000000"
+}

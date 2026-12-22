@@ -1,0 +1,13 @@
+{
+  "name": "SoftServer",
+  "background": "#242626",
+  "text": "#99a3a2",
+  "accent": "#6a8fa3",
+  "heart": "#a16869",
+  "error": "#dc5b5f",
+  "sub": "#99a3a2",
+  "muted": "#666c6b",
+  "border": "#666c6b",
+  "selection": "#7f8786",
+  "on_accent": "#000000"
+}

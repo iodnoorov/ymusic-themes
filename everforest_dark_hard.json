@@ -1,0 +1,13 @@
+{
+  "name": "Everforest Dark Hard",
+  "background": "#272e33",
+  "text": "#d3c6aa",
+  "accent": "#7fbbb3",
+  "heart": "#e67e80",
+  "error": "#e67e80",
+  "sub": "#859289",
+  "muted": "#868d80",
+  "border": "#a7c080",
+  "selection": "#464e53",
+  "on_accent": "#272e33"
+}

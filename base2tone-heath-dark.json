@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Heath Dark",
+  "background": "#222022",
+  "text": "#9e999f",
+  "accent": "#9a819c",
+  "heart": "#8f6c93",
+  "error": "#d9b98c",
+  "sub": "#9e999f",
+  "muted": "#635f63",
+  "border": "#575158",
+  "selection": "#2f2d2f",
+  "on_accent": "#222022"
+}

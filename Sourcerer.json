@@ -1,0 +1,13 @@
+{
+  "name": "Sourcerer",
+  "background": "#222222",
+  "text": "#c2c2b0",
+  "accent": "#6688aa",
+  "heart": "#aa4450",
+  "error": "#ff6a6a",
+  "sub": "#d3d3d3",
+  "muted": "#181818",
+  "border": "#181818",
+  "selection": "#c2c2b0",
+  "on_accent": "#111111"
+}

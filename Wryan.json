@@ -1,0 +1,13 @@
+{
+  "name": "Wryan",
+  "background": "#101010",
+  "text": "#999993",
+  "accent": "#395573",
+  "heart": "#8c4665",
+  "error": "#bf4d80",
+  "sub": "#899ca1",
+  "muted": "#3d3d3d",
+  "border": "#3d3d3d",
+  "selection": "#4d4d4d",
+  "on_accent": "#899ca1"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "graphite",
+  "background": "#000000",
+  "text": "#ffffff",
+  "accent": "#989898",
+  "heart": "#646464",
+  "error": "#646464",
+  "sub": "#d4d4d4",
+  "muted": "#262626",
+  "border": "#000000",
+  "selection": "#ffffff",
+  "on_accent": "#000000"
+}

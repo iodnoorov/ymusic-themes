@@ -1,0 +1,13 @@
+{
+  "name": "Bright Lights",
+  "background": "#191919",
+  "text": "#b2c8d6",
+  "accent": "#75d3ff",
+  "heart": "#ff355b",
+  "error": "#ff355b",
+  "sub": "#c1c8d6",
+  "muted": "#191919",
+  "border": "#191919",
+  "selection": "#b2c8d6",
+  "on_accent": "#191919"
+}

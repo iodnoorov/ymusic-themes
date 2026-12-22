@@ -1,0 +1,13 @@
+{
+  "name": "Spiderman",
+  "background": "#1b1d1e",
+  "text": "#e2e2e2",
+  "accent": "#2b3fff",
+  "heart": "#e60712",
+  "error": "#ff0325",
+  "sub": "#fffef6",
+  "muted": "#505354",
+  "border": "#505354",
+  "selection": "#070e4f",
+  "on_accent": "#fffef6"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "MonaLisa",
+  "background": "#110b0d",
+  "text": "#f6d56a",
+  "accent": "#515b5c",
+  "heart": "#9b281b",
+  "error": "#ff4230",
+  "sub": "#f6d75c",
+  "muted": "#874227",
+  "border": "#874227",
+  "selection": "#f6d56a",
+  "on_accent": "#f6d75c"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Penumbra Dark++ (Semantic 6)",
+  "background": "#101317",
+  "text": "#a9a9a9",
+  "accent": "#009edb",
+  "heart": "#e17782",
+  "error": "#e17782",
+  "sub": "#eee8dd",
+  "muted": "#575b62",
+  "border": "#009edb",
+  "selection": "#1b1e23",
+  "on_accent": "#07080b"
+}

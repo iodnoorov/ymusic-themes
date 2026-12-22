@@ -1,0 +1,13 @@
+{
+  "name": "Konsole Breeze Dark.",
+  "background": "#232627",
+  "text": "#fcfcfc",
+  "accent": "#1d99f3",
+  "heart": "#ed1515",
+  "error": "#c0392b",
+  "sub": "#fcfcfc",
+  "muted": "#7f8c8d",
+  "border": "#7f8c8d",
+  "selection": "#3daee9",
+  "on_accent": "#232627"
+}

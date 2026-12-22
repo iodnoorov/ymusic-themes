@@ -1,0 +1,13 @@
+{
+  "name": "Atelier Sulphurpool Dark",
+  "background": "#202746",
+  "text": "#979db4",
+  "accent": "#3d8fd1",
+  "heart": "#c94922",
+  "error": "#c76b29",
+  "sub": "#979db4",
+  "muted": "#6b7394",
+  "border": "#6b7394",
+  "selection": "#293256",
+  "on_accent": "#202746"
+}

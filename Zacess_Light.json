@@ -1,0 +1,13 @@
+{
+  "name": "Zacess Light",
+  "background": "#ffffff",
+  "text": "#111111",
+  "accent": "#005fcc",
+  "heart": "#ca010e",
+  "error": "#e90112",
+  "sub": "#484848",
+  "muted": "#4d4d4d",
+  "border": "#0049a3",
+  "selection": "#0150b2",
+  "on_accent": "#ffffff"
+}

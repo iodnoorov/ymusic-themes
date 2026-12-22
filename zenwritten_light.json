@@ -1,0 +1,13 @@
+{
+  "name": "zenwritten_light",
+  "background": "#eeeeee",
+  "text": "#353535",
+  "accent": "#286486",
+  "heart": "#a8334c",
+  "error": "#94253e",
+  "sub": "#353535",
+  "muted": "#c6c3c3",
+  "border": "#c6c3c3",
+  "selection": "#d7d7d7",
+  "on_accent": "#eeeeee"
+}

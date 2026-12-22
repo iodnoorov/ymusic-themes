@@ -1,0 +1,13 @@
+{
+  "name": "ayu light",
+  "background": "#fafafa",
+  "text": "#5b6673",
+  "accent": "#41a6d9",
+  "heart": "#ff3333",
+  "error": "#ff6565",
+  "sub": "#ffffff",
+  "muted": "#323232",
+  "border": "#323232",
+  "selection": "#f0ede4",
+  "on_accent": "#000000"
+}

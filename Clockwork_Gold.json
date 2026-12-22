@@ -1,0 +1,13 @@
+{
+  "name": "Clockwork Gold",
+  "background": "#1d1c19",
+  "text": "#ebe8e0",
+  "accent": "#4fa3f4",
+  "heart": "#e94b4a",
+  "error": "#ff716b",
+  "sub": "#a9a69d",
+  "muted": "#4c4b47",
+  "border": "#ffcc00",
+  "selection": "#4c4b47",
+  "on_accent": "#1d1c19"
+}

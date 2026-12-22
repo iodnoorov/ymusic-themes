@@ -1,0 +1,13 @@
+{
+  "name": "Zacess High Contrast Dark",
+  "background": "#000000",
+  "text": "#ffffff",
+  "accent": "#8fd0ff",
+  "heart": "#ff9e94",
+  "error": "#ffc4bd",
+  "sub": "#e0e0e0",
+  "muted": "#cccccc",
+  "border": "#f5c400",
+  "selection": "#bf96ff",
+  "on_accent": "#000000"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "FrontEndDelight",
+  "background": "#1b1b1d",
+  "text": "#acacac",
+  "accent": "#2c70b7",
+  "heart": "#f8501a",
+  "error": "#f64319",
+  "sub": "#acacac",
+  "muted": "#5eac6c",
+  "border": "#5eac6c",
+  "selection": "#e96153",
+  "on_accent": "#1b1b1d"
+}

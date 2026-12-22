@@ -1,0 +1,13 @@
+{
+  "name": "GitHub Dark Dimmed",
+  "background": "#22272e",
+  "text": "#adbac7",
+  "accent": "#539bf5",
+  "heart": "#f47067",
+  "error": "#ff938a",
+  "sub": "#909dab",
+  "muted": "#636e7b",
+  "border": "#636e7b",
+  "selection": "#539bf5",
+  "on_accent": "#22272e"
+}

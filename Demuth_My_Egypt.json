@@ -1,0 +1,13 @@
+{
+  "name": "Demuth — My Egypt",
+  "background": "#f7f3eb",
+  "text": "#1a1b1c",
+  "accent": "#0075d3",
+  "heart": "#e44919",
+  "error": "#cb3803",
+  "sub": "#d2cfc8",
+  "muted": "#656f77",
+  "border": "#656f77",
+  "selection": "#abddf3",
+  "on_accent": "#f7f3eb"
+}

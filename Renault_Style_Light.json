@@ -1,0 +1,13 @@
+{
+  "name": "Renault Style Light",
+  "background": "#3a3a3a",
+  "text": "#e9cb7b",
+  "accent": "#46657d",
+  "heart": "#da4839",
+  "error": "#ff7b6a",
+  "sub": "#ffffff",
+  "muted": "#323232",
+  "border": "#323232",
+  "selection": "#958553",
+  "on_accent": "#ffffff"
+}

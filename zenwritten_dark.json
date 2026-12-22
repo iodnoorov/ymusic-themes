@@ -1,0 +1,13 @@
+{
+  "name": "zenwritten_dark",
+  "background": "#191919",
+  "text": "#bbbbbb",
+  "accent": "#6099c0",
+  "heart": "#de6e7c",
+  "error": "#e8838f",
+  "sub": "#bbbbbb",
+  "muted": "#3d3839",
+  "border": "#3d3839",
+  "selection": "#404040",
+  "on_accent": "#191919"
+}

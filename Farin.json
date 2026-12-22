@@ -1,0 +1,13 @@
+{
+  "name": "Farin",
+  "background": "#1e1e1e",
+  "text": "#aaaaaa",
+  "accent": "#1155ff",
+  "heart": "#ff1155",
+  "error": "#ff4488",
+  "sub": "#cccccc",
+  "muted": "#666666",
+  "border": "#666666",
+  "selection": "#aaaaaa",
+  "on_accent": "#cccccc"
+}

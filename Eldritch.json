@@ -1,0 +1,13 @@
+{
+  "name": "Eldritch",
+  "background": "#212337",
+  "text": "#ebfafa",
+  "accent": "#9071f4",
+  "heart": "#f9515d",
+  "error": "#f16c75",
+  "sub": "#ebfafa",
+  "muted": "#7081d0",
+  "border": "#a48cf2",
+  "selection": "#bf4f8e",
+  "on_accent": "#21222c"
+}

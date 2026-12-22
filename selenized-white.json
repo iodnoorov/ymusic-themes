@@ -1,0 +1,13 @@
+{
+  "name": "Selenized White",
+  "background": "#ffffff",
+  "text": "#474747",
+  "accent": "#0064e4",
+  "heart": "#d6000c",
+  "error": "#bf0000",
+  "sub": "#878787",
+  "muted": "#cdcdcd",
+  "border": "#cdcdcd",
+  "selection": "#cdcdcd",
+  "on_accent": "#ffffff"
+}

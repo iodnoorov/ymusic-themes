@@ -1,0 +1,13 @@
+{
+  "name": "One Half Light",
+  "background": "#fafafa",
+  "text": "#383a42",
+  "accent": "#0184bc",
+  "heart": "#e45649",
+  "error": "#e45649",
+  "sub": "#fafafa",
+  "muted": "#383a42",
+  "border": "#383a42",
+  "selection": "#bfceff",
+  "on_accent": "#fafafa"
+}

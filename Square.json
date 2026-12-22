@@ -1,0 +1,13 @@
+{
+  "name": "Square",
+  "background": "#1a1a1a",
+  "text": "#acacab",
+  "accent": "#a9cdeb",
+  "heart": "#e9897c",
+  "error": "#f99286",
+  "sub": "#f2f2f2",
+  "muted": "#141414",
+  "border": "#141414",
+  "selection": "#4d4d4d",
+  "on_accent": "#050505"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Kaolin Galaxy",
+  "background": "#212026",
+  "text": "#e6e6e8",
+  "accent": "#41b0f3",
+  "heart": "#ef6787",
+  "error": "#d6224d",
+  "sub": "#e6e6e8",
+  "muted": "#615b75",
+  "border": "#6bd9db",
+  "selection": "#e6e6e8",
+  "on_accent": "#212026"
+}

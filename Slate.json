@@ -1,0 +1,13 @@
+{
+  "name": "Slate",
+  "background": "#212121",
+  "text": "#34b0d2",
+  "accent": "#254a49",
+  "heart": "#e1a7bf",
+  "error": "#ffccd8",
+  "sub": "#02c4e0",
+  "muted": "#ffffff",
+  "border": "#ffffff",
+  "selection": "#0f3754",
+  "on_accent": "#02c4e0"
+}

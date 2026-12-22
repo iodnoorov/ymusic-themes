@@ -1,0 +1,13 @@
+{
+  "name": "Solarized Osaka Light",
+  "background": "#fdf5e2",
+  "text": "#576d74",
+  "accent": "#268bd3",
+  "heart": "#db302d",
+  "error": "#db302d",
+  "sub": "#576d74",
+  "muted": "#adb7b7",
+  "border": "#268bd3",
+  "selection": "#fdf5e2",
+  "on_accent": "#fdf5e2"
+}

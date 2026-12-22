@@ -1,0 +1,13 @@
+{
+  "name": "Tango Dark",
+  "background": "#000000",
+  "text": "#ffffff",
+  "accent": "#3465a4",
+  "heart": "#cc0000",
+  "error": "#ef2929",
+  "sub": "#d3d7cf",
+  "muted": "#555753",
+  "border": "#555753",
+  "selection": "#b4d5ff",
+  "on_accent": "#ffffff"
+}

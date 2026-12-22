@@ -1,0 +1,13 @@
+{
+  "name": "Aquarium Dark",
+  "background": "#20202a",
+  "text": "#c6d0e9",
+  "accent": "#cddbf9",
+  "heart": "#ebb9b9",
+  "error": "#d95e59",
+  "sub": "#c8cedc",
+  "muted": "#1b1b23",
+  "border": "#1b1b23",
+  "selection": "#a8b6d0",
+  "on_accent": "#20202a"
+}

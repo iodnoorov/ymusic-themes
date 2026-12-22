@@ -1,0 +1,13 @@
+{
+  "name": "Galaxy",
+  "background": "#1c2836",
+  "text": "#ffffff",
+  "accent": "#589cf5",
+  "heart": "#f9555f",
+  "error": "#fa8b8e",
+  "sub": "#bbbbbb",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#b4d5ff",
+  "on_accent": "#000000"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Desert Dark",
+  "background": "#292724",
+  "text": "#ada594",
+  "accent": "#957e50",
+  "heart": "#816f4b",
+  "error": "#f29d63",
+  "sub": "#ada594",
+  "muted": "#7e7767",
+  "border": "#615c51",
+  "selection": "#3d3a34",
+  "on_accent": "#292724"
+}

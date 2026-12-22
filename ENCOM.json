@@ -1,0 +1,13 @@
+{
+  "name": "ENCOM",
+  "background": "#000000",
+  "text": "#00a595",
+  "accent": "#0081ff",
+  "heart": "#9f0000",
+  "error": "#ff0000",
+  "sub": "#bbbbbb",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#00a48c",
+  "on_accent": "#000000"
+}

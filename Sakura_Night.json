@@ -1,0 +1,13 @@
+{
+  "name": "Sakura Night",
+  "background": "#181425",
+  "text": "#f06292",
+  "accent": "#124e89",
+  "heart": "#e43b44",
+  "error": "#ff0044",
+  "sub": "#c0cbdc",
+  "muted": "#262b44",
+  "border": "#262b44",
+  "selection": "#f06292",
+  "on_accent": "#c0cbdc"
+}

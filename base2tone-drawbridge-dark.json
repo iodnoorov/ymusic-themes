@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Drawbridge Dark",
+  "background": "#1b1f32",
+  "text": "#9094a7",
+  "accent": "#7289fd",
+  "heart": "#627af4",
+  "error": "#75d5f0",
+  "sub": "#9094a7",
+  "muted": "#51587b",
+  "border": "#444b6f",
+  "selection": "#252a41",
+  "on_accent": "#1b1f32"
+}

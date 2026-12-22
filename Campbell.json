@@ -1,0 +1,13 @@
+{
+  "name": "Campbell",
+  "background": "#0c0c0c",
+  "text": "#cccccc",
+  "accent": "#0037da",
+  "heart": "#c50f1f",
+  "error": "#e74856",
+  "sub": "#cccccc",
+  "muted": "#767676",
+  "border": "#767676",
+  "selection": "#ffffff",
+  "on_accent": "#cccccc"
+}

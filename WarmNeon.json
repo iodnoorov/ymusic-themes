@@ -1,0 +1,13 @@
+{
+  "name": "WarmNeon",
+  "background": "#3f3f3f",
+  "text": "#afdab6",
+  "accent": "#4260c5",
+  "heart": "#e24345",
+  "error": "#e86f71",
+  "sub": "#d0b8a3",
+  "muted": "#fdfcfc",
+  "border": "#fdfcfc",
+  "selection": "#b0ad21",
+  "on_accent": "#000000"
+}

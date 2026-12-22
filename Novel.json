@@ -1,0 +1,13 @@
+{
+  "name": "Novel",
+  "background": "#dfdbc3",
+  "text": "#3b2322",
+  "accent": "#0000cc",
+  "heart": "#cc0000",
+  "error": "#cc0000",
+  "sub": "#cccccc",
+  "muted": "#7f7f7f",
+  "border": "#7f7f7f",
+  "selection": "#a4a390",
+  "on_accent": "#dfdbc3"
+}

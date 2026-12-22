@@ -1,0 +1,13 @@
+{
+  "name": "Flexoki (Light)",
+  "background": "#fffcf0",
+  "text": "#100f0f",
+  "accent": "#4385be",
+  "heart": "#d14d41",
+  "error": "#af3029",
+  "sub": "#fffcf0",
+  "muted": "#6f6e69",
+  "border": "#d14d41",
+  "selection": "#cecdc3",
+  "on_accent": "#100f0f"
+}

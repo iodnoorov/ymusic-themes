@@ -1,0 +1,13 @@
+{
+  "name": "Compline",
+  "background": "#1a1d21",
+  "text": "#f0efeb",
+  "accent": "#b4bcc4",
+  "heart": "#cdacac",
+  "error": "#d9baba",
+  "sub": "#ccc4b4",
+  "muted": "#676d77",
+  "border": "#b4c4bc",
+  "selection": "#3d424a",
+  "on_accent": "#171a1e"
+}

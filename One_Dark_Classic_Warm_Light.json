@@ -1,0 +1,13 @@
+{
+  "name": "One Dark Classic - Warm Light",
+  "background": "#fffaed",
+  "text": "#3f3934",
+  "accent": "#497be5",
+  "heart": "#db6052",
+  "error": "#db6052",
+  "sub": "#86827f",
+  "muted": "#a5a09d",
+  "border": "#497be5",
+  "selection": "#e2dccf",
+  "on_accent": "#fffaed"
+}

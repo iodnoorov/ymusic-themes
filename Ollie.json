@@ -1,0 +1,13 @@
+{
+  "name": "Ollie",
+  "background": "#212024",
+  "text": "#8a8dae",
+  "accent": "#2c56ab",
+  "heart": "#ab2e30",
+  "error": "#ff3d48",
+  "sub": "#8a8dab",
+  "muted": "#5a3625",
+  "border": "#5a3625",
+  "selection": "#1e3965",
+  "on_accent": "#000000"
+}

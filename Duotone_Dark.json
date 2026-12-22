@@ -1,0 +1,13 @@
+{
+  "name": "Duotone Dark",
+  "background": "#1f1c27",
+  "text": "#b6a0ff",
+  "accent": "#ffc183",
+  "heart": "#d8393d",
+  "error": "#d8393d",
+  "sub": "#b6a0ff",
+  "muted": "#353146",
+  "border": "#353146",
+  "selection": "#353146",
+  "on_accent": "#1f1c27"
+}

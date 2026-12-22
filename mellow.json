@@ -1,0 +1,13 @@
+{
+  "name": "Mellow",
+  "background": "#161617",
+  "text": "#c9c7cd",
+  "accent": "#aca1cf",
+  "heart": "#f5a191",
+  "error": "#ffae9f",
+  "sub": "#c1c0d4",
+  "muted": "#353539",
+  "border": "#57575f",
+  "selection": "#3c3b3e",
+  "on_accent": "#161617"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Zacess Deep Contrast Light",
+  "background": "#ffffff",
+  "text": "#000000",
+  "accent": "#0030cf",
+  "heart": "#960101",
+  "error": "#a13102",
+  "sub": "#595959",
+  "muted": "#404040",
+  "border": "#0f4a85",
+  "selection": "#990098",
+  "on_accent": "#ffffff"
+}

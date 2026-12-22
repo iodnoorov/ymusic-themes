@@ -1,0 +1,13 @@
+{
+  "name": "Doom Vibrant",
+  "background": "#242730",
+  "text": "#bbc2cf",
+  "accent": "#51afef",
+  "heart": "#ff665c",
+  "error": "#ff665c",
+  "sub": "#dfdfdf",
+  "muted": "#484854",
+  "border": "#46d9ff",
+  "selection": "#6a8fbf",
+  "on_accent": "#242730"
+}

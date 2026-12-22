@@ -1,0 +1,13 @@
+{
+  "name": "Sequoia Moonlight Light",
+  "background": "#edeef2",
+  "text": "#282930",
+  "accent": "#9a5fd9",
+  "heart": "#c94da8",
+  "error": "#c94da8",
+  "sub": "#282930",
+  "muted": "#42434e",
+  "border": "#42434e",
+  "selection": "#d5d5df",
+  "on_accent": "#edeef2"
+}

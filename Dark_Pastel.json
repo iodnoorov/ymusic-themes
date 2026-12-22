@@ -1,0 +1,13 @@
+{
+  "name": "Dark Pastel",
+  "background": "#000000",
+  "text": "#ffffff",
+  "accent": "#5555ff",
+  "heart": "#ff5555",
+  "error": "#ff5555",
+  "sub": "#bbbbbb",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#b5d5ff",
+  "on_accent": "#ffffff"
+}

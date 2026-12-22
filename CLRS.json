@@ -1,0 +1,13 @@
+{
+  "name": "CLRS",
+  "background": "#ffffff",
+  "text": "#262626",
+  "accent": "#125ccf",
+  "heart": "#f72729",
+  "error": "#fb0416",
+  "sub": "#b2b2b2",
+  "muted": "#545753",
+  "border": "#545753",
+  "selection": "#6fd2fc",
+  "on_accent": "#ffffff"
+}

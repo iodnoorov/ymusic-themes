@@ -1,0 +1,13 @@
+{
+  "name": "Yorumi Kraken",
+  "background": "#0e0d17",
+  "text": "#c0bce6",
+  "accent": "#42608a",
+  "heart": "#913b3b",
+  "error": "#f47571",
+  "sub": "#a7a9b5",
+  "muted": "#343742",
+  "border": "#614686",
+  "selection": "#c0bce6",
+  "on_accent": "#c0bce6"
+}

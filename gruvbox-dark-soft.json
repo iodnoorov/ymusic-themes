@@ -1,0 +1,13 @@
+{
+  "name": "Gruvbox Dark Soft",
+  "background": "#32302f",
+  "text": "#ebdbb2",
+  "accent": "#458588",
+  "heart": "#cc241d",
+  "error": "#fb4934",
+  "sub": "#a89984",
+  "muted": "#928374",
+  "border": "#928374",
+  "selection": "#d65d0e",
+  "on_accent": "#32302f"
+}

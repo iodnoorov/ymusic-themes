@@ -1,0 +1,13 @@
+{
+  "name": "Fideloper",
+  "background": "#282f32",
+  "text": "#dad9df",
+  "accent": "#2e78c1",
+  "heart": "#ca1d2c",
+  "error": "#d35f5a",
+  "sub": "#e9e2cd",
+  "muted": "#092027",
+  "border": "#092027",
+  "selection": "#eeb7ab",
+  "on_accent": "#e9e2cd"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "citylights",
+  "background": "#1d252c",
+  "text": "#a0b3c5",
+  "accent": "#5ec4ff",
+  "heart": "#d95468",
+  "error": "#d95468",
+  "sub": "#a0b3c5",
+  "muted": "#566c7d",
+  "border": "#a0b3c5",
+  "selection": "#a0b3c5",
+  "on_accent": "#1d252c"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Rippedcasts",
+  "background": "#2b2b2b",
+  "text": "#ffffff",
+  "accent": "#74a4af",
+  "heart": "#ccae95",
+  "error": "#edcbac",
+  "sub": "#bebebe",
+  "muted": "#666666",
+  "border": "#666666",
+  "selection": "#5a637e",
+  "on_accent": "#000000"
+}

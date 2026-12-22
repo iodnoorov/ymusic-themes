@@ -1,0 +1,13 @@
+{
+  "name": "srcery",
+  "background": "#121110",
+  "text": "#fce8c3",
+  "accent": "#2c78bf",
+  "heart": "#ef2f27",
+  "error": "#f75341",
+  "sub": "#c5b088",
+  "muted": "#917e6b",
+  "border": "#917e6b",
+  "selection": "#fce8c3",
+  "on_accent": "#121110"
+}

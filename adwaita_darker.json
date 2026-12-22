@@ -1,0 +1,13 @@
+{
+  "name": "Adwaita darker",
+  "background": "#000000",
+  "text": "#deddda",
+  "accent": "#62a0ea",
+  "heart": "#ed333b",
+  "error": "#f66151",
+  "sub": "#deddda",
+  "muted": "#9a9996",
+  "border": "#1e1e1e",
+  "selection": "#1c1c1c",
+  "on_accent": "#000000"
+}

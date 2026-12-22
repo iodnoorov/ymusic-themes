@@ -1,0 +1,13 @@
+{
+  "name": "T-Money",
+  "background": "#000000",
+  "text": "#ffffff",
+  "accent": "#ffffff",
+  "heart": "#ffffff",
+  "error": "#ffffff",
+  "sub": "#ffffff",
+  "muted": "#ffffff",
+  "border": "#ffffff",
+  "selection": "#000000",
+  "on_accent": "#000000"
+}

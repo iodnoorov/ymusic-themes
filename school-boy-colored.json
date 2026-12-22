@@ -1,0 +1,13 @@
+{
+  "name": "School Boy Colored Dark",
+  "background": "#0b230a",
+  "text": "#bfbfbf",
+  "accent": "#6384f9",
+  "heart": "#fca4a4",
+  "error": "#fcc2c2",
+  "sub": "#bfbfbf",
+  "muted": "#21631e",
+  "border": "#dddddd",
+  "selection": "#bfbfbf",
+  "on_accent": "#0b230a"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Sea Dark",
+  "background": "#1d262f",
+  "text": "#a1aab5",
+  "accent": "#57718e",
+  "heart": "#34659d",
+  "error": "#14e19d",
+  "sub": "#a1aab5",
+  "muted": "#4a5f78",
+  "border": "#405368",
+  "selection": "#27323f",
+  "on_accent": "#1d262f"
+}

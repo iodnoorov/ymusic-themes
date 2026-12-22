@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Evening Dark",
+  "background": "#2a2734",
+  "text": "#a4a1b5",
+  "accent": "#9a86fd",
+  "heart": "#8a75f5",
+  "error": "#ffb870",
+  "sub": "#a4a1b5",
+  "muted": "#6c6783",
+  "border": "#545167",
+  "selection": "#363342",
+  "on_accent": "#2a2734"
+}

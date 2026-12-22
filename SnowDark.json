@@ -1,0 +1,13 @@
+{
+  "name": "SnowDark",
+  "background": "#2c2d30",
+  "text": "#afb7c0",
+  "accent": "#759abd",
+  "heart": "#be868c",
+  "error": "#be868c",
+  "sub": "#afb7c0",
+  "muted": "#363a3e",
+  "border": "#363a3e",
+  "selection": "#afb7c0",
+  "on_accent": "#2c2d30"
+}

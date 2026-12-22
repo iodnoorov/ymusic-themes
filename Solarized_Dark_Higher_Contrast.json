@@ -1,0 +1,13 @@
+{
+  "name": "Solarized Dark Higher Contrast",
+  "background": "#001e26",
+  "text": "#9bc1c2",
+  "accent": "#2075c7",
+  "heart": "#d01b24",
+  "error": "#f4153b",
+  "sub": "#e9e2cb",
+  "muted": "#006388",
+  "border": "#006388",
+  "selection": "#003747",
+  "on_accent": "#e9e2cb"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "H-PUX",
+  "background": "#d1bca7",
+  "text": "#000000",
+  "accent": "#003cb4",
+  "heart": "#8c0000",
+  "error": "#ff0000",
+  "sub": "#bbbbbb",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#223322",
+  "on_accent": "#d1bca7"
+}

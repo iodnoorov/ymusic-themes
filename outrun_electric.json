@@ -1,0 +1,13 @@
+{
+  "name": "Tropical Neon",
+  "background": "#0e122d",
+  "text": "#fe85e7",
+  "accent": "#0072a1",
+  "heart": "#b0426e",
+  "error": "#fe5f55",
+  "sub": "#e6abb6",
+  "muted": "#0e122d",
+  "border": "#0e122d",
+  "selection": "#465688",
+  "on_accent": "#000b1e"
+}

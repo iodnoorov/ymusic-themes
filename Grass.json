@@ -1,0 +1,13 @@
+{
+  "name": "Grass",
+  "background": "#12773d",
+  "text": "#fff0a4",
+  "accent": "#0000a3",
+  "heart": "#ba0000",
+  "error": "#ba0000",
+  "sub": "#bababa",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#b64825",
+  "on_accent": "#fff0a4"
+}

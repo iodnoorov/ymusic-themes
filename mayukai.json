@@ -1,0 +1,13 @@
+{
+  "name": "Mayukai",
+  "background": "#1b1c24",
+  "text": "#cbccc6",
+  "accent": "#95e6cb",
+  "heart": "#ed8274",
+  "error": "#f28779",
+  "sub": "#c7c7c7",
+  "muted": "#686868",
+  "border": "#686868",
+  "selection": "#686868",
+  "on_accent": "#1b1c24"
+}

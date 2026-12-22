@@ -1,0 +1,13 @@
+{
+  "name": "AlienBlood",
+  "background": "#0f160f",
+  "text": "#637d75",
+  "accent": "#2f697f",
+  "heart": "#7f2b26",
+  "error": "#df8008",
+  "sub": "#647d75",
+  "muted": "#3c4711",
+  "border": "#3c4711",
+  "selection": "#1d4025",
+  "on_accent": "#0f160f"
+}

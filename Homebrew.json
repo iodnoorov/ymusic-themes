@@ -1,0 +1,13 @@
+{
+  "name": "Homebrew",
+  "background": "#000000",
+  "text": "#00ff00",
+  "accent": "#0000b2",
+  "heart": "#990000",
+  "error": "#e50000",
+  "sub": "#bebebe",
+  "muted": "#666666",
+  "border": "#666666",
+  "selection": "#083905",
+  "on_accent": "#00ff00"
+}

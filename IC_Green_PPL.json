@@ -1,0 +1,13 @@
+{
+  "name": "IC Green PPL",
+  "background": "#3a3c3e",
+  "text": "#d9eed2",
+  "accent": "#149b45",
+  "heart": "#fb0029",
+  "error": "#a6ff3e",
+  "sub": "#dffeee",
+  "muted": "#03260f",
+  "border": "#03260f",
+  "selection": "#2a9b34",
+  "on_accent": "#1e1e1e"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "NOTT Nótt",
+  "background": "#151517",
+  "text": "#ececf0",
+  "accent": "#99c1fd",
+  "heart": "#fd7d55",
+  "error": "#fd9c7e",
+  "sub": "#ececf0",
+  "muted": "#828fa1",
+  "border": "#828fa1",
+  "selection": "#37324e",
+  "on_accent": "#151517"
+}

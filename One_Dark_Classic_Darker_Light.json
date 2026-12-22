@@ -1,0 +1,13 @@
+{
+  "name": "One Dark Classic - Darker Light",
+  "background": "#ededed",
+  "text": "#31353d",
+  "accent": "#376ee8",
+  "heart": "#d94c40",
+  "error": "#d94c40",
+  "sub": "#7a7d82",
+  "muted": "#999ba1",
+  "border": "#376ee8",
+  "selection": "#cfcfcf",
+  "on_accent": "#ededed"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "zenbones_dark",
+  "background": "#1c1917",
+  "text": "#b4bdc3",
+  "accent": "#6099c0",
+  "heart": "#de6e7c",
+  "error": "#e8838f",
+  "sub": "#b4bdc3",
+  "muted": "#403833",
+  "border": "#403833",
+  "selection": "#3d4042",
+  "on_accent": "#1c1917"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "VividPunk",
+  "background": "#171a26",
+  "text": "#f88132",
+  "accent": "#263788",
+  "heart": "#a32522",
+  "error": "#d53b3e",
+  "sub": "#dadad7",
+  "muted": "#757575",
+  "border": "#f88132",
+  "selection": "#f88132",
+  "on_accent": "#dadad7"
+}

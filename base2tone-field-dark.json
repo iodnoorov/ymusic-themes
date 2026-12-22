@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Field Dark",
+  "background": "#18201e",
+  "text": "#8ea4a0",
+  "accent": "#25d0b4",
+  "heart": "#0fbda0",
+  "error": "#55ec94",
+  "sub": "#8ea4a0",
+  "muted": "#5a6d6a",
+  "border": "#42524f",
+  "selection": "#242e2c",
+  "on_accent": "#18201e"
+}

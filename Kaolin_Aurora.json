@@ -1,0 +1,13 @@
+{
+  "name": "Kaolin Aurora",
+  "background": "#14191e",
+  "text": "#e6e6e8",
+  "accent": "#4ca6e8",
+  "heart": "#e55c7a",
+  "error": "#cd5c60",
+  "sub": "#e6e6e8",
+  "muted": "#454459",
+  "border": "#49bdb0",
+  "selection": "#e6e6e8",
+  "on_accent": "#14191e"
+}

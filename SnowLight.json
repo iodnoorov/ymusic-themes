@@ -1,0 +1,13 @@
+{
+  "name": "SnowLight",
+  "background": "#fbffff",
+  "text": "#535c65",
+  "accent": "#2b7ab2",
+  "heart": "#ae5865",
+  "error": "#ae5865",
+  "sub": "#535c65",
+  "muted": "#6d7782",
+  "border": "#6d7782",
+  "selection": "#6d7782",
+  "on_accent": "#fbffff"
+}

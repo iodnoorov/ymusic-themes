@@ -1,0 +1,13 @@
+{
+  "name": "PaulMillr",
+  "background": "#000000",
+  "text": "#f1f1f1",
+  "accent": "#396ad6",
+  "heart": "#ff0000",
+  "error": "#ff007f",
+  "sub": "#bababa",
+  "muted": "#666666",
+  "border": "#666666",
+  "selection": "#414141",
+  "on_accent": "#f1f1f1"
+}

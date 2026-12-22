@@ -1,0 +1,13 @@
+{
+  "name": "Everforest Light Medium",
+  "background": "#fdf6e3",
+  "text": "#5c6a72",
+  "accent": "#3a94c5",
+  "heart": "#f85552",
+  "error": "#e66868",
+  "sub": "#939f91",
+  "muted": "#829181",
+  "border": "#8da101",
+  "selection": "#eaedc8",
+  "on_accent": "#fdf6e3"
+}

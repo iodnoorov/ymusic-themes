@@ -1,0 +1,13 @@
+{
+  "name": "1984 light",
+  "background": "#e4e5f5",
+  "text": "#19152c",
+  "accent": "#0098fd",
+  "heart": "#ff16b0",
+  "error": "#ff16b0",
+  "sub": "#feffff",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#ff16b0",
+  "on_accent": "#000000"
+}

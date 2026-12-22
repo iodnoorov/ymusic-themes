@@ -1,0 +1,13 @@
+{
+  "name": "Sundried",
+  "background": "#1a1818",
+  "text": "#c8c8c8",
+  "accent": "#485a98",
+  "heart": "#a6463d",
+  "error": "#aa000c",
+  "sub": "#c8c8c8",
+  "muted": "#4d4d47",
+  "border": "#4d4d47",
+  "selection": "#302b2a",
+  "on_accent": "#c8c8c8"
+}

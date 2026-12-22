@@ -1,0 +1,13 @@
+{
+  "name": "Substrata",
+  "background": "#191c25",
+  "text": "#b5b4c9",
+  "accent": "#8296b0",
+  "heart": "#cf8164",
+  "error": "#fe9f7c",
+  "sub": "#b5b4c9",
+  "muted": "#5b5f71",
+  "border": "#5b5f71",
+  "selection": "#b5b4c9",
+  "on_accent": "#191c25"
+}

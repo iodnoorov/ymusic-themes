@@ -1,0 +1,13 @@
+{
+  "name": "Jackie Brown",
+  "background": "#2c1c15",
+  "text": "#ffcc2f",
+  "accent": "#246db2",
+  "heart": "#ef5734",
+  "error": "#e50000",
+  "sub": "#bfbfbf",
+  "muted": "#666666",
+  "border": "#666666",
+  "selection": "#ae8c20",
+  "on_accent": "#ffcc2f"
+}

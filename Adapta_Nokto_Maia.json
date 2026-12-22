@@ -1,0 +1,13 @@
+{
+  "name": "Adapta Nokto Maia",
+  "background": "#222d31",
+  "text": "#d8d8d8",
+  "accent": "#7cafc2",
+  "heart": "#ab4642",
+  "error": "#ab4642",
+  "sub": "#d8d8d8",
+  "muted": "#585858",
+  "border": "#00ff00",
+  "selection": "#2b2c2b",
+  "on_accent": "#222d31"
+}

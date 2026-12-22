@@ -1,0 +1,13 @@
+{
+  "name": "Batman",
+  "background": "#1b1d1e",
+  "text": "#6e6e6e",
+  "accent": "#737074",
+  "heart": "#e6db43",
+  "error": "#fff68d",
+  "sub": "#c5c5be",
+  "muted": "#505354",
+  "border": "#505354",
+  "selection": "#4d4f4c",
+  "on_accent": "#1b1d1e"
+}

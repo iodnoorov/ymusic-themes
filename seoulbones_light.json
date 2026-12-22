@@ -1,0 +1,13 @@
+{
+  "name": "seoulbones_light",
+  "background": "#e2e2e2",
+  "text": "#555555",
+  "accent": "#0084a3",
+  "heart": "#dc5284",
+  "error": "#be3c6d",
+  "sub": "#555555",
+  "muted": "#bfbabb",
+  "border": "#bfbabb",
+  "selection": "#cccccc",
+  "on_accent": "#e2e2e2"
+}

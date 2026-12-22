@@ -1,0 +1,13 @@
+{
+  "name": "Later This Evening",
+  "background": "#212121",
+  "text": "#949494",
+  "accent": "#a0b9d5",
+  "heart": "#d35a5f",
+  "error": "#d3222e",
+  "sub": "#3b3c3c",
+  "muted": "#444747",
+  "border": "#444747",
+  "selection": "#424242",
+  "on_accent": "#212121"
+}

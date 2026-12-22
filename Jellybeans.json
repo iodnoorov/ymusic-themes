@@ -1,0 +1,13 @@
+{
+  "name": "Jellybeans",
+  "background": "#111111",
+  "text": "#dedede",
+  "accent": "#96bddb",
+  "heart": "#e17373",
+  "error": "#ffa0a0",
+  "sub": "#dedede",
+  "muted": "#bdbdbd",
+  "border": "#bdbdbd",
+  "selection": "#464d91",
+  "on_accent": "#111111"
+}

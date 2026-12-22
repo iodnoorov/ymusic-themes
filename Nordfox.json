@@ -1,0 +1,13 @@
+{
+  "name": "Nordfox",
+  "background": "#2e3440",
+  "text": "#cdcecf",
+  "accent": "#81a1c1",
+  "heart": "#bf616a",
+  "error": "#d06f79",
+  "sub": "#e5e9f0",
+  "muted": "#465780",
+  "border": "#81a1c1",
+  "selection": "#3e4a5b",
+  "on_accent": "#2e3440"
+}

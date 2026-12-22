@@ -1,0 +1,13 @@
+{
+  "name": "Rosé Pine Moon",
+  "background": "#232136",
+  "text": "#e0def4",
+  "accent": "#9ccfd8",
+  "heart": "#eb6f92",
+  "error": "#eb6f92",
+  "sub": "#e0def4",
+  "muted": "#6e6a86",
+  "border": "#6e6a86",
+  "selection": "#44415a",
+  "on_accent": "#232136"
+}

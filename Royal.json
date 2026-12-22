@@ -1,0 +1,13 @@
+{
+  "name": "Royal",
+  "background": "#100814",
+  "text": "#504868",
+  "accent": "#6480af",
+  "heart": "#90274b",
+  "error": "#d4346c",
+  "sub": "#514965",
+  "muted": "#312d3c",
+  "border": "#312d3c",
+  "selection": "#1e1d2a",
+  "on_accent": "#100814"
+}

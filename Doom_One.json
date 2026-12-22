@@ -1,0 +1,13 @@
+{
+  "name": "Doom One",
+  "background": "#282c34",
+  "text": "#bbc2cf",
+  "accent": "#51afef",
+  "heart": "#ff6c6b",
+  "error": "#ff6655",
+  "sub": "#dfdfdf",
+  "muted": "#3f444a",
+  "border": "#46d9ff",
+  "selection": "#3f444a",
+  "on_accent": "#282c34"
+}

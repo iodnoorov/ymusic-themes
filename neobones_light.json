@@ -1,0 +1,13 @@
+{
+  "name": "neobones_light",
+  "background": "#e5ede6",
+  "text": "#202e18",
+  "accent": "#286486",
+  "heart": "#a8334c",
+  "error": "#94253e",
+  "sub": "#202e18",
+  "muted": "#b3c6b6",
+  "border": "#b3c6b6",
+  "selection": "#ade48c",
+  "on_accent": "#e5ede6"
+}

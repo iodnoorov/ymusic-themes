@@ -1,0 +1,13 @@
+{
+  "name": "Night Owl",
+  "background": "#011627",
+  "text": "#d6deeb",
+  "accent": "#82aaff",
+  "heart": "#ef5350",
+  "error": "#ef5350",
+  "sub": "#ffffff",
+  "muted": "#575656",
+  "border": "#575656",
+  "selection": "#1d3b53",
+  "on_accent": "#011627"
+}

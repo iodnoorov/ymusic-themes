@@ -1,0 +1,13 @@
+{
+  "name": "Zacess Warm Dark",
+  "background": "#211b17",
+  "text": "#e5d5b6",
+  "accent": "#88b9e3",
+  "heart": "#fc9a8d",
+  "error": "#fee4e0",
+  "sub": "#cbc1b1",
+  "muted": "#b9b1a9",
+  "border": "#e9b56a",
+  "selection": "#7abad3",
+  "on_accent": "#211b17"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "spaceduck",
+  "background": "#0f111b",
+  "text": "#ecf0c1",
+  "accent": "#00a3cc",
+  "heart": "#e33400",
+  "error": "#e33400",
+  "sub": "#686f9a",
+  "muted": "#686f9a",
+  "border": "#686f9a",
+  "selection": "#686f9a",
+  "on_accent": "#000000"
+}

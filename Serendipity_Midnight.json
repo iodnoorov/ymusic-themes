@@ -1,0 +1,13 @@
+{
+  "name": "Serendipity Midnight",
+  "background": "#151726",
+  "text": "#dee0ef",
+  "accent": "#94b8ff",
+  "heart": "#ee8679",
+  "error": "#ee8679",
+  "sub": "#dee0ef",
+  "muted": "#8d8f9e",
+  "border": "#8d8f9e",
+  "selection": "#262837",
+  "on_accent": "#151726"
+}

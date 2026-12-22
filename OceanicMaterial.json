@@ -1,0 +1,13 @@
+{
+  "name": "OceanicMaterial",
+  "background": "#1c262b",
+  "text": "#c1c8d6",
+  "accent": "#1d80ef",
+  "heart": "#ee2a29",
+  "error": "#dc5b60",
+  "sub": "#a4a4a4",
+  "muted": "#767676",
+  "border": "#767676",
+  "selection": "#6dc1b8",
+  "on_accent": "#000000"
+}

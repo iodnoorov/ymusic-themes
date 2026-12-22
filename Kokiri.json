@@ -1,0 +1,13 @@
+{
+  "name": "Kokiri",
+  "background": "#c5d8a0",
+  "text": "#704518",
+  "accent": "#4a6a8a",
+  "heart": "#b8860b",
+  "error": "#d4a420",
+  "sub": "#c9a654",
+  "muted": "#704518",
+  "border": "#6a8a5a",
+  "selection": "#a0c080",
+  "on_accent": "#c5d8a0"
+}

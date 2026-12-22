@@ -1,0 +1,13 @@
+{
+  "name": "N0tch2k",
+  "background": "#222222",
+  "text": "#a0a0a0",
+  "accent": "#657d3e",
+  "heart": "#a95551",
+  "error": "#a97775",
+  "sub": "#d0b8a3",
+  "muted": "#474747",
+  "border": "#474747",
+  "selection": "#4d4d4d",
+  "on_accent": "#222222"
+}

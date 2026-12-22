@@ -1,0 +1,13 @@
+{
+  "name": "Heetch Dark",
+  "background": "#190134",
+  "text": "#bdb6c5",
+  "accent": "#bd0152",
+  "heart": "#27d9d5",
+  "error": "#27d9d5",
+  "sub": "#bdb6c5",
+  "muted": "#7b6d8b",
+  "border": "#feffff",
+  "selection": "#bdb6c5",
+  "on_accent": "#bdb6c5"
+}

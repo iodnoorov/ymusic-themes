@@ -1,0 +1,13 @@
+{
+  "name": "Dumbledore",
+  "background": "#422553",
+  "text": "#c4c8c5",
+  "accent": "#415baf",
+  "heart": "#ae0000",
+  "error": "#d3a624",
+  "sub": "#850000",
+  "muted": "#413e53",
+  "border": "#413e53",
+  "selection": "#008aff",
+  "on_accent": "#c4c8c5"
+}

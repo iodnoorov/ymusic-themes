@@ -1,0 +1,13 @@
+{
+  "name": "Catppuccin-Macchiato",
+  "background": "#24273a",
+  "text": "#cad3f5",
+  "accent": "#8aadf4",
+  "heart": "#ed8796",
+  "error": "#ed8796",
+  "sub": "#b8c0e0",
+  "muted": "#5b6078",
+  "border": "#b7bdf8",
+  "selection": "#f4dbd6",
+  "on_accent": "#24273a"
+}

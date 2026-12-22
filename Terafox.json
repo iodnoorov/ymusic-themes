@@ -1,0 +1,13 @@
+{
+  "name": "Terafox",
+  "background": "#152528",
+  "text": "#e6eaea",
+  "accent": "#5a93aa",
+  "heart": "#e85c51",
+  "error": "#eb746b",
+  "sub": "#ebebeb",
+  "muted": "#4e5157",
+  "border": "#5a93aa",
+  "selection": "#293e40",
+  "on_accent": "#152528"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Mini Hues Summer",
+  "background": "#27211e",
+  "text": "#d2d4db",
+  "accent": "#93e4ee",
+  "heart": "#fac0e4",
+  "error": "#fac0e4",
+  "sub": "#93949b",
+  "muted": "#605855",
+  "border": "#f6cc9b",
+  "selection": "#605855",
+  "on_accent": "#0c0705"
+}

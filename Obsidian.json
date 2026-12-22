@@ -1,0 +1,13 @@
+{
+  "name": "Obsidian",
+  "background": "#273032",
+  "text": "#cccccc",
+  "accent": "#399bda",
+  "heart": "#a50001",
+  "error": "#ff0003",
+  "sub": "#bbbbbb",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#3d4b4e",
+  "on_accent": "#000000"
+}

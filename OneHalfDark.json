@@ -1,0 +1,13 @@
+{
+  "name": "One Half Dark",
+  "background": "#282c34",
+  "text": "#dcdfe4",
+  "accent": "#61afef",
+  "heart": "#e06c75",
+  "error": "#e06c75",
+  "sub": "#dcdfe4",
+  "muted": "#5d677a",
+  "border": "#5d677a",
+  "selection": "#fffacd",
+  "on_accent": "#282c34"
+}

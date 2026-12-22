@@ -1,0 +1,13 @@
+{
+  "name": "Leaf Light",
+  "background": "#e1e4dc",
+  "text": "#2e2c2f",
+  "accent": "#5292c6",
+  "heart": "#ba5860",
+  "error": "#9d4b53",
+  "sub": "#e1e4dc",
+  "muted": "#403f42",
+  "border": "#403f42",
+  "selection": "#403f42",
+  "on_accent": "#2e2c2f"
+}

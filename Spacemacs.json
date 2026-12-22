@@ -1,0 +1,13 @@
+{
+  "name": "Spacemacs",
+  "background": "#282a2e",
+  "text": "#bfbfbf",
+  "accent": "#4e97d6",
+  "heart": "#ce527a",
+  "error": "#ce527a",
+  "sub": "#e4e4e4",
+  "muted": "#68717b",
+  "border": "#68717b",
+  "selection": "#5c4c79",
+  "on_accent": "#282a2e"
+}

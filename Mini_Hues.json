@@ -1,0 +1,13 @@
+{
+  "name": "Mini Hues",
+  "background": "#081823",
+  "text": "#d5d7c0",
+  "accent": "#a1ddff",
+  "heart": "#ffc0c4",
+  "error": "#ffc0c4",
+  "sub": "#91937d",
+  "muted": "#435562",
+  "border": "#a1ddff",
+  "selection": "#435562",
+  "on_accent": "#000812"
+}

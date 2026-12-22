@@ -1,0 +1,13 @@
+{
+  "name": "Seti",
+  "background": "#111213",
+  "text": "#cacecd",
+  "accent": "#43a5d5",
+  "heart": "#c22832",
+  "error": "#c22832",
+  "sub": "#eeeeee",
+  "muted": "#323232",
+  "border": "#323232",
+  "selection": "#303233",
+  "on_accent": "#111213"
+}

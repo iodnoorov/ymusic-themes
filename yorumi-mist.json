@@ -1,0 +1,13 @@
+{
+  "name": "Yorumi Mist",
+  "background": "#bdbfcb",
+  "text": "#060914",
+  "accent": "#0d2c4e",
+  "heart": "#4e0e0e",
+  "error": "#913b3b",
+  "sub": "#878996",
+  "muted": "#1d202b",
+  "border": "#060914",
+  "selection": "#343742",
+  "on_accent": "#bdbfcb"
+}

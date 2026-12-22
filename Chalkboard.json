@@ -1,0 +1,13 @@
+{
+  "name": "Chalkboard",
+  "background": "#29262f",
+  "text": "#d9e6f2",
+  "accent": "#7372c3",
+  "heart": "#c37372",
+  "error": "#dbaaaa",
+  "sub": "#d9d9d9",
+  "muted": "#323232",
+  "border": "#323232",
+  "selection": "#073642",
+  "on_accent": "#000000"
+}

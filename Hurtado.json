@@ -1,0 +1,13 @@
+{
+  "name": "Hurtado",
+  "background": "#000000",
+  "text": "#dadbda",
+  "accent": "#486387",
+  "heart": "#ff1b00",
+  "error": "#d41c00",
+  "sub": "#cbcbcb",
+  "muted": "#252525",
+  "border": "#252525",
+  "selection": "#b4d5ff",
+  "on_accent": "#dadbda"
+}

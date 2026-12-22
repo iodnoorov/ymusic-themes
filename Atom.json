@@ -1,0 +1,13 @@
+{
+  "name": "Atom",
+  "background": "#161718",
+  "text": "#c4c8c5",
+  "accent": "#85befd",
+  "heart": "#fc5ef0",
+  "error": "#fc5ef0",
+  "sub": "#dfdfdf",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#444444",
+  "on_accent": "#000000"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Base4Tone_Modern_N Dark",
+  "background": "#1a2023",
+  "text": "#e8ebee",
+  "accent": "#47b5f5",
+  "heart": "#d53975",
+  "error": "#eb75a2",
+  "sub": "#e8ebee",
+  "muted": "#070b0d",
+  "border": "#f2e58c",
+  "selection": "#111517",
+  "on_accent": "#1a2023"
+}

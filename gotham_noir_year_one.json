@@ -1,0 +1,13 @@
+{
+  "name": "Gotham Noir - Year One",
+  "background": "#15171a",
+  "text": "#d8d6cf",
+  "accent": "#74aeeb",
+  "heart": "#e86a74",
+  "error": "#f28b94",
+  "sub": "#d8d6cf",
+  "muted": "#878d96",
+  "border": "#878d96",
+  "selection": "#323a46",
+  "on_accent": "#15171a"
+}

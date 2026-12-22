@@ -1,0 +1,13 @@
+{
+  "name": "Leaf Dark",
+  "background": "#2e2c2f",
+  "text": "#e1e4dc",
+  "accent": "#5292c6",
+  "heart": "#ba5860",
+  "error": "#d6797a",
+  "sub": "#e1e4dc",
+  "muted": "#403f42",
+  "border": "#403f42",
+  "selection": "#403f42",
+  "on_accent": "#2e2c2f"
+}

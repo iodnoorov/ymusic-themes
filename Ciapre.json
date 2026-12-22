@@ -1,0 +1,13 @@
+{
+  "name": "Ciapre",
+  "background": "#181c27",
+  "text": "#ada37a",
+  "accent": "#566d8c",
+  "heart": "#800009",
+  "error": "#ab3834",
+  "sub": "#ada37e",
+  "muted": "#555555",
+  "border": "#555555",
+  "selection": "#172539",
+  "on_accent": "#181818"
+}

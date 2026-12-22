@@ -1,0 +1,13 @@
+{
+  "name": "ForestNight",
+  "background": "#3c4c55",
+  "text": "#ffebc3",
+  "accent": "#bdd0e5",
+  "heart": "#fd8489",
+  "error": "#fd8489",
+  "sub": "#ffebc3",
+  "muted": "#7f8f9f",
+  "border": "#7f8f9f",
+  "selection": "#7f8f9f",
+  "on_accent": "#3c4c55"
+}

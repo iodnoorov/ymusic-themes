@@ -1,0 +1,13 @@
+{
+  "name": "Neutron",
+  "background": "#1b1d22",
+  "text": "#e6e8ee",
+  "accent": "#6a7b92",
+  "heart": "#b53f36",
+  "error": "#b53f36",
+  "sub": "#e6e8ee",
+  "muted": "#22252b",
+  "border": "#22252b",
+  "selection": "#2e353d",
+  "on_accent": "#1b1d22"
+}

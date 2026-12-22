@@ -1,0 +1,13 @@
+{
+  "name": "ferra",
+  "background": "#2b292d",
+  "text": "#fecdb2",
+  "accent": "#bfbfcf",
+  "heart": "#c05862",
+  "error": "#e06b75",
+  "sub": "#d8d4d6",
+  "muted": "#6f5d63",
+  "border": "#6f5d63",
+  "selection": "#4d424b",
+  "on_accent": "#1f1e20"
+}

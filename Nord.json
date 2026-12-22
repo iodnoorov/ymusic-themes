@@ -1,0 +1,13 @@
+{
+  "name": "Nord",
+  "background": "#2e3440",
+  "text": "#d8dee9",
+  "accent": "#81a1c1",
+  "heart": "#bf616a",
+  "error": "#bf616a",
+  "sub": "#e5e9f0",
+  "muted": "#4c566a",
+  "border": "#81a1c1",
+  "selection": "#434c5e",
+  "on_accent": "#2e3440"
+}

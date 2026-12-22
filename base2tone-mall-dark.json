@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Mall Dark",
+  "background": "#1e1e1f",
+  "text": "#97959d",
+  "accent": "#b294ff",
+  "heart": "#a17efc",
+  "error": "#8ac8ff",
+  "sub": "#97959d",
+  "muted": "#5e5c60",
+  "border": "#515053",
+  "selection": "#2b2b2c",
+  "on_accent": "#1e1e1f"
+}

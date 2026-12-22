@@ -1,0 +1,13 @@
+{
+  "name": "Duskfox",
+  "background": "#232136",
+  "text": "#e0def4",
+  "accent": "#569fba",
+  "heart": "#eb6f92",
+  "error": "#f083a2",
+  "sub": "#e0def4",
+  "muted": "#47407d",
+  "border": "#569fba",
+  "selection": "#433c59",
+  "on_accent": "#232136"
+}

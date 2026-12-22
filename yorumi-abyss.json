@@ -1,0 +1,13 @@
+{
+  "name": "Yorumi Abyss",
+  "background": "#060914",
+  "text": "#bdbfcb",
+  "accent": "#597bc0",
+  "heart": "#c65e53",
+  "error": "#f47571",
+  "sub": "#bdbfcb",
+  "muted": "#343742",
+  "border": "#1d202b",
+  "selection": "#343742",
+  "on_accent": "#060914"
+}

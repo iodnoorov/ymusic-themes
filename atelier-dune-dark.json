@@ -1,0 +1,13 @@
+{
+  "name": "Atelier Dune Dark",
+  "background": "#20201d",
+  "text": "#a6a28c",
+  "accent": "#6684e1",
+  "heart": "#d73737",
+  "error": "#b65611",
+  "sub": "#a6a28c",
+  "muted": "#7d7a68",
+  "border": "#7d7a68",
+  "selection": "#292824",
+  "on_accent": "#20201d"
+}

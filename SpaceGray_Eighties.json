@@ -1,0 +1,13 @@
+{
+  "name": "SpaceGray Eighties",
+  "background": "#212121",
+  "text": "#bdb9ae",
+  "accent": "#5485c0",
+  "heart": "#ec5f67",
+  "error": "#ff6973",
+  "sub": "#eeece7",
+  "muted": "#545454",
+  "border": "#545454",
+  "selection": "#262e35",
+  "on_accent": "#15171c"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Twilight",
+  "background": "#141414",
+  "text": "#feffd3",
+  "accent": "#444649",
+  "heart": "#c06c43",
+  "error": "#dd7c4c",
+  "sub": "#feffd3",
+  "muted": "#262626",
+  "border": "#262626",
+  "selection": "#303030",
+  "on_accent": "#feffd3"
+}

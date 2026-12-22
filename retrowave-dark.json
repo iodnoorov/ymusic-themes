@@ -1,0 +1,13 @@
+{
+  "name": "Retrowave Dark",
+  "background": "#5c4b51",
+  "text": "#f3b562",
+  "accent": "#6a9fd8",
+  "heart": "#f06060",
+  "error": "#fc8f8f",
+  "sub": "#f2ebbf",
+  "muted": "#967e86",
+  "border": "#f06060",
+  "selection": "#f2ebbf",
+  "on_accent": "#5c4b51"
+}

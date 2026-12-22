@@ -1,0 +1,13 @@
+{
+  "name": "Kaolin Temple",
+  "background": "#2b2b2f",
+  "text": "#eedcc1",
+  "accent": "#4eb8ca",
+  "heart": "#ef6787",
+  "error": "#ba667d",
+  "sub": "#eedcc1",
+  "muted": "#697375",
+  "border": "#49bdb0",
+  "selection": "#eedcc1",
+  "on_accent": "#2b2b2f"
+}

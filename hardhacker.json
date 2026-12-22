@@ -1,0 +1,13 @@
+{
+  "name": "HardHacker",
+  "background": "#282433",
+  "text": "#eee9fc",
+  "accent": "#b1baf4",
+  "heart": "#e965a5",
+  "error": "#e965a5",
+  "sub": "#eee9fc",
+  "muted": "#938aad",
+  "border": "#938aad",
+  "selection": "#3f3a50",
+  "on_accent": "#282433"
+}

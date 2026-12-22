@@ -1,0 +1,13 @@
+{
+  "name": "kanagawabones",
+  "background": "#1f1f28",
+  "text": "#ddd8bb",
+  "accent": "#7eb3c9",
+  "heart": "#e46a78",
+  "error": "#ec818c",
+  "sub": "#ddd8bb",
+  "muted": "#3c3c51",
+  "border": "#3c3c51",
+  "selection": "#49473e",
+  "on_accent": "#1f1f28"
+}

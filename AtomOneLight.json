@@ -1,0 +1,13 @@
+{
+  "name": "AtomOneLight",
+  "background": "#f8f8f8",
+  "text": "#2a2b33",
+  "accent": "#2f5af3",
+  "heart": "#de3d35",
+  "error": "#de3d35",
+  "sub": "#bbbbbb",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#e5e5e6",
+  "on_accent": "#f8f8f8"
+}

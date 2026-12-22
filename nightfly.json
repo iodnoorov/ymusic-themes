@@ -1,0 +1,13 @@
+{
+  "name": "Nightfly",
+  "background": "#011627",
+  "text": "#acb4c2",
+  "accent": "#82aaff",
+  "heart": "#fc514e",
+  "error": "#ff5874",
+  "sub": "#a1aab8",
+  "muted": "#7c8f8f",
+  "border": "#7c8f8f",
+  "selection": "#b2ceee",
+  "on_accent": "#011627"
+}

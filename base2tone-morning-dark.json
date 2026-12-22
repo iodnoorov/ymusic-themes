@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Morning Dark",
+  "background": "#232834",
+  "text": "#8d95a5",
+  "accent": "#3d75e6",
+  "heart": "#1659df",
+  "error": "#c6b28b",
+  "sub": "#8d95a5",
+  "muted": "#656e81",
+  "border": "#4f5664",
+  "selection": "#31363f",
+  "on_accent": "#232834"
+}

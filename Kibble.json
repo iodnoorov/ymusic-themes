@@ -1,0 +1,13 @@
+{
+  "name": "Kibble",
+  "background": "#0e100a",
+  "text": "#f7f7f7",
+  "accent": "#3449d1",
+  "heart": "#c70031",
+  "error": "#f01578",
+  "sub": "#e2d1e3",
+  "muted": "#5a5a5a",
+  "border": "#5a5a5a",
+  "selection": "#9ba686",
+  "on_accent": "#f7f7f7"
+}

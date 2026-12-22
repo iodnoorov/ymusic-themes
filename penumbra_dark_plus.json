@@ -1,0 +1,13 @@
+{
+  "name": "Penumbra Dark+",
+  "background": "#1d2024",
+  "text": "#999999",
+  "accent": "#008ccd",
+  "heart": "#cd6584",
+  "error": "#cd6584",
+  "sub": "#efe8dd",
+  "muted": "#5b5d62",
+  "border": "#008ccd",
+  "selection": "#292b30",
+  "on_accent": "#131418"
+}

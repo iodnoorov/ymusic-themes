@@ -1,0 +1,13 @@
+{
+  "name": "Tokyo Night Storm",
+  "background": "#24283b",
+  "text": "#c0caf5",
+  "accent": "#7aa2f7",
+  "heart": "#f7768e",
+  "error": "#ff899d",
+  "sub": "#a9b1d6",
+  "muted": "#414868",
+  "border": "#7aa2f7",
+  "selection": "#2e3c64",
+  "on_accent": "#1d202f"
+}

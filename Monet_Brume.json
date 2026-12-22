@@ -1,0 +1,13 @@
+{
+  "name": "Monet — Brume",
+  "background": "#31413b",
+  "text": "#e0dacc",
+  "accent": "#8db8ce",
+  "heart": "#ff8d6a",
+  "error": "#ffbba6",
+  "sub": "#c7c5b6",
+  "muted": "#7e8a80",
+  "border": "#7e8a80",
+  "selection": "#625245",
+  "on_accent": "#202f2c"
+}

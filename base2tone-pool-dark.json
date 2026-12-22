@@ -1,0 +1,13 @@
+{
+  "name": "Base2Tone Pool Dark",
+  "background": "#2a2433",
+  "text": "#9a90a7",
+  "accent": "#b886fd",
+  "heart": "#aa75f5",
+  "error": "#fc8983",
+  "sub": "#9a90a7",
+  "muted": "#635775",
+  "border": "#574b68",
+  "selection": "#372f42",
+  "on_accent": "#2a2433"
+}

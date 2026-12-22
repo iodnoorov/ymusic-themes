@@ -1,0 +1,13 @@
+{
+  "name": "Tomorrow Night",
+  "background": "#1d1f21",
+  "text": "#c4c8c5",
+  "accent": "#80a1bd",
+  "heart": "#cc6666",
+  "error": "#cc6666",
+  "sub": "#fffefe",
+  "muted": "#000000",
+  "border": "#000000",
+  "selection": "#363a41",
+  "on_accent": "#000000"
+}

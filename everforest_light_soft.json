@@ -1,0 +1,13 @@
+{
+  "name": "Everforest Light Soft",
+  "background": "#f3ead3",
+  "text": "#5c6a72",
+  "accent": "#3a94c5",
+  "heart": "#f85552",
+  "error": "#e66868",
+  "sub": "#939f91",
+  "muted": "#829181",
+  "border": "#8da101",
+  "selection": "#e1e4bd",
+  "on_accent": "#f3ead3"
+}

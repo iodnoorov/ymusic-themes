@@ -1,0 +1,13 @@
+{
+  "name": "Lauds",
+  "background": "#f0efeb",
+  "text": "#1a1d21",
+  "accent": "#5a6b7a",
+  "heart": "#8b6666",
+  "error": "#6f5252",
+  "sub": "#4a4d51",
+  "muted": "#7d7a75",
+  "border": "#4d6b6b",
+  "selection": "#b8b5b0",
+  "on_accent": "#f0efeb"
+}

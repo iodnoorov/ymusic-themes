@@ -1,0 +1,13 @@
+{
+  "name": "PencilDark",
+  "background": "#202020",
+  "text": "#f0f0f0",
+  "accent": "#008ec4",
+  "heart": "#c30670",
+  "error": "#fb0079",
+  "sub": "#d9d9d9",
+  "muted": "#414141",
+  "border": "#414141",
+  "selection": "#b6d6fc",
+  "on_accent": "#202020"
+}
