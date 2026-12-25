@@ -1,36 +1,39 @@
 # ymusic-themes
 
-Внешние темы для [ymusic](https://github.com/iodnoorov/ymusic).
+Внешние темы оформления для [ymusic](https://github.com/iodnoorov/ymusic).
 
-Скопируйте JSON-файлы из каталога `themes/` в `~/.config/ymusic/themes/`. При следующем запуске ymusic
-проверит их формат и добавит корректные темы в меню `o` → `Тема`.
+Скопируйте нужные JSON-файлы из каталога `themes/` в `~/.config/ymusic/themes/`,
+затем запустите ymusic. Программа проверит формат файлов и добавит корректные
+темы в меню `o` → `Тема`.
 
-Имя файла становится идентификатором темы. Формат проверяется строго: обязательны
-все поля, неизвестные поля запрещены, цвета задаются в формате `#RRGGBB`.
-Для поля `background` также разрешено значение `transparent`, чтобы использовать
-фон терминала.
+Имя файла без расширения становится идентификатором темы. Формат проверяется
+строго: обязательны все поля, неизвестные поля запрещены, цвета задаются в формате
+`#RRGGBB`. Для поля `background` также разрешено значение `transparent`, чтобы
+использовать фон терминала.
+
+В каталоге 493 темы: 3 пользовательские и 490 тем из kitty или созданных на их основе.
 
 ## Темы от пользователей
 
-Эти темы были в исходном наборе проекта или добавлены вручную.
+Здесь собраны темы из исходного набора проекта и темы, добавленные вручную.
 
 | Название темы | JSON | Скриншот |
 |---|---|---|
-| Catppuccin Blue | [catppuccin-blue.json](themes/catppuccin-blue.json) | [![Catppuccin Blue](screenshots/catppuccin-blue.png)](screenshots/catppuccin-blue.png) |
 | Gruvbox Dark Hard Grey | [Gruvbox_Dark_Hard_Grey.json](themes/Gruvbox_Dark_Hard_Grey.json) | [![Gruvbox Dark Hard Grey](screenshots/Gruvbox_Dark_Hard_Grey.png)](screenshots/Gruvbox_Dark_Hard_Grey.png) |
 | Тёмная | [dark.json](themes/dark.json) | [![Тёмная](screenshots/dark.png)](screenshots/dark.png) |
 | Светлая | [light.json](themes/light.json) | [![Светлая](screenshots/light.png)](screenshots/light.png) |
 
-## Сгенерированные kitty темы
+## Kitty и сгенерированные темы
 
-В репозиторий импортированы 489 схем из официального каталога
-[kitty-themes](https://github.com/kovidgoyal/kitty-themes). Цвета `background` и `foreground`
-становятся фоном и текстом, ANSI `color4` — акцентом, `color1`/`color9` — сердцем и ошибкой,
-а `color7`/`color8` — вторичным и приглушённым текстом.
+Основу раздела составляют 489 схем из официального каталога
+[kitty-themes](https://github.com/kovidgoyal/kitty-themes). Для них цвета `background` и
+`foreground` становятся фоном и текстом, ANSI `color4` — акцентом, `color1`/`color9` —
+сердцем и ошибкой, а `color7`/`color8` — вторичным и приглушённым текстом.
+`Catppuccin Blue` также находится в этом разделе по принятой классификации.
 
-## Каталог сгенерированных тем
+## Каталог kitty и сгенерированных тем
 
-Всего тем: **493**.
+В этом разделе: **490** тем. Всего в репозитории: **493**.
 
 | Название темы | JSON | Скриншот |
 |---|---|---|
@@ -120,6 +123,7 @@
 | Campbell | [Campbell.json](themes/Campbell.json) | [![Campbell](screenshots/Campbell.png)](screenshots/Campbell.png) |
 | Carbonfox | [Carbonfox.json](themes/Carbonfox.json) | [![Carbonfox](screenshots/Carbonfox.png)](screenshots/Carbonfox.png) |
 | Catppuccin-Frappe | [Catppuccin-Frappe.json](themes/Catppuccin-Frappe.json) | [![Catppuccin-Frappe](screenshots/Catppuccin-Frappe.png)](screenshots/Catppuccin-Frappe.png) |
+| Catppuccin Blue | [catppuccin-blue.json](themes/catppuccin-blue.json) | [![Catppuccin Blue](screenshots/catppuccin-blue.png)](screenshots/catppuccin-blue.png) |
 | Catppuccin-Latte | [Catppuccin-Latte.json](themes/Catppuccin-Latte.json) | [![Catppuccin-Latte](screenshots/Catppuccin-Latte.png)](screenshots/Catppuccin-Latte.png) |
 | Catppuccin-Macchiato | [Catppuccin-Macchiato.json](themes/Catppuccin-Macchiato.json) | [![Catppuccin-Macchiato](screenshots/Catppuccin-Macchiato.png)](screenshots/Catppuccin-Macchiato.png) |
 | Catppuccin-Mocha | [Catppuccin-Mocha.json](themes/Catppuccin-Mocha.json) | [![Catppuccin-Mocha](screenshots/Catppuccin-Mocha.png)](screenshots/Catppuccin-Mocha.png) |
