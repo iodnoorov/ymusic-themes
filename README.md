@@ -10,16 +10,27 @@
 Для поля `background` также разрешено значение `transparent`, чтобы использовать
 фон терминала.
 
-## Kitty themes
+## Темы от пользователей
 
-В репозиторий импортированы все 489 схем из официального каталога
+Эти темы были в исходном наборе проекта или добавлены вручную.
+
+| Название темы | JSON | Скриншот |
+|---|---|---|
+| Catppuccin Blue | [catppuccin-blue.json](themes/catppuccin-blue.json) | [![Catppuccin Blue](screenshots/catppuccin-blue.png)](screenshots/catppuccin-blue.png) |
+| Gruvbox Dark Hard Grey | [Gruvbox_Dark_Hard_Grey.json](themes/Gruvbox_Dark_Hard_Grey.json) | [![Gruvbox Dark Hard Grey](screenshots/Gruvbox_Dark_Hard_Grey.png)](screenshots/Gruvbox_Dark_Hard_Grey.png) |
+| Тёмная | [dark.json](themes/dark.json) | [![Тёмная](screenshots/dark.png)](screenshots/dark.png) |
+| Светлая | [light.json](themes/light.json) | [![Светлая](screenshots/light.png)](screenshots/light.png) |
+
+## Сгенерированные kitty темы
+
+В репозиторий импортированы 489 схем из официального каталога
 [kitty-themes](https://github.com/kovidgoyal/kitty-themes). Цвета `background` и `foreground`
 становятся фоном и текстом, ANSI `color4` — акцентом, `color1`/`color9` — сердцем и ошибкой,
 а `color7`/`color8` — вторичным и приглушённым текстом.
 
-## Каталог тем
+## Каталог сгенерированных тем
 
-Всего тем: **492**.
+Всего тем: **493**.
 
 | Название темы | JSON | Скриншот |
 |---|---|---|
@@ -108,7 +119,6 @@
 | C64 | [C64.json](themes/C64.json) | [![C64](screenshots/C64.png)](screenshots/C64.png) |
 | Campbell | [Campbell.json](themes/Campbell.json) | [![Campbell](screenshots/Campbell.png)](screenshots/Campbell.png) |
 | Carbonfox | [Carbonfox.json](themes/Carbonfox.json) | [![Carbonfox](screenshots/Carbonfox.png)](screenshots/Carbonfox.png) |
-| Catppuccin Blue | [catppuccin-blue.json](themes/catppuccin-blue.json) | [![Catppuccin Blue](screenshots/catppuccin-blue.png)](screenshots/catppuccin-blue.png) |
 | Catppuccin-Frappe | [Catppuccin-Frappe.json](themes/Catppuccin-Frappe.json) | [![Catppuccin-Frappe](screenshots/Catppuccin-Frappe.png)](screenshots/Catppuccin-Frappe.png) |
 | Catppuccin-Latte | [Catppuccin-Latte.json](themes/Catppuccin-Latte.json) | [![Catppuccin-Latte](screenshots/Catppuccin-Latte.png)](screenshots/Catppuccin-Latte.png) |
 | Catppuccin-Macchiato | [Catppuccin-Macchiato.json](themes/Catppuccin-Macchiato.json) | [![Catppuccin-Macchiato](screenshots/Catppuccin-Macchiato.png)](screenshots/Catppuccin-Macchiato.png) |
@@ -136,7 +146,6 @@
 | Dainty Dark | [daintyDark.json](themes/daintyDark.json) | [![Dainty Dark](screenshots/daintyDark.png)](screenshots/daintyDark.png) |
 | Dark Pastel | [Dark_Pastel.json](themes/Dark_Pastel.json) | [![Dark Pastel](screenshots/Dark_Pastel.png)](screenshots/Dark_Pastel.png) |
 | Dark Pride | [dark_pride.json](themes/dark_pride.json) | [![Dark Pride](screenshots/dark_pride.png)](screenshots/dark_pride.png) |
-| Тёмная | [dark.json](themes/dark.json) | [![Тёмная](screenshots/dark.png)](screenshots/dark.png) |
 | DarkOneNuanced | [DarkOneNuanced.json](themes/DarkOneNuanced.json) | [![DarkOneNuanced](screenshots/DarkOneNuanced.png)](screenshots/DarkOneNuanced.png) |
 | Darkside | [Darkside.json](themes/Darkside.json) | [![Darkside](screenshots/Darkside.png)](screenshots/Darkside.png) |
 | Dawnfox | [Dawnfox.json](themes/Dawnfox.json) | [![Dawnfox](screenshots/Dawnfox.png)](screenshots/Dawnfox.png) |
@@ -261,7 +270,6 @@
 | Lavandula | [Lavandula.json](themes/Lavandula.json) | [![Lavandula](screenshots/Lavandula.png)](screenshots/Lavandula.png) |
 | Leaf Dark | [leaf_dark.json](themes/leaf_dark.json) | [![Leaf Dark](screenshots/leaf_dark.png)](screenshots/leaf_dark.png) |
 | Leaf Light | [leaf_light.json](themes/leaf_light.json) | [![Leaf Light](screenshots/leaf_light.png)](screenshots/leaf_light.png) |
-| Светлая | [light.json](themes/light.json) | [![Светлая](screenshots/light.png)](screenshots/light.png) |
 | Linh | [Linh.json](themes/Linh.json) | [![Linh](screenshots/Linh.png)](screenshots/Linh.png) |
 | LiquidCarbon | [LiquidCarbon.json](themes/LiquidCarbon.json) | [![LiquidCarbon](screenshots/LiquidCarbon.png)](screenshots/LiquidCarbon.png) |
 | LiquidCarbonTransparent | [LiquidCarbonTransparent.json](themes/LiquidCarbonTransparent.json) | [![LiquidCarbonTransparent](screenshots/LiquidCarbonTransparent.png)](screenshots/LiquidCarbonTransparent.png) |
