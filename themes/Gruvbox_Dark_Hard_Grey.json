@@ -1,0 +1,13 @@
+{
+  "name": "Gruvbox Dark Hard Grey",
+  "background": "#1d2021",
+  "text": "#ebdbb2",
+  "accent": "#458588",
+  "heart": "#cc241d",
+  "error": "#fb4934",
+  "sub": "#a89984",
+  "muted": "#928374",
+  "border": "#928374",
+  "selection": "#282c2d",
+  "on_accent": "#1d2021"
+}
